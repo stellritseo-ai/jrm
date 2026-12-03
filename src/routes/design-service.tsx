@@ -23,7 +23,8 @@ import {
   Map,
   Settings,
   FileText,
-  Images
+  Images,
+  ChevronRight
 } from "lucide-react";
 
 import imgBlueprint from "@/assets/svc-design-blueprint.png";
