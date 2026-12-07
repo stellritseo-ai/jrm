@@ -32,12 +32,12 @@ import logo from "@/assets/jrm-logo.png";
 export const Route = createFileRoute("/palm-trees")({
   head: () => ({
     meta: [
-      { title: "Palm Tree Installation San Antonio TX | Cold Hardy Palms | JRM" },
+      { title: "Palm Tree Installation San Antonio TX | Hardy Palms | JRM" },
       { name: "description", content: "Cold-hardy palm tree sourcing, specimen palm planting & tropical landscape design in San Antonio, TX. 35+ years experience. Call (210) 429-5526." },
-      { property: "og:title", content: "Palm Tree Installation San Antonio TX | Cold Hardy Palms | JRM" },
+      { property: "og:title", content: "Palm Tree Installation San Antonio TX | Hardy Palms | JRM" },
       { property: "og:description", content: "Cold-hardy palm tree sourcing, specimen palm planting & tropical landscape design in San Antonio, TX. 35+ years experience. Call (210) 429-5526." },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://jrmconstructionservicellc.com/palm-trees" },
+      { property: "og:url", content: "https://www.jrmconstructionservicellc.com/palm-trees" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "Palm Tree Installation San Antonio TX | JRM Construction" },
       { name: "twitter:description", content: "Cold-hardy Texas palms, resort-style landscaping & planting in San Antonio, TX." },
@@ -47,7 +47,7 @@ export const Route = createFileRoute("/palm-trees")({
       { name: "ICBM", content: "29.424122, -98.493628" },
     ],
     links: [
-      { rel: "canonical", href: "https://jrmconstructionservicellc.com/palm-trees" }
+      { rel: "canonical", href: "https://www.jrmconstructionservicellc.com/palm-trees" }
     ]
   }),
   component: PalmTreesPage,
@@ -175,7 +175,7 @@ function PalmTreesPage() {
               className="text-[32px] sm:text-4xl md:text-5xl lg:text-6xl font-extrabold text-white leading-tight capitalize tracking-tight drop-shadow-[0_2px_10px_rgba(0,0,0,0.5)]"
               style={{ fontFamily: "Georgia, serif" }}
             >
-              Palm Tree Installation & Landscape Design
+              Palm Tree Installation in San Antonio, TX
             </h1>
 
             {/* Subtitle */}

@@ -49,6 +49,7 @@ import { Route as BlogIndexRouteImport } from './routes/blog/index'
 import { Route as BlogSlugRouteImport } from './routes/blog/$slug'
 import { Route as LocationsIndexRouteImport } from './routes/locations/index'
 import { Route as LocationsLocationRouteImport } from './routes/locations/$location'
+import { Route as ProjectsSlugRouteImport } from './routes/projects/$slug'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -250,6 +251,11 @@ const LocationsLocationRoute = LocationsLocationRouteImport.update({
   path: '/locations/$location',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ProjectsSlugRoute = ProjectsSlugRouteImport.update({
+  id: '/projects/$slug',
+  path: '/projects/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -290,6 +296,7 @@ export interface FileRoutesByFullPath {
   '/work': typeof WorkRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/locations/$location': typeof LocationsLocationRoute
+  '/projects/$slug': typeof ProjectsSlugRoute
   '/blog/': typeof BlogIndexRoute
   '/locations/': typeof LocationsIndexRoute
 }
@@ -332,6 +339,7 @@ export interface FileRoutesByTo {
   '/work': typeof WorkRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/locations/$location': typeof LocationsLocationRoute
+  '/projects/$slug': typeof ProjectsSlugRoute
   '/blog': typeof BlogIndexRoute
   '/locations': typeof LocationsIndexRoute
 }
@@ -375,6 +383,7 @@ export interface FileRoutesById {
   '/work': typeof WorkRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/locations/$location': typeof LocationsLocationRoute
+  '/projects/$slug': typeof ProjectsSlugRoute
   '/blog/': typeof BlogIndexRoute
   '/locations/': typeof LocationsIndexRoute
 }
@@ -419,6 +428,7 @@ export interface FileRouteTypes {
     | '/work'
     | '/blog/$slug'
     | '/locations/$location'
+    | '/projects/$slug'
     | '/blog/'
     | '/locations/'
   fileRoutesByTo: FileRoutesByTo
@@ -461,6 +471,7 @@ export interface FileRouteTypes {
     | '/work'
     | '/blog/$slug'
     | '/locations/$location'
+    | '/projects/$slug'
     | '/blog'
     | '/locations'
   id:
@@ -503,6 +514,7 @@ export interface FileRouteTypes {
     | '/work'
     | '/blog/$slug'
     | '/locations/$location'
+    | '/projects/$slug'
     | '/blog/'
     | '/locations/'
   fileRoutesById: FileRoutesById
@@ -546,6 +558,7 @@ export interface RootRouteChildren {
   WorkRoute: typeof WorkRoute
   BlogSlugRoute: typeof BlogSlugRoute
   LocationsLocationRoute: typeof LocationsLocationRoute
+  ProjectsSlugRoute: typeof ProjectsSlugRoute
   BlogIndexRoute: typeof BlogIndexRoute
   LocationsIndexRoute: typeof LocationsIndexRoute
 }
@@ -832,6 +845,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LocationsLocationRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/projects/$slug': {
+      id: '/projects/$slug'
+      path: '/projects/$slug'
+      fullPath: '/projects/$slug'
+      preLoaderRoute: typeof ProjectsSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -874,6 +894,7 @@ const rootRouteChildren: RootRouteChildren = {
   WorkRoute: WorkRoute,
   BlogSlugRoute: BlogSlugRoute,
   LocationsLocationRoute: LocationsLocationRoute,
+  ProjectsSlugRoute: ProjectsSlugRoute,
   BlogIndexRoute: BlogIndexRoute,
   LocationsIndexRoute: LocationsIndexRoute,
 }

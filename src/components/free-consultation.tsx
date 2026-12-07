@@ -1,3 +1,4 @@
+import { useEffect, useRef } from "react";
 import { useTranslation } from "@/context/translation-context";
 import c1 from "@/assets/c1.webp";
 import c2 from "@/assets/c2.webp";
@@ -7,6 +8,24 @@ import { motion } from "framer-motion";
 
 export function FreeConsultationSection() {
   const { t } = useTranslation();
+  const videoRef = useRef<HTMLVideoElement>(null);
+
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video) return;
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          video.play().catch(() => {});
+        } else {
+          video.pause();
+        }
+      },
+      { threshold: 0.15 }
+    );
+    observer.observe(video);
+    return () => observer.disconnect();
+  }, []);
 
   const cards = [
     {
@@ -34,14 +53,16 @@ export function FreeConsultationSection() {
   return (
     <div className="w-full bg-[#f4f3ef] mt-[15px] mb-[15px] pt-[5px] pb-[5px] px-[15px]">
       <section className="relative mx-auto max-w-[1400px] w-full rounded-[10px] overflow-hidden border border-[#eae8e1] shadow-[0_12px_40px_rgb(0,0,0,0.06)] py-16 px-6 md:px-12 lg:px-16 flex flex-col items-center justify-center text-center">
-        {/* Background Video */}
+        {/* Background Video (deferred until near viewport to protect LCP) */}
         <video
+          ref={videoRef}
           className="absolute inset-0 w-full h-full object-cover z-0"
           src="https://res.cloudinary.com/dgpdydebp/video/upload/v1781720948/JRM_Construction_Landscaping_Design_vuaim3.mp4"
-          autoPlay
           loop
           muted
           playsInline
+          preload="none"
+          aria-hidden="true"
         />
 
         {/* Cinematic Dark Overlay */}

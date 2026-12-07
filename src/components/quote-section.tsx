@@ -33,29 +33,38 @@ export function QuoteSection() {
   const [service, setService] = useState("general-contracting");
   const [message, setMessage] = useState("");
   const [isSubmitted, setIsSubmitted] = useState(false);
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [submitError, setSubmitError] = useState<string | null>(null);
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!firstName.trim() || !lastName.trim() || !email.trim()) return;
+    if (isSubmitting) return;
+    if (!firstName.trim() || !lastName.trim() || !email.trim()) {
+      setSubmitError("Please fill in your first name, last name, and email address.");
+      return;
+    }
+
+    setSubmitError(null);
+    setIsSubmitting(true);
 
     try {
-      const fullName = `${firstName} ${lastName}`;
+      const fullName = `${firstName.trim()} ${lastName.trim()}`;
       await addLead({
         name: fullName,
-        email,
-        phone,
+        email: email.trim(),
+        phone: phone.trim(),
         address: "",
         projectType: service,
-        description: message,
+        description: message.trim(),
         contactTime: "morning"
       });
 
       await addWebEmail({
         name: fullName,
-        email,
-        phone,
+        email: email.trim(),
+        phone: phone.trim(),
         service,
-        message,
+        message: message.trim(),
         source: "landing_page"
       });
 
@@ -63,6 +72,9 @@ export function QuoteSection() {
       setIsSubmitted(true);
     } catch (error) {
       console.error("Failed to submit landing page form:", error);
+      setSubmitError("We couldn't submit your request right now. Please try again or call Robert directly at (210) 429-5526.");
+    } finally {
+      setIsSubmitting(false);
     }
   };
 
@@ -284,13 +296,20 @@ export function QuoteSection() {
                 />
               </div>
 
+              {submitError && (
+                <div role="alert" className="rounded-lg border border-red-200 bg-red-50 px-4 py-3 text-xs font-medium text-red-700">
+                  {submitError}
+                </div>
+              )}
+
               {/* Submit Button */}
               <div className="pt-1 flex flex-wrap items-center gap-4">
                 <button
                   type="submit"
-                  className="rounded-full bg-[#3f4a1f] hover:bg-[#2d3715] text-white text-xs font-bold uppercase tracking-widest px-10 py-3.5 transition-all duration-300 shadow-md hover:scale-[1.02] active:scale-[0.98] cursor-pointer"
+                  disabled={isSubmitting}
+                  className="rounded-full bg-[#3f4a1f] hover:bg-[#2d3715] disabled:opacity-60 text-white text-xs font-bold uppercase tracking-widest px-10 py-3.5 transition-all duration-300 shadow-md hover:scale-[1.02] active:scale-[0.98] cursor-pointer"
                 >
-                  {t("quote.form.send")}
+                  {isSubmitting ? "Sending..." : t("quote.form.send")}
                 </button>
                 <span className="text-xs text-neutral-500">
                   Or call Robert directly at{" "}

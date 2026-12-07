@@ -155,19 +155,19 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:title", content: "JRM Construction Landscaping Design | San Antonio's Premier General Contractor" },
       { property: "og:description", content: "35+ years of trusted construction, remodeling, and outdoor living space design across San Antonio & 80-mile service radius. Free consultation." },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://jrmconstructionservicellc.com" },
+      { property: "og:url", content: "https://www.jrmconstructionservicellc.com" },
       { property: "og:site_name", content: "JRM Construction Landscaping Design" },
       { property: "og:locale", content: "en_US" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "JRM Construction Landscaping Design | San Antonio TX" },
       { name: "twitter:description", content: "35+ years of trusted construction, house remodeling & outdoor living in San Antonio. Licensed, insured & bonded. Call (210) 429-5526." },
-      { property: "og:image", content: "https://jrmconstructionservicellc.com/assets/og-image.jpg" },
-      { property: "og:image:secure_url", content: "https://jrmconstructionservicellc.com/assets/og-image.jpg" },
+      { property: "og:image", content: "https://www.jrmconstructionservicellc.com/assets/og-image.jpg" },
+      { property: "og:image:secure_url", content: "https://www.jrmconstructionservicellc.com/assets/og-image.jpg" },
       { property: "og:image:type", content: "image/jpeg" },
       { property: "og:image:width", content: "1200" },
       { property: "og:image:height", content: "630" },
       { property: "og:image:alt", content: "JRM Construction Landscaping Design - General Contractor San Antonio TX" },
-      { name: "twitter:image", content: "https://jrmconstructionservicellc.com/assets/og-image.jpg" },
+      { name: "twitter:image", content: "https://www.jrmconstructionservicellc.com/assets/og-image.jpg" },
       { name: "twitter:image:alt", content: "JRM Construction Landscaping Design - General Contractor San Antonio TX" },
       { name: "theme-color", content: "#2c241d" },
       { name: "apple-mobile-web-app-capable", content: "yes" },
@@ -213,24 +213,27 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "@graph": [
             {
               "@type": ["GeneralContractor", "HomeAndConstructionBusiness", "Organization"],
-              "@id": "https://jrmconstructionservicellc.com/#business",
+              "@id": "https://www.jrmconstructionservicellc.com/#business",
               "name": "JRM Construction Landscaping Design",
               "legalName": "JRM Construction Services LLC",
               "alternateName": ["JRM Construction Services LLC", "JRM Construction", "JRM Landscaping Design"],
-              "url": "https://jrmconstructionservicellc.com",
+              "url": "https://www.jrmconstructionservicellc.com",
               "logo": {
                 "@type": "ImageObject",
-                "@id": "https://jrmconstructionservicellc.com/#logo",
-                "url": "https://jrmconstructionservicellc.com/assets/jrm-logo.png"
+                "@id": "https://www.jrmconstructionservicellc.com/#logo",
+                "url": "https://www.jrmconstructionservicellc.com/assets/jrm-logo.png"
               },
-              "image": "https://jrmconstructionservicellc.com/assets/svc-house-remodeling.jpg",
+              "image": "https://www.jrmconstructionservicellc.com/assets/svc-house-remodeling.jpg",
               "telephone": "+1-210-429-5526",
               "email": "robertsa210@icloud.com",
               "priceRange": "$$$",
+              "sameAs": [
+                "https://share.google/6vds1ZiCWaO22GYBu"
+              ],
               "description": "JRM Construction Landscaping Design (JRM Construction Services LLC) is a licensed, insured, and bonded general contractor, home remodeling specialist, and outdoor living & landscape builder in San Antonio, TX, led by owner Robert Thompson since 1989.",
               "foundingDate": "1989",
               "founder": {
-                "@id": "https://jrmconstructionservicellc.com/#robert-thompson"
+                "@id": "https://www.jrmconstructionservicellc.com/#robert-thompson"
               },
               "address": {
                 "@type": "PostalAddress",
@@ -248,7 +251,6 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
                   "@type": "ContactPoint",
                   "telephone": "+1-210-429-5526",
                   "contactType": "customer service",
-                  "contactOption": "TollFree",
                   "areaServed": "US-TX",
                   "availableLanguage": ["English"]
                 },
@@ -281,46 +283,46 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
                 "@type": "OfferCatalog",
                 "name": "Construction, Landscaping & Outdoor Living Services in San Antonio, TX",
                 "itemListElement": [
-                  { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "General Contracting", "url": "https://jrmconstructionservicellc.com/general-contracting" } },
-                  { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "House Remodeling", "url": "https://jrmconstructionservicellc.com/house-remodeling" } },
-                  { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "New Construction", "url": "https://jrmconstructionservicellc.com/new-construction" } },
-                  { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Commercial Construction", "url": "https://jrmconstructionservicellc.com/commercial" } },
-                  { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Outdoor Kitchens", "url": "https://jrmconstructionservicellc.com/outdoor-kitchens" } },
-                  { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Covered Patios & Pergolas", "url": "https://jrmconstructionservicellc.com/covered-patios" } },
-                  { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Custom Fireplaces & Fire Pits", "url": "https://jrmconstructionservicellc.com/custom-fireplaces" } },
-                  { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Hardscaping & Retaining Walls", "url": "https://jrmconstructionservicellc.com/hardscapes" } },
-                  { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Stamped Concrete & Overlays", "url": "https://jrmconstructionservicellc.com/stamped-concrete-overlay" } },
-                  { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Custom Decks", "url": "https://jrmconstructionservicellc.com/custom-decks" } },
-                  { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Artificial Turf Installation", "url": "https://jrmconstructionservicellc.com/artificial-turf" } },
-                  { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Custom Fencing", "url": "https://jrmconstructionservicellc.com/fencing" } },
-                  { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "ADU Construction Services", "url": "https://jrmconstructionservicellc.com/adu-services" } },
-                  { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "3D Landscape & Architectural Design", "url": "https://jrmconstructionservicellc.com/design-service" } },
-                  { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Softscapes & Native Planting", "url": "https://jrmconstructionservicellc.com/softscapes" } },
-                  { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Palm Tree Sourcing & Installation", "url": "https://jrmconstructionservicellc.com/palm-trees" } },
-                  { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Irrigation & Sprinkler Systems", "url": "https://jrmconstructionservicellc.com/irrigation" } },
-                  { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Landscape Lighting", "url": "https://jrmconstructionservicellc.com/landscape-lighting" } }
+                  { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "General Contracting", "url": "https://www.jrmconstructionservicellc.com/general-contracting" } },
+                  { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "House Remodeling", "url": "https://www.jrmconstructionservicellc.com/house-remodeling" } },
+                  { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "New Construction", "url": "https://www.jrmconstructionservicellc.com/new-construction" } },
+                  { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Commercial Construction", "url": "https://www.jrmconstructionservicellc.com/commercial" } },
+                  { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Outdoor Kitchens", "url": "https://www.jrmconstructionservicellc.com/outdoor-kitchens" } },
+                  { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Covered Patios & Pergolas", "url": "https://www.jrmconstructionservicellc.com/covered-patios" } },
+                  { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Custom Fireplaces & Fire Pits", "url": "https://www.jrmconstructionservicellc.com/custom-fireplaces" } },
+                  { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Hardscaping & Retaining Walls", "url": "https://www.jrmconstructionservicellc.com/hardscapes" } },
+                  { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Stamped Concrete & Overlays", "url": "https://www.jrmconstructionservicellc.com/stamped-concrete-overlay" } },
+                  { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Custom Decks", "url": "https://www.jrmconstructionservicellc.com/custom-decks" } },
+                  { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Artificial Turf Installation", "url": "https://www.jrmconstructionservicellc.com/artificial-turf" } },
+                  { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Custom Fencing", "url": "https://www.jrmconstructionservicellc.com/fencing" } },
+                  { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "ADU Construction Services", "url": "https://www.jrmconstructionservicellc.com/adu-services" } },
+                  { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "3D Landscape & Architectural Design", "url": "https://www.jrmconstructionservicellc.com/design-service" } },
+                  { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Softscapes & Native Planting", "url": "https://www.jrmconstructionservicellc.com/softscapes" } },
+                  { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Palm Tree Sourcing & Installation", "url": "https://www.jrmconstructionservicellc.com/palm-trees" } },
+                  { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Irrigation & Sprinkler Systems", "url": "https://www.jrmconstructionservicellc.com/irrigation" } },
+                  { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Landscape Lighting", "url": "https://www.jrmconstructionservicellc.com/landscape-lighting" } }
                 ]
               }
             },
             {
               "@type": "Person",
-              "@id": "https://jrmconstructionservicellc.com/#robert-thompson",
+              "@id": "https://www.jrmconstructionservicellc.com/#robert-thompson",
               "name": "Robert Thompson",
               "jobTitle": "Owner & Lead General Contractor",
               "worksFor": {
-                "@id": "https://jrmconstructionservicellc.com/#business"
+                "@id": "https://www.jrmconstructionservicellc.com/#business"
               },
-              "url": "https://jrmconstructionservicellc.com/about",
+              "url": "https://www.jrmconstructionservicellc.com/about",
               "description": "Founder and owner of JRM Construction Landscaping Design with over 35 years of hands-on residential and commercial general contracting, remodeling, hardscaping, and outdoor living construction experience in San Antonio, Texas."
             },
             {
               "@type": "WebSite",
-              "@id": "https://jrmconstructionservicellc.com/#website",
-              "url": "https://jrmconstructionservicellc.com",
+              "@id": "https://www.jrmconstructionservicellc.com/#website",
+              "url": "https://www.jrmconstructionservicellc.com",
               "name": "JRM Construction Landscaping Design",
               "description": "Construction, Landscaping & Outdoor Living Contractors in San Antonio, TX.",
               "publisher": {
-                "@id": "https://jrmconstructionservicellc.com/#business"
+                "@id": "https://www.jrmconstructionservicellc.com/#business"
               }
             }
           ]

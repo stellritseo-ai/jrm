@@ -56,12 +56,12 @@ export const Route = createFileRoute("/work")({
   },
   head: () => ({
     meta: [
-      { title: "Construction, Remodeling & Outdoor Living Portfolio & Case Studies | San Antonio TX | JRM" },
+      { title: "Construction & Outdoor Living Portfolio San Antonio TX | JRM" },
       { name: "description", content: "Explore completed project case studies and jobsite photography from JRM Construction Landscaping Design in San Antonio, Alamo Heights, Boerne, New Braunfels & Canyon Lake. Call (210) 429-5526." },
-      { property: "og:title", content: "Construction, Remodeling & Outdoor Living Portfolio & Case Studies | San Antonio TX | JRM" },
+      { property: "og:title", content: "Construction & Outdoor Living Portfolio San Antonio TX | JRM" },
       { property: "og:description", content: "Explore completed project case studies and jobsite photography from JRM Construction Landscaping Design in San Antonio, Alamo Heights, Boerne, New Braunfels & Canyon Lake." },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://jrmconstructionservicellc.com/work" },
+      { property: "og:url", content: "https://www.jrmconstructionservicellc.com/work" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "Project Portfolio | JRM Construction San Antonio TX" },
       { name: "twitter:description", content: "Over 35 years of completed construction, remodeling and outdoor living projects in San Antonio, TX." },
@@ -71,7 +71,7 @@ export const Route = createFileRoute("/work")({
       { name: "ICBM", content: "29.424122, -98.493628" },
     ],
     links: [
-      { rel: "canonical", href: "https://jrmconstructionservicellc.com/work" }
+      { rel: "canonical", href: "https://www.jrmconstructionservicellc.com/work" }
     ],
     scripts: [
       {
@@ -81,18 +81,19 @@ export const Route = createFileRoute("/work")({
           "@graph": [
             {
               "@type": "CollectionPage",
-              "@id": "https://jrmconstructionservicellc.com/work#webpage",
-              "url": "https://jrmconstructionservicellc.com/work",
-              "name": "Project Portfolio & Recent Work | JRM Construction",
-              "description": "Gallery of completed general contracting, house remodeling, covered patios, and outdoor living projects across San Antonio, TX.",
-              "isPartOf": { "@id": "https://jrmconstructionservicellc.com/#website" }
+              "@id": "https://www.jrmconstructionservicellc.com/work#webpage",
+              "url": "https://www.jrmconstructionservicellc.com/work",
+              "name": "Construction & Outdoor Living Portfolio San Antonio TX | JRM",
+              "description": "Gallery of completed general contracting, house remodeling, covered patios, outdoor kitchens, and hardscaping projects across San Antonio, TX.",
+              "isPartOf": { "@id": "https://www.jrmconstructionservicellc.com/#website" },
+              "about": { "@id": "https://www.jrmconstructionservicellc.com/#business" }
             },
             {
               "@type": "BreadcrumbList",
-              "@id": "https://jrmconstructionservicellc.com/work#breadcrumb",
+              "@id": "https://www.jrmconstructionservicellc.com/work#breadcrumb",
               "itemListElement": [
-                { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jrmconstructionservicellc.com/" },
-                { "@type": "ListItem", "position": 2, "name": "Our Work", "item": "https://jrmconstructionservicellc.com/work" }
+                { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.jrmconstructionservicellc.com/" },
+                { "@type": "ListItem", "position": 2, "name": "Our Work", "item": "https://www.jrmconstructionservicellc.com/work" }
               ]
             }
           ]
@@ -518,33 +519,6 @@ function OurWorkPage() {
 
   return (
     <div className="min-h-screen bg-[#f4f3ef] font-sans">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@graph": [
-              {
-                "@type": "CollectionPage",
-                "@id": "https://jrmconstructionservicellc.com/work#webpage",
-                "url": "https://jrmconstructionservicellc.com/work",
-                "name": "Construction, Remodeling & Outdoor Living Portfolio & Project Case Studies | JRM Construction",
-                "description": "Detailed construction, remodeling, hardscaping, and landscaping project case studies completed across San Antonio, Alamo Heights, Boerne, New Braunfels, Canyon Lake, and surrounding Texas communities.",
-                "isPartOf": { "@id": "https://jrmconstructionservicellc.com/#website" },
-                "about": { "@id": "https://jrmconstructionservicellc.com/#business" }
-              },
-              {
-                "@type": "BreadcrumbList",
-                "@id": "https://jrmconstructionservicellc.com/work#breadcrumb",
-                "itemListElement": [
-                  { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jrmconstructionservicellc.com/" },
-                  { "@type": "ListItem", "position": 2, "name": "Portfolio & Project Case Studies", "item": "https://jrmconstructionservicellc.com/work" }
-                ]
-              }
-            ]
-          })
-        }}
-      />
       <SiteHeader />
       <main id="main-content">
 
@@ -635,7 +609,13 @@ function OurWorkPage() {
                   <div className="p-6 md:p-8 lg:p-10 flex flex-col justify-between space-y-6">
                     <div>
                       <h3 className="text-xl md:text-2xl font-extrabold text-neutral-900 leading-snug" style={{ fontFamily: "Georgia, serif" }}>
-                        {cs.projectName}
+                        <Link
+                          to="/projects/$slug"
+                          params={{ slug: cs.id }}
+                          className="hover:text-[#3d5636] transition-colors"
+                        >
+                          {cs.projectName}
+                        </Link>
                       </h3>
 
                       <div className="grid sm:grid-cols-2 gap-4 mt-5">
@@ -728,6 +708,14 @@ function OurWorkPage() {
                       </div>
 
                       <div className="flex flex-wrap items-center gap-2.5 shrink-0">
+                        <Link
+                          to="/projects/$slug"
+                          params={{ slug: cs.id }}
+                          className="inline-flex items-center gap-1.5 rounded-full bg-white border border-[#577a4c]/40 hover:bg-[#577a4c] text-[#3d5636] hover:text-white px-4 py-2 text-[11px] font-bold uppercase tracking-wider transition-colors"
+                        >
+                          <span>Full Case Study</span>
+                          <ArrowRight className="w-3.5 h-3.5" />
+                        </Link>
                         <Link
                           to="/lets-talk"
                           className="inline-flex items-center gap-1.5 rounded-full bg-[#2d3f26] hover:bg-[#23321e] text-white px-4 py-2 text-[11px] font-bold uppercase tracking-wider transition-colors"

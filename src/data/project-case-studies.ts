@@ -396,6 +396,46 @@ export const PROJECT_CASE_STUDIES: ProjectCaseStudy[] = [
       { name: "Irrigation Systems", to: "/irrigation" },
       { name: "Landscape Lighting", to: "/landscape-lighting" }
     ]
+  },
+  {
+    id: "san-antonio-medical-center-commercial-buildout",
+    projectName: "San Antonio Medical Center Commercial Site Renovation & Hardscape Entryway",
+    location: "San Antonio, TX (Medical Center)",
+    locationSlug: "san-antonio-tx",
+    category: "Construction",
+    image: svcNewConstruction,
+    secondaryImage: statsJobsite,
+    imageAlt: "Completed commercial construction build-out, masonry entryway, and commercial landscaping at an office complex in San Antonio Medical Center, TX",
+    customerRequirements:
+      "Deliver a clean, durable commercial build-out and exterior hardscape/landscape upgrade for a multi-tenant office property in the San Antonio Medical Center with zero disruption to active tenants and visitor parking.",
+    designConcept:
+      "Coordinate interior tenant-improvement framing and finish carpentry alongside an ADA-compliant stone masonry entryway, drought-hardy commercial planting beds, and low-voltage architectural signage lighting.",
+    constructionChallenges:
+      "Phasing structural framing, concrete flatwork, and landscape installation around active business hours while meeting City of San Antonio commercial inspection milestones and ADA walkway slope tolerances.",
+    materialsUsed: [
+      "Commercial-grade structural framing, steel-reinforced concrete walkways, and Texas limestone accents",
+      "ADA-compliant slip-resistant masonry pavers and concrete curb transitions",
+      "Low-maintenance Texas native shrubs and commercial drip irrigation zones",
+      "Commercial-grade 12V LED walkway and facade architectural lighting"
+    ],
+    workPerformed: [
+      "Scheduled phased work zones to keep building entrances and visitor parking fully accessible",
+      "Executed structural framing, interior finish upgrades, and municipal inspection sign-offs",
+      "Constructed masonry entry accents, reinforced flatwork, and low-water commercial landscaping",
+      "Commissioned smart irrigation and evening security/architectural lighting"
+    ],
+    finalOutcome:
+      "Elevated the commercial property's curb appeal, tenant experience, and long-term durability while delivering on schedule with minimal disruption to daily operations.",
+    relevantServices: [
+      { name: "Commercial Services", to: "/commercial" },
+      { name: "General Contracting", to: "/general-contracting" },
+      { name: "Hardscapes", to: "/hardscapes" },
+      { name: "Softscapes", to: "/softscapes" }
+    ]
   }
 ];
+
+export function getProjectCaseStudyBySlug(slug: string): ProjectCaseStudy | undefined {
+  return PROJECT_CASE_STUDIES.find((cs) => cs.id === slug);
+}
 

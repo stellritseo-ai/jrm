@@ -67,7 +67,7 @@ export const Route = createFileRoute("/best-selling-trees")({
           "Explore our curated selection of premier, climate-acclimated trees for San Antonio & Texas Hill Country estates. Hand-picked nursery specimens, turn-key delivery & guaranteed installation."
       },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://jrmconstructionservicellc.com/best-selling-trees" },
+      { property: "og:url", content: "https://www.jrmconstructionservicellc.com/best-selling-trees" },
       { name: "twitter:card", content: "summary_large_image" },
       {
         name: "twitter:title",
@@ -78,17 +78,17 @@ export const Route = createFileRoute("/best-selling-trees")({
         content:
           "Premier specimen shade trees, evergreen privacy barriers, flowering accents, and cold-hardy palms professionally planted."
       },
-      { property: "og:image", content: "https://jrmconstructionservicellc.com/assets/svc-palm-trees.jpg" },
+      { property: "og:image", content: "https://www.jrmconstructionservicellc.com/assets/svc-palm-trees.jpg" },
       { property: "og:image:width", content: "1200" },
       { property: "og:image:height", content: "800" },
-      { name: "twitter:image", content: "https://jrmconstructionservicellc.com/assets/svc-palm-trees.jpg" },
+      { name: "twitter:image", content: "https://www.jrmconstructionservicellc.com/assets/svc-palm-trees.jpg" },
       { name: "geo.region", content: "US-TX" },
       { name: "geo.placename", content: "San Antonio, TX" },
       { name: "geo.position", content: "29.424122;-98.493628" },
       { name: "ICBM", content: "29.424122, -98.493628" }
     ],
     links: [
-      { rel: "canonical", href: "https://jrmconstructionservicellc.com/best-selling-trees" }
+      { rel: "canonical", href: "https://www.jrmconstructionservicellc.com/best-selling-trees" }
     ]
   }),
   component: BestSellingTreesPage
@@ -458,16 +458,16 @@ function BestSellingTreesPage() {
             "@graph": [
               {
                 "@type": "Service",
-                "@id": "https://jrmconstructionservicellc.com/best-selling-trees#service",
+                "@id": "https://www.jrmconstructionservicellc.com/best-selling-trees#service",
                 "name": "Best Selling Specimen Trees & Tree Installation San Antonio TX",
                 "serviceType": "Tree Sourcing and Professional Tree Planting Contractor",
-                "provider": { "@id": "https://jrmconstructionservicellc.com/#business" },
+                "provider": { "@id": "https://www.jrmconstructionservicellc.com/#business" },
                 "areaServed": "San Antonio, TX and 80-mile regional service radius",
                 "description": "Curated selection and turnkey installation of top-selling Texas-acclimated specimen trees including Texas Live Oak, Sabal Palm, Japanese Blueberry, Little Gem Magnolia, and Red Maple."
               },
               {
                 "@type": "ItemList",
-                "@id": "https://jrmconstructionservicellc.com/best-selling-trees#itemlist",
+                "@id": "https://www.jrmconstructionservicellc.com/best-selling-trees#itemlist",
                 "name": "Top 10 Best Selling Trees for San Antonio & Texas Hill Country",
                 "itemListElement": treesCatalog.map((tree, index) => ({
                   "@type": "ListItem",
@@ -478,11 +478,11 @@ function BestSellingTreesPage() {
               },
               {
                 "@type": "BreadcrumbList",
-                "@id": "https://jrmconstructionservicellc.com/best-selling-trees#breadcrumb",
+                "@id": "https://www.jrmconstructionservicellc.com/best-selling-trees#breadcrumb",
                 "itemListElement": [
-                  { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jrmconstructionservicellc.com/" },
-                  { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://jrmconstructionservicellc.com/services" },
-                  { "@type": "ListItem", "position": 3, "name": "Best Selling Trees", "item": "https://jrmconstructionservicellc.com/best-selling-trees" }
+                  { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.jrmconstructionservicellc.com/" },
+                  { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.jrmconstructionservicellc.com/services" },
+                  { "@type": "ListItem", "position": 3, "name": "Best Selling Trees", "item": "https://www.jrmconstructionservicellc.com/best-selling-trees" }
                 ]
               }
             ]

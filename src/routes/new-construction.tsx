@@ -32,12 +32,12 @@ import logo from "@/assets/jrm-logo.png";
 export const Route = createFileRoute("/new-construction")({
   head: () => ({
     meta: [
-      { title: "New Construction San Antonio TX | Custom Home Builder | JRM Construction" },
+      { title: "New Construction & Custom Home Builder San Antonio TX | JRM" },
       { name: "description", content: "Build your dream custom home or structural addition with San Antonio's trusted new construction contractor. 35+ years experience. Licensed & bonded. Call (210) 429-5526." },
-      { property: "og:title", content: "New Construction San Antonio TX | Custom Home Builder | JRM Construction" },
+      { property: "og:title", content: "New Construction & Custom Home Builder San Antonio TX | JRM" },
       { property: "og:description", content: "Build your dream custom home or structural addition with San Antonio's trusted new construction contractor. 35+ years experience. Licensed & bonded. Call (210) 429-5526." },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://jrmconstructionservicellc.com/new-construction" },
+      { property: "og:url", content: "https://www.jrmconstructionservicellc.com/new-construction" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "New Construction San Antonio TX | JRM Construction" },
       { name: "twitter:description", content: "Custom homes, structural additions & guest houses in San Antonio and 80-mile radius." },
@@ -47,7 +47,7 @@ export const Route = createFileRoute("/new-construction")({
       { name: "ICBM", content: "29.424122, -98.493628" },
     ],
     links: [
-      { rel: "canonical", href: "https://jrmconstructionservicellc.com/new-construction" }
+      { rel: "canonical", href: "https://www.jrmconstructionservicellc.com/new-construction" }
     ]
   }),
   component: NewConstructionPage,
@@ -190,7 +190,7 @@ function NewConstructionPage() {
               className="text-[32px] sm:text-4xl md:text-5xl lg:text-6xl font-extrabold text-white leading-tight capitalize tracking-tight drop-shadow-[0_2px_10px_rgba(0,0,0,0.5)]"
               style={{ fontFamily: "Georgia, serif" }}
             >
-              New Construction Services in San Antonio
+              New Construction & Custom Home Builders in San Antonio, TX
             </h1>
 
             {/* Subtitle */}

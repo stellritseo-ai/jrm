@@ -14,10 +14,10 @@ export const Route = createFileRoute("/privacy-policy")({
           "Privacy Policy for JRM Construction Landscaping Design (JRM Construction Services LLC) in San Antonio, TX. Learn how we protect your contact and consultation information."
       },
       { property: "og:title", content: "Privacy Policy | JRM Construction Landscaping Design" },
-      { property: "og:url", content: "https://jrmconstructionservicellc.com/privacy-policy" },
+      { property: "og:url", content: "https://www.jrmconstructionservicellc.com/privacy-policy" },
       { property: "og:type", content: "website" }
     ],
-    links: [{ rel: "canonical", href: "https://jrmconstructionservicellc.com/privacy-policy" }]
+    links: [{ rel: "canonical", href: "https://www.jrmconstructionservicellc.com/privacy-policy" }]
   }),
   component: PrivacyPolicyPage
 });
@@ -44,7 +44,7 @@ function PrivacyPolicyPage() {
             <section className="space-y-2">
               <h2 className="text-lg font-bold text-neutral-900 font-serif">1. Information We Collect</h2>
               <p>
-                When you request a free consultation, project estimate, or contact JRM Construction Landscaping Design through our website (<a href="https://jrmconstructionservicellc.com" className="text-[#577a4c] underline">jrmconstructionservicellc.com</a>), we collect the contact and project details you voluntarily provide, including your name, phone number, email address, property city or address, desired construction or landscaping services, and project description.
+                When you request a free consultation, project estimate, or contact JRM Construction Landscaping Design through our website (<a href="https://www.jrmconstructionservicellc.com" className="text-[#577a4c] underline">jrmconstructionservicellc.com</a>), we collect the contact and project details you voluntarily provide, including your name, phone number, email address, property city or address, desired construction or landscaping services, and project description.
               </p>
             </section>
 

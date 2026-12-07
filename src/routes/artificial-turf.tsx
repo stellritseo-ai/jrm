@@ -31,12 +31,12 @@ import logo from "@/assets/jrm-logo.png";
 export const Route = createFileRoute("/artificial-turf")({
   head: () => ({
     meta: [
-      { title: "Artificial Turf Installation San Antonio TX | Synthetic Grass | JRM" },
+      { title: "Artificial Turf Installation San Antonio TX | Pet Grass | JRM" },
       { name: "description", content: "Premium artificial turf, pet turf systems & custom backyard putting greens in San Antonio, TX. 35+ years experience. Free estimate. Call (210) 429-5526." },
-      { property: "og:title", content: "Artificial Turf Installation San Antonio TX | Synthetic Grass | JRM" },
+      { property: "og:title", content: "Artificial Turf Installation San Antonio TX | Pet Grass | JRM" },
       { property: "og:description", content: "Premium artificial turf, pet turf systems & custom backyard putting greens in San Antonio, TX. 35+ years experience. Free estimate. Call (210) 429-5526." },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://jrmconstructionservicellc.com/artificial-turf" },
+      { property: "og:url", content: "https://www.jrmconstructionservicellc.com/artificial-turf" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "Artificial Turf Installation San Antonio TX | JRM Construction" },
       { name: "twitter:description", content: "Low-maintenance synthetic turf, pet grass & putting greens in San Antonio & Hill Country." },
@@ -46,7 +46,7 @@ export const Route = createFileRoute("/artificial-turf")({
       { name: "ICBM", content: "29.424122, -98.493628" },
     ],
     links: [
-      { rel: "canonical", href: "https://jrmconstructionservicellc.com/artificial-turf" }
+      { rel: "canonical", href: "https://www.jrmconstructionservicellc.com/artificial-turf" }
     ]
   }),
   component: ArtificialTurfPage,

@@ -36,12 +36,12 @@ import heroBg from "@/assets/hero-patio.jpg";
 export const Route = createFileRoute("/design-service")({
   head: () => ({
     meta: [
-      { title: "3D Landscape & Architectural Design San Antonio TX | JRM Construction" },
-      { name: "description", content: "3D architectural renderings, custom landscape design & site planning in San Antonio, TX. Visualize your home remodel or outdoor living build before breaking ground. Call (210) 429-5526." },
-      { property: "og:title", content: "3D Landscape & Architectural Design San Antonio TX | JRM Construction" },
-      { property: "og:description", content: "3D architectural renderings, custom landscape design & site planning in San Antonio, TX. Visualize your home remodel or outdoor living build before breaking ground. Call (210) 429-5526." },
+      { title: "Landscape Design & 3D Renderings San Antonio TX | JRM" },
+      { name: "description", content: "Custom 3D landscape design, architectural renderings & site planning in San Antonio, TX. Visualize your remodel or outdoor living build first. Call (210) 429-5526." },
+      { property: "og:title", content: "Landscape Design & 3D Renderings San Antonio TX | JRM" },
+      { property: "og:description", content: "Custom 3D landscape design, architectural renderings & site planning in San Antonio, TX. Visualize your remodel or outdoor living build first. Call (210) 429-5526." },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://jrmconstructionservicellc.com/design-service" },
+      { property: "og:url", content: "https://www.jrmconstructionservicellc.com/design-service" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "3D Design & Space Planning San Antonio TX | JRM" },
       { name: "twitter:description", content: "Photorealistic 3D architectural renderings and master site planning in San Antonio & Hill Country." },
@@ -51,7 +51,7 @@ export const Route = createFileRoute("/design-service")({
       { name: "ICBM", content: "29.424122, -98.493628" },
     ],
     links: [
-      { rel: "canonical", href: "https://jrmconstructionservicellc.com/design-service" }
+      { rel: "canonical", href: "https://www.jrmconstructionservicellc.com/design-service" }
     ]
   }),
   component: DesignServicePage,
@@ -246,7 +246,7 @@ function DesignServicePage() {
               className="text-[32px] sm:text-4xl md:text-5xl lg:text-6xl font-extrabold text-white leading-tight capitalize tracking-tight drop-shadow-[0_2px_10px_rgba(0,0,0,0.5)]"
               style={{ fontFamily: "Georgia, serif" }}
             >
-              Professional Design &amp; Visualization Services
+              3D Landscape &amp; Architectural Design in San Antonio, TX
             </h1>
 
             <p className="mt-6 text-neutral-300 text-sm md:text-base leading-relaxed max-w-2xl font-light">

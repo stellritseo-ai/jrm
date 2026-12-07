@@ -31,12 +31,12 @@ import logo from "@/assets/jrm-logo.png";
 export const Route = createFileRoute("/landscape-lighting")({
   head: () => ({
     meta: [
-      { title: "Landscape Lighting Installation San Antonio TX | LED Outdoor Lights | JRM" },
+      { title: "Landscape Lighting San Antonio TX | LED Outdoor Lights | JRM" },
       { name: "description", content: "Custom low-voltage LED landscape lighting, architectural uplighting, patio lights & path illumination in San Antonio, TX. 35+ years experience. Call (210) 429-5526." },
-      { property: "og:title", content: "Landscape Lighting Installation San Antonio TX | LED Outdoor Lights | JRM" },
+      { property: "og:title", content: "Landscape Lighting San Antonio TX | LED Outdoor Lights | JRM" },
       { property: "og:description", content: "Custom low-voltage LED landscape lighting, architectural uplighting, patio lights & path illumination in San Antonio, TX. 35+ years experience. Call (210) 429-5526." },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://jrmconstructionservicellc.com/landscape-lighting" },
+      { property: "og:url", content: "https://www.jrmconstructionservicellc.com/landscape-lighting" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "Landscape Lighting San Antonio TX | JRM Construction" },
       { name: "twitter:description", content: "Custom low-voltage architectural and garden illumination across San Antonio & Hill Country." },
@@ -46,7 +46,7 @@ export const Route = createFileRoute("/landscape-lighting")({
       { name: "ICBM", content: "29.424122, -98.493628" },
     ],
     links: [
-      { rel: "canonical", href: "https://jrmconstructionservicellc.com/landscape-lighting" }
+      { rel: "canonical", href: "https://www.jrmconstructionservicellc.com/landscape-lighting" }
     ]
   }),
   component: LandscapeLightingPage,

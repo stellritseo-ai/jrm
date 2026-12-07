@@ -1,4 +1,4 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { createFileRoute, Link, redirect } from "@tanstack/react-router";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { FloatingChat } from "@/components/floating-chat";
@@ -20,8 +20,26 @@ import { trackPhoneClick } from "@/lib/analytics";
 import logo from "@/assets/jrm-logo.png";
 
 export const Route = createFileRoute("/blog/$slug")({
+  beforeLoad: ({ params }) => {
+    if (params.slug === "custom-outdoor-fireplace-design-guide") {
+      throw redirect({
+        to: "/blog/$slug",
+        params: { slug: "custom-outdoor-fireplace-design-san-antonio" },
+        replace: true,
+        statusCode: 301,
+      });
+    }
+  },
   head: ({ params }) => {
-    const post = getBlogPostBySlug(params.slug) || blogPosts[0];
+    const post = getBlogPostBySlug(params.slug);
+    if (!post) {
+      return {
+        meta: [
+          { title: "Article Not Found | JRM Construction Blog" },
+          { name: "robots", content: "noindex, nofollow" },
+        ],
+      };
+    }
     return {
       meta: [
         { title: post.metaTitle },
@@ -29,7 +47,7 @@ export const Route = createFileRoute("/blog/$slug")({
         { property: "og:title", content: post.metaTitle },
         { property: "og:description", content: post.metaDescription },
         { property: "og:type", content: "article" },
-        { property: "og:url", content: `https://jrmconstructionservicellc.com/blog/${post.slug}` },
+        { property: "og:url", content: `https://www.jrmconstructionservicellc.com/blog/${post.slug}` },
         { property: "article:published_time", content: post.publishedAt },
         { property: "article:modified_time", content: post.updatedAt || post.publishedAt },
         { property: "article:author", content: post.author },
@@ -38,7 +56,7 @@ export const Route = createFileRoute("/blog/$slug")({
         { name: "twitter:description", content: post.metaDescription }
       ],
       links: [
-        { rel: "canonical", href: `https://jrmconstructionservicellc.com/blog/${post.slug}` }
+        { rel: "canonical", href: `https://www.jrmconstructionservicellc.com/blog/${post.slug}` }
       ]
     };
   },
@@ -86,47 +104,47 @@ function BlogPostPage() {
             "@graph": [
               {
                 "@type": ["Article", "BlogPosting"],
-                "@id": `https://jrmconstructionservicellc.com/blog/${post.slug}#article`,
+                "@id": `https://www.jrmconstructionservicellc.com/blog/${post.slug}#article`,
                 "headline": post.title,
                 "description": post.metaDescription,
-                "url": `https://jrmconstructionservicellc.com/blog/${post.slug}`,
+                "url": `https://www.jrmconstructionservicellc.com/blog/${post.slug}`,
                 "datePublished": post.publishedAt,
                 "dateModified": post.updatedAt || post.publishedAt,
                 "author": {
                   "@type": "Person",
-                  "@id": "https://jrmconstructionservicellc.com/#robert-thompson",
+                  "@id": "https://www.jrmconstructionservicellc.com/#robert-thompson",
                   "name": post.author,
                   "jobTitle": post.authorRole,
-                  "url": "https://jrmconstructionservicellc.com/about",
+                  "url": "https://www.jrmconstructionservicellc.com/about",
                   "worksFor": {
-                    "@id": "https://jrmconstructionservicellc.com/#business"
+                    "@id": "https://www.jrmconstructionservicellc.com/#business"
                   }
                 },
                 "reviewedBy": {
                   "@type": "Person",
-                  "@id": "https://jrmconstructionservicellc.com/#robert-thompson",
+                  "@id": "https://www.jrmconstructionservicellc.com/#robert-thompson",
                   "name": post.reviewerName
                 },
                 "publisher": {
-                  "@id": "https://jrmconstructionservicellc.com/#business"
+                  "@id": "https://www.jrmconstructionservicellc.com/#business"
                 },
                 "mainEntityOfPage": {
                   "@type": "WebPage",
-                  "@id": `https://jrmconstructionservicellc.com/blog/${post.slug}`
+                  "@id": `https://www.jrmconstructionservicellc.com/blog/${post.slug}`
                 }
               },
               {
                 "@type": "BreadcrumbList",
-                "@id": `https://jrmconstructionservicellc.com/blog/${post.slug}#breadcrumb`,
+                "@id": `https://www.jrmconstructionservicellc.com/blog/${post.slug}#breadcrumb`,
                 "itemListElement": [
-                  { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jrmconstructionservicellc.com/" },
-                  { "@type": "ListItem", "position": 2, "name": "Blog & Cost Guides", "item": "https://jrmconstructionservicellc.com/blog" },
-                  { "@type": "ListItem", "position": 3, "name": post.title, "item": `https://jrmconstructionservicellc.com/blog/${post.slug}` }
+                  { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.jrmconstructionservicellc.com/" },
+                  { "@type": "ListItem", "position": 2, "name": "Blog & Cost Guides", "item": "https://www.jrmconstructionservicellc.com/blog" },
+                  { "@type": "ListItem", "position": 3, "name": post.title, "item": `https://www.jrmconstructionservicellc.com/blog/${post.slug}` }
                 ]
               },
               {
                 "@type": "FAQPage",
-                "@id": `https://jrmconstructionservicellc.com/blog/${post.slug}#faq`,
+                "@id": `https://www.jrmconstructionservicellc.com/blog/${post.slug}#faq`,
                 "mainEntity": post.faqs.map((faq) => ({
                   "@type": "Question",
                   "name": faq.q,

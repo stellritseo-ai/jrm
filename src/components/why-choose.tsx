@@ -1,3 +1,4 @@
+import { useEffect, useRef } from "react";
 import { useTranslation } from "@/context/translation-context";
 import { ClipboardList, Phone } from "lucide-react";
 import welBg from "@/assets/wel-bg.png";
@@ -5,6 +6,24 @@ import { motion } from "framer-motion";
 
 export function WhyChooseSection() {
   const { t } = useTranslation();
+  const videoRef = useRef<HTMLVideoElement>(null);
+
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video) return;
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          video.play().catch(() => {});
+        } else {
+          video.pause();
+        }
+      },
+      { threshold: 0.2 }
+    );
+    observer.observe(video);
+    return () => observer.disconnect();
+  }, []);
 
   const features = [
     { title: "whychoose.f1.title", desc: "whychoose.f1.desc" },
@@ -99,12 +118,14 @@ export function WhyChooseSection() {
             className="relative group rounded-2xl overflow-hidden shadow-lg border border-neutral-900/5 h-[360px] lg:h-[480px] lg:sticky lg:top-[40px] self-start w-full"
           >
             <video
+              ref={videoRef}
               src="https://res.cloudinary.com/dgpdydebp/video/upload/v1781722131/IMG_5476_n4xtt7.mp4"
               className="w-full h-full object-cover hover:scale-[1.03] transition-transform duration-500 ease-out"
-              autoPlay
               loop
               muted
               playsInline
+              preload="none"
+              aria-label="Custom outdoor covered pavilion craftsmanship by JRM Construction in San Antonio, TX"
             />
             {/* Premium Glassmorphic Overlay Card */}
             <div className="absolute bottom-4 left-4 right-4 bg-white/90 backdrop-blur-md border border-white/20 rounded-xl p-4 shadow-lg flex items-center justify-between select-none transition-all duration-300 group-hover:bottom-6 group-hover:bg-white/95 group-hover:shadow-xl">

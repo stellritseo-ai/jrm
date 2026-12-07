@@ -35,12 +35,12 @@ import logo from "@/assets/jrm-logo.png";
 export const Route = createFileRoute("/adu-services")({
   head: () => ({
     meta: [
-      { title: "ADU Builders San Antonio TX | Custom Accessory Dwelling Units | JRM" },
+      { title: "ADU Builders San Antonio TX | Guest Houses & Casitas | JRM" },
       { name: "description", content: "Custom detached ADU builders in San Antonio, TX. In-law suites, backyard cottages, casitas & garage conversions. 35+ years experience. Free consultation: (210) 429-5526." },
-      { property: "og:title", content: "ADU Builders San Antonio TX | Custom Accessory Dwelling Units | JRM" },
+      { property: "og:title", content: "ADU Builders San Antonio TX | Guest Houses & Casitas | JRM" },
       { property: "og:description", content: "Custom detached ADU builders in San Antonio, TX. In-law suites, backyard cottages, casitas & garage conversions. 35+ years experience. Free consultation: (210) 429-5526." },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://jrmconstructionservicellc.com/adu-services" },
+      { property: "og:url", content: "https://www.jrmconstructionservicellc.com/adu-services" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "ADU Builders San Antonio TX | JRM Construction" },
       { name: "twitter:description", content: "Turnkey accessory dwelling unit (ADU) and guest house construction in San Antonio & Hill Country." },
@@ -50,7 +50,7 @@ export const Route = createFileRoute("/adu-services")({
       { name: "ICBM", content: "29.424122, -98.493628" },
     ],
     links: [
-      { rel: "canonical", href: "https://jrmconstructionservicellc.com/adu-services" }
+      { rel: "canonical", href: "https://www.jrmconstructionservicellc.com/adu-services" }
     ]
   }),
   component: ADUServicesPage,

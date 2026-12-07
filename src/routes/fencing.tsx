@@ -31,12 +31,12 @@ import logo from "@/assets/jrm-logo.png";
 export const Route = createFileRoute("/fencing")({
   head: () => ({
     meta: [
-      { title: "Fence Company San Antonio TX | Custom Wood & Wrought Iron | JRM" },
+      { title: "Fence Installation San Antonio TX | Cedar & Iron | JRM" },
       { name: "description", content: "Custom wood privacy fences, wrought iron fencing, composite fences & automated gates in San Antonio, TX. 35+ years experience. Call (210) 429-5526." },
-      { property: "og:title", content: "Fence Company San Antonio TX | Custom Wood & Wrought Iron | JRM" },
+      { property: "og:title", content: "Fence Installation San Antonio TX | Cedar & Iron | JRM" },
       { property: "og:description", content: "Custom wood privacy fences, wrought iron fencing, composite fences & automated gates in San Antonio, TX. 35+ years experience. Call (210) 429-5526." },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://jrmconstructionservicellc.com/fencing" },
+      { property: "og:url", content: "https://www.jrmconstructionservicellc.com/fencing" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "Fence Company San Antonio TX | JRM Construction" },
       { name: "twitter:description", content: "Custom cedar, wrought iron, and composite privacy fences in San Antonio & Hill Country." },
@@ -46,7 +46,7 @@ export const Route = createFileRoute("/fencing")({
       { name: "ICBM", content: "29.424122, -98.493628" },
     ],
     links: [
-      { rel: "canonical", href: "https://jrmconstructionservicellc.com/fencing" }
+      { rel: "canonical", href: "https://www.jrmconstructionservicellc.com/fencing" }
     ]
   }),
   component: FencingPage,

@@ -30,12 +30,12 @@ import logo from "@/assets/jrm-logo.png";
 export const Route = createFileRoute("/covered-patios")({
   head: () => ({
     meta: [
-      { title: "Covered Patio Builder San Antonio TX | Custom Pergolas | JRM Construction" },
+      { title: "Covered Patio & Pergola Builders San Antonio TX | JRM" },
       { name: "description", content: "Custom covered patio roofs, solid pavilions, pergolas & outdoor shelters in San Antonio, TX. 35+ years experience. Free consultation. Call (210) 429-5526." },
-      { property: "og:title", content: "Covered Patio Builder San Antonio TX | Custom Pergolas | JRM Construction" },
+      { property: "og:title", content: "Covered Patio & Pergola Builders San Antonio TX | JRM" },
       { property: "og:description", content: "Custom covered patio roofs, solid pavilions, pergolas & outdoor shelters in San Antonio, TX. 35+ years experience. Free consultation. Call (210) 429-5526." },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://jrmconstructionservicellc.com/covered-patios" },
+      { property: "og:url", content: "https://www.jrmconstructionservicellc.com/covered-patios" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "Covered Patio Builder San Antonio TX | JRM Construction" },
       { name: "twitter:description", content: "Custom solid-roof patio covers, pergolas & outdoor living in San Antonio & Hill Country." },
@@ -45,7 +45,7 @@ export const Route = createFileRoute("/covered-patios")({
       { name: "ICBM", content: "29.424122, -98.493628" },
     ],
     links: [
-      { rel: "canonical", href: "https://jrmconstructionservicellc.com/covered-patios" }
+      { rel: "canonical", href: "https://www.jrmconstructionservicellc.com/covered-patios" }
     ]
   }),
   component: CoveredPatiosPage,
@@ -161,25 +161,25 @@ function CoveredPatiosPage() {
             "@graph": [
               {
                 "@type": "Service",
-                "@id": "https://jrmconstructionservicellc.com/covered-patios#service",
+                "@id": "https://www.jrmconstructionservicellc.com/covered-patios#service",
                 "name": "Covered Patio & Pergola Construction San Antonio TX",
                 "serviceType": "Covered Patio Builder",
-                "provider": { "@id": "https://jrmconstructionservicellc.com/#business" },
+                "provider": { "@id": "https://www.jrmconstructionservicellc.com/#business" },
                 "areaServed": "San Antonio, TX and 80-mile radius",
                 "description": "Custom covered patios, solid pavilions, cedar pergolas, and outdoor living structures designed for Texas weather."
               },
               {
                 "@type": "BreadcrumbList",
-                "@id": "https://jrmconstructionservicellc.com/covered-patios#breadcrumb",
+                "@id": "https://www.jrmconstructionservicellc.com/covered-patios#breadcrumb",
                 "itemListElement": [
-                  { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jrmconstructionservicellc.com/" },
-                  { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://jrmconstructionservicellc.com/services" },
-                  { "@type": "ListItem", "position": 3, "name": "Covered Patios", "item": "https://jrmconstructionservicellc.com/covered-patios" }
+                  { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.jrmconstructionservicellc.com/" },
+                  { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.jrmconstructionservicellc.com/services" },
+                  { "@type": "ListItem", "position": 3, "name": "Covered Patios", "item": "https://www.jrmconstructionservicellc.com/covered-patios" }
                 ]
               },
               {
                 "@type": "FAQPage",
-                "@id": "https://jrmconstructionservicellc.com/covered-patios#faq",
+                "@id": "https://www.jrmconstructionservicellc.com/covered-patios#faq",
                 "mainEntity": faqs.map((faq) => ({
                   "@type": "Question",
                   "name": faq.q,
@@ -231,7 +231,7 @@ function CoveredPatiosPage() {
               className="text-[32px] sm:text-4xl md:text-5xl lg:text-6xl font-extrabold text-white leading-tight capitalize tracking-tight drop-shadow-[0_2px_10px_rgba(0,0,0,0.5)]"
               style={{ fontFamily: "Georgia, serif" }}
             >
-              Custom Covered Patios in San Antonio
+              Covered Patio & Pergola Builders in San Antonio, TX
             </h1>
 
             {/* Subtitle */}

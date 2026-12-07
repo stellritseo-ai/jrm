@@ -1,8 +1,8 @@
 import { useState, useEffect } from "react";
-import banner1 from "@/assets/banner1.jpeg";
-import banner2 from "@/assets/banner2.png";
-import banner3 from "@/assets/banner3.png";
-import banner4 from "@/assets/banner4.jpeg";
+import banner1 from "@/assets/banner1.webp";
+import banner2 from "@/assets/banner2.webp";
+import banner3 from "@/assets/banner3.webp";
+import banner4 from "@/assets/banner4.webp";
 import { useTranslation } from "@/context/translation-context";
 import { ClipboardList, Phone, Compass, Trees } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
@@ -127,9 +127,10 @@ export function HeroSection() {
               className="text-[24px] sm:text-[30px] md:text-[36px] lg:text-[42px] xl:text-[46px] leading-[1.2] font-extrabold tracking-tight drop-shadow-[0_2px_8px_rgba(0,0,0,0.3)]"
               style={{ fontFamily: "Georgia, serif" }}
             >
-              {t("hero.title").split("\n").map((line, i) => (
+              {t("hero.title").split("\n").map((line, i, arr) => (
                 <span key={i} className="block">
                   {line}
+                  {i < arr.length - 1 ? " " : ""}
                 </span>
               ))}
             </motion.h1>

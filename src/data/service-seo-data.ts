@@ -129,6 +129,7 @@ export const SERVICE_SEO_DATA: Record<string, ServiceSeoEntry> = {
       { name: "ADU Services", to: "/adu-services", desc: "Turnkey detached guest houses, casitas, and garage apartments." }
     ],
     relatedBlogSlugs: [
+      "home-remodeling-cost-san-antonio",
       "kitchen-remodeling-costs-san-antonio",
       "adu-construction-planning-texas"
     ]
@@ -208,6 +209,7 @@ export const SERVICE_SEO_DATA: Record<string, ServiceSeoEntry> = {
       { name: "3D Design Service", to: "/design-service", desc: "Visualize floor plans, finishes, and elevations before demolition." }
     ],
     relatedBlogSlugs: [
+      "home-remodeling-cost-san-antonio",
       "kitchen-remodeling-costs-san-antonio",
       "adu-construction-planning-texas"
     ]
@@ -336,7 +338,7 @@ export const SERVICE_SEO_DATA: Record<string, ServiceSeoEntry> = {
         detail: "We build revenue-generating covered dining patios, commercial outdoor bars, architectural lighting, and perimeter fencing for San Antonio restaurants and venues."
       }
     ],
-    featuredCaseStudyId: "helotes-retaining-wall-flagstone-hardscape",
+    featuredCaseStudyId: "san-antonio-medical-center-commercial-buildout",
     beforeState:
       "Unimproved commercial frontage and sloped exterior perimeter suffering from stormwater erosion and non-compliant pedestrian walkways.",
     afterState:
@@ -344,7 +346,7 @@ export const SERVICE_SEO_DATA: Record<string, ServiceSeoEntry> = {
     testimonials: [
       {
         quote: "JRM completed our office suite remodel and upgraded our exterior entry walkways and xeriscaping on time and within budget. Having one contractor handle both interior and exterior scopes was huge.",
-        author: "straton Commercial Properties",
+        author: "Straton Commercial Properties",
         city: "San Antonio, TX",
         citySlug: "san-antonio-tx",
         projectSummary: "Office Finish-Out & Exterior Hardscape"
@@ -1323,6 +1325,7 @@ export const SERVICE_SEO_DATA: Record<string, ServiceSeoEntry> = {
       { name: "Landscape Lighting", to: "/landscape-lighting", desc: "Highlight ornamental trees and garden beds after sunset." }
     ],
     relatedBlogSlugs: [
+      "drought-tolerant-landscaping-san-antonio",
       "landscaping-ideas-san-antonio-homes",
       "texas-backyard-landscaping-ideas"
     ]
@@ -1553,7 +1556,7 @@ export const SERVICE_SEO_DATA: Record<string, ServiceSeoEntry> = {
       },
       {
         quote: "We had JRM add under-cap lights to our retaining wall and recessed lights in our covered patio in Boerne. The warm 2700K glow is relaxing and zero glare.",
-        author: "glenn P.",
+        author: "Glenn P.",
         city: "Boerne, TX",
         citySlug: "boerne-tx",
         projectSummary: "Patio, Retaining Wall & Pathway LED System"
@@ -1584,6 +1587,7 @@ export const SERVICE_SEO_DATA: Record<string, ServiceSeoEntry> = {
       { name: "Outdoor Kitchens", to: "/outdoor-kitchens", desc: "Task lighting over grills and under-counter bar LED strips." }
     ],
     relatedBlogSlugs: [
+      "landscape-lighting-ideas-san-antonio",
       "texas-backyard-landscaping-ideas",
       "landscaping-ideas-san-antonio-homes"
     ]

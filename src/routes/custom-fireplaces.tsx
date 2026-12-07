@@ -31,12 +31,12 @@ import logo from "@/assets/jrm-logo.png";
 export const Route = createFileRoute("/custom-fireplaces")({
   head: () => ({
     meta: [
-      { title: "Custom Fireplaces San Antonio TX | Outdoor Fire Pits | JRM Construction" },
+      { title: "Outdoor Fireplace Builders San Antonio TX | Fire Pits | JRM" },
       { name: "description", content: "Custom indoor stone fireplaces, outdoor fireplaces & gas fire pits in San Antonio, TX. 35+ years master masonry craftsmanship. Call (210) 429-5526." },
-      { property: "og:title", content: "Custom Fireplaces San Antonio TX | Outdoor Fire Pits | JRM Construction" },
+      { property: "og:title", content: "Outdoor Fireplace Builders San Antonio TX | Fire Pits | JRM" },
       { property: "og:description", content: "Custom indoor stone fireplaces, outdoor fireplaces & gas fire pits in San Antonio, TX. 35+ years master masonry craftsmanship. Call (210) 429-5526." },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://jrmconstructionservicellc.com/custom-fireplaces" },
+      { property: "og:url", content: "https://www.jrmconstructionservicellc.com/custom-fireplaces" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "Custom Fireplaces San Antonio TX | JRM Construction" },
       { name: "twitter:description", content: "Master-crafted indoor & outdoor masonry fireplaces in San Antonio & Hill Country." },
@@ -46,7 +46,7 @@ export const Route = createFileRoute("/custom-fireplaces")({
       { name: "ICBM", content: "29.424122, -98.493628" },
     ],
     links: [
-      { rel: "canonical", href: "https://jrmconstructionservicellc.com/custom-fireplaces" }
+      { rel: "canonical", href: "https://www.jrmconstructionservicellc.com/custom-fireplaces" }
     ]
   }),
   component: CustomFireplacesPage,
@@ -182,7 +182,7 @@ function CustomFireplacesPage() {
               className="text-[32px] sm:text-4xl md:text-5xl lg:text-6xl font-extrabold text-white leading-tight capitalize tracking-tight drop-shadow-[0_2px_10px_rgba(0,0,0,0.5)]"
               style={{ fontFamily: "Georgia, serif" }}
             >
-              Custom Fireplace Builder in San Antonio, TX
+              Outdoor & Custom Fireplace Builders in San Antonio, TX
             </h1>
 
             {/* Subtitle */}

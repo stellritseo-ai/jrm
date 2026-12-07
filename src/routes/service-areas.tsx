@@ -20,12 +20,12 @@ import heroBg from "@/assets/hero-patio.jpg";
 export const Route = createFileRoute("/service-areas")({
   head: () => ({
     meta: [
-      { title: "Service Areas | General Contractor in San Antonio & 80-Mile Radius | JRM Construction" },
+      { title: "Service Areas | San Antonio & Hill Country Contractors | JRM" },
       { name: "description", content: "Explore JRM Construction's 80-mile service radius across San Antonio, Boerne, New Braunfels, Schertz, Seguin, Canyon Lake, Kerrville & Fredericksburg. Call (210) 429-5526." },
-      { property: "og:title", content: "Service Areas | General Contractor in San Antonio & 80-Mile Radius | JRM Construction" },
+      { property: "og:title", content: "Service Areas | San Antonio & Hill Country Contractors | JRM" },
       { property: "og:description", content: "Explore JRM Construction's 80-mile service radius across San Antonio, Boerne, New Braunfels, Schertz, Seguin, Canyon Lake, Kerrville & Fredericksburg. Call (210) 429-5526." },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://jrmconstructionservicellc.com/service-areas" },
+      { property: "og:url", content: "https://www.jrmconstructionservicellc.com/service-areas" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "Service Areas | JRM Construction Landscaping Design" },
       { name: "twitter:description", content: "Proudly serving San Antonio and surrounding Texas Hill Country communities within an 80-mile radius." },
@@ -35,7 +35,7 @@ export const Route = createFileRoute("/service-areas")({
       { name: "ICBM", content: "29.424122, -98.493628" }
     ],
     links: [
-      { rel: "canonical", href: "https://jrmconstructionservicellc.com/service-areas" }
+      { rel: "canonical", href: "https://www.jrmconstructionservicellc.com/service-areas" }
     ]
   }),
   component: ServiceAreasPage,
@@ -117,35 +117,35 @@ function ServiceAreasPage() {
             "@graph": [
               {
                 "@type": "WebPage",
-                "@id": "https://jrmconstructionservicellc.com/service-areas#webpage",
-                "url": "https://jrmconstructionservicellc.com/service-areas",
+                "@id": "https://www.jrmconstructionservicellc.com/service-areas#webpage",
+                "url": "https://www.jrmconstructionservicellc.com/service-areas",
                 "name": "JRM Construction Regional Service Areas (80-Mile Radius)",
                 "description": "Comprehensive regional coverage for general contracting, remodeling, and outdoor living across San Antonio and Central Texas.",
                 "isPartOf": {
-                  "@id": "https://jrmconstructionservicellc.com/#website"
+                  "@id": "https://www.jrmconstructionservicellc.com/#website"
                 }
               },
               {
                 "@type": "BreadcrumbList",
-                "@id": "https://jrmconstructionservicellc.com/service-areas#breadcrumb",
+                "@id": "https://www.jrmconstructionservicellc.com/service-areas#breadcrumb",
                 "itemListElement": [
                   {
                     "@type": "ListItem",
                     "position": 1,
                     "name": "Home",
-                    "item": "https://jrmconstructionservicellc.com/"
+                    "item": "https://www.jrmconstructionservicellc.com/"
                   },
                   {
                     "@type": "ListItem",
                     "position": 2,
                     "name": "Service Areas",
-                    "item": "https://jrmconstructionservicellc.com/service-areas"
+                    "item": "https://www.jrmconstructionservicellc.com/service-areas"
                   }
                 ]
               },
               {
                 "@type": "FAQPage",
-                "@id": "https://jrmconstructionservicellc.com/service-areas#faq",
+                "@id": "https://www.jrmconstructionservicellc.com/service-areas#faq",
                 "mainEntity": faqs.map(f => ({
                   "@type": "Question",
                   "name": f.q,

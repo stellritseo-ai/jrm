@@ -40,12 +40,12 @@ import logo from "@/assets/jrm-logo.png";
 export const Route = createFileRoute("/general-contracting")({
   head: () => ({
     meta: [
-      { title: "General Contracting Services San Antonio TX | Licensed Contractor | JRM Construction" },
+      { title: "General Contractor San Antonio TX | Licensed Builder | JRM" },
       { name: "description", content: "San Antonio's trusted licensed, insured & bonded general contracting services. 35+ years experience in turnkey residential & commercial construction. Call (210) 429-5526." },
-      { property: "og:title", content: "General Contracting Services San Antonio TX | Licensed Contractor | JRM Construction" },
+      { property: "og:title", content: "General Contractor San Antonio TX | Licensed Builder | JRM" },
       { property: "og:description", content: "San Antonio's trusted licensed, insured & bonded general contracting services. 35+ years experience in turnkey residential & commercial construction. Call (210) 429-5526." },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://jrmconstructionservicellc.com/general-contracting" },
+      { property: "og:url", content: "https://www.jrmconstructionservicellc.com/general-contracting" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "General Contractor San Antonio TX | JRM Construction Services LLC" },
       { name: "twitter:description", content: "35+ years of trusted general contracting in San Antonio & 80-mile radius. Owner Robert Thompson oversees every project." },
@@ -55,7 +55,7 @@ export const Route = createFileRoute("/general-contracting")({
       { name: "ICBM", content: "29.424122, -98.493628" }
     ],
     links: [
-      { rel: "canonical", href: "https://jrmconstructionservicellc.com/general-contracting" }
+      { rel: "canonical", href: "https://www.jrmconstructionservicellc.com/general-contracting" }
     ]
   }),
   component: GeneralContractingPage,
@@ -173,11 +173,11 @@ function GeneralContractingPage() {
             "@graph": [
               {
                 "@type": "Service",
-                "@id": "https://jrmconstructionservicellc.com/general-contracting#service",
+                "@id": "https://www.jrmconstructionservicellc.com/general-contracting#service",
                 "name": "General Contracting Services San Antonio TX",
                 "serviceType": "General Contractor & Turnkey Construction",
                 "provider": {
-                  "@id": "https://jrmconstructionservicellc.com/#business"
+                  "@id": "https://www.jrmconstructionservicellc.com/#business"
                 },
                 "areaServed": [
                   { "@type": "City", "name": "San Antonio" },
@@ -201,31 +201,31 @@ function GeneralContractingPage() {
               },
               {
                 "@type": "BreadcrumbList",
-                "@id": "https://jrmconstructionservicellc.com/general-contracting#breadcrumb",
+                "@id": "https://www.jrmconstructionservicellc.com/general-contracting#breadcrumb",
                 "itemListElement": [
                   {
                     "@type": "ListItem",
                     "position": 1,
                     "name": "Home",
-                    "item": "https://jrmconstructionservicellc.com/"
+                    "item": "https://www.jrmconstructionservicellc.com/"
                   },
                   {
                     "@type": "ListItem",
                     "position": 2,
                     "name": "Services",
-                    "item": "https://jrmconstructionservicellc.com/services"
+                    "item": "https://www.jrmconstructionservicellc.com/services"
                   },
                   {
                     "@type": "ListItem",
                     "position": 3,
                     "name": "General Contracting",
-                    "item": "https://jrmconstructionservicellc.com/general-contracting"
+                    "item": "https://www.jrmconstructionservicellc.com/general-contracting"
                   }
                 ]
               },
               {
                 "@type": "FAQPage",
-                "@id": "https://jrmconstructionservicellc.com/general-contracting#faq",
+                "@id": "https://www.jrmconstructionservicellc.com/general-contracting#faq",
                 "mainEntity": faqs.map(f => ({
                   "@type": "Question",
                   "name": f.q,
@@ -266,7 +266,7 @@ function GeneralContractingPage() {
               className="text-[32px] sm:text-4xl md:text-5xl lg:text-6xl font-extrabold text-white leading-tight tracking-tight drop-shadow-md"
               style={{ fontFamily: "Georgia, serif" }}
             >
-              General Contracting Services in San Antonio, TX
+              General Contractor & Construction Services in San Antonio, TX
             </h1>
 
             <p className="mt-6 text-sm md:text-base text-neutral-300 font-light leading-relaxed max-w-3xl mx-auto">

@@ -64,4 +64,4 @@ Disallow: /dashboard
 Disallow: /login
 
 # Sitemaps
-Sitemap: https://jrmconstructionservicellc.com/sitemap.xml
+Sitemap: https://www.jrmconstructionservicellc.com/sitemap.xml

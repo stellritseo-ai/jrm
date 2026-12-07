@@ -18,38 +18,38 @@ import { FloatingChat } from "@/components/floating-chat";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Construction, Landscaping & Outdoor Living Contractors in San Antonio, TX | JRM Construction" },
+      { title: "Construction & Landscaping Contractor San Antonio TX | JRM" },
       {
         name: "description",
         content:
-          "JRM Construction Landscaping Design is San Antonio's licensed, insured & bonded general contractor, home remodeler, and outdoor living builder. 35+ years experience led by owner Robert Thompson. Custom outdoor kitchens, covered patios, hardscaping, stamped concrete & landscaping. Call (210) 429-5526."
+          "Licensed San Antonio construction, remodeling & landscaping contractor with 35+ years experience. Outdoor kitchens, covered patios & hardscapes. Call (210) 429-5526."
       },
-      { property: "og:title", content: "Construction, Landscaping & Outdoor Living Contractors in San Antonio, TX | JRM Construction" },
+      { property: "og:title", content: "Construction & Landscaping Contractor San Antonio TX | JRM" },
       {
         property: "og:description",
         content:
-          "35+ years of owner-led general contracting, house remodeling, outdoor kitchens, covered patios, hardscaping, and landscaping across San Antonio, Alamo Heights, Boerne & New Braunfels. Free consultation: (210) 429-5526."
+          "35+ years of owner-led general contracting, house remodeling, outdoor kitchens, covered patios, hardscaping, and landscaping across San Antonio & Hill Country."
       },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://jrmconstructionservicellc.com" },
+      { property: "og:url", content: "https://www.jrmconstructionservicellc.com/" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Construction, Landscaping & Outdoor Living Contractors in San Antonio, TX | JRM" },
+      { name: "twitter:title", content: "Construction & Landscaping Contractor San Antonio TX | JRM" },
       {
         name: "twitter:description",
         content:
           "Licensed general contracting, house remodeling, outdoor kitchens, covered patios, and landscaping in San Antonio, TX. Led by Robert Thompson since 1989."
       },
-      { property: "og:image", content: "https://jrmconstructionservicellc.com/assets/og-image.jpg" },
+      { property: "og:image", content: "https://www.jrmconstructionservicellc.com/assets/og-image.jpg" },
       { property: "og:image:width", content: "1200" },
       { property: "og:image:height", content: "630" },
-      { name: "twitter:image", content: "https://jrmconstructionservicellc.com/assets/og-image.jpg" },
+      { name: "twitter:image", content: "https://www.jrmconstructionservicellc.com/assets/og-image.jpg" },
       { name: "geo.region", content: "US-TX" },
       { name: "geo.placename", content: "San Antonio, TX" },
       { name: "geo.position", content: "29.424122;-98.493628" },
       { name: "ICBM", content: "29.424122, -98.493628" }
     ],
     links: [
-      { rel: "canonical", href: "https://jrmconstructionservicellc.com" }
+      { rel: "canonical", href: "https://www.jrmconstructionservicellc.com/" }
     ],
     scripts: [
       {
@@ -59,16 +59,16 @@ export const Route = createFileRoute("/")({
           "@graph": [
             {
               "@type": "WebPage",
-              "@id": "https://jrmconstructionservicellc.com/#webpage",
-              "url": "https://jrmconstructionservicellc.com",
+              "@id": "https://www.jrmconstructionservicellc.com/#webpage",
+              "url": "https://www.jrmconstructionservicellc.com",
               "name": "Construction, Landscaping & Outdoor Living Contractors in San Antonio, TX | JRM Construction",
               "description": "Licensed, insured, and bonded general contracting, house remodeling, outdoor kitchens, covered patios, hardscaping, and landscaping in San Antonio, TX.",
-              "isPartOf": { "@id": "https://jrmconstructionservicellc.com/#website" },
-              "about": { "@id": "https://jrmconstructionservicellc.com/#business" }
+              "isPartOf": { "@id": "https://www.jrmconstructionservicellc.com/#website" },
+              "about": { "@id": "https://www.jrmconstructionservicellc.com/#business" }
             },
             {
               "@type": "FAQPage",
-              "@id": "https://jrmconstructionservicellc.com/#faq",
+              "@id": "https://www.jrmconstructionservicellc.com/#faq",
               "mainEntity": [
                 {
                   "@type": "Question",

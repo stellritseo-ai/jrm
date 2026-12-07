@@ -82,14 +82,24 @@ export function ReviewsSection() {
             className="w-full max-w-[320px] mb-6 object-contain rounded-xl"
           />
 
-          {/* CTA Button */}
-          <Link
-            to="/reviews"
-            className="inline-flex items-center gap-2 justify-center bg-gradient-to-r from-[#2c241d] to-[#1a1511] hover:from-[#3d3228] hover:to-[#221c16] text-white text-[11px] md:text-xs font-bold uppercase tracking-widest rounded-full px-8 py-4 transition-all duration-300 shadow-[0_4px_14px_rgba(34,28,22,0.25)] hover:scale-[1.02] active:scale-[0.98] cursor-pointer"
-          >
-            <span>{t("reviews.readall")}</span>
-            <ArrowRight className="w-3.5 h-3.5" />
-          </Link>
+          {/* CTA Buttons */}
+          <div className="flex flex-wrap items-center justify-center lg:justify-start gap-3">
+            <Link
+              to="/reviews"
+              className="inline-flex items-center gap-2 justify-center bg-gradient-to-r from-[#2c241d] to-[#1a1511] hover:from-[#3d3228] hover:to-[#221c16] text-white text-[11px] md:text-xs font-bold uppercase tracking-widest rounded-full px-7 py-3.5 transition-all duration-300 shadow-[0_4px_14px_rgba(34,28,22,0.25)] hover:scale-[1.02] active:scale-[0.98] cursor-pointer"
+            >
+              <span>{t("reviews.readall")}</span>
+              <ArrowRight className="w-3.5 h-3.5" />
+            </Link>
+            <a
+              href="https://share.google/6vds1ZiCWaO22GYBu"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 justify-center border border-[#577a4c]/30 bg-[#577a4c]/10 hover:bg-[#577a4c] text-[#3d5636] hover:text-white text-[11px] md:text-xs font-bold uppercase tracking-wider rounded-full px-5 py-3.5 transition-all duration-300"
+            >
+              <span>Google Business Profile</span>
+            </a>
+          </div>
         </div>
 
         {/* Right Column: Non-Duplicated Client Testimonials Grid */}

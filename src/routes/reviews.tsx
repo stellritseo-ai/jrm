@@ -28,7 +28,7 @@ export const Route = createFileRoute("/reviews")({
       { property: "og:title", content: "Customer Reviews & Testimonials | JRM Construction San Antonio TX" },
       { property: "og:description", content: "Read verified 5-star customer reviews for JRM Construction Services LLC. Over 35 years of trusted general contracting & remodeling in San Antonio, TX." },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://jrmconstructionservicellc.com/reviews" },
+      { property: "og:url", content: "https://www.jrmconstructionservicellc.com/reviews" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "Customer Reviews | JRM Construction San Antonio TX" },
       { name: "twitter:description", content: "35+ years of verified 5-star client satisfaction across San Antonio & Central Texas." },
@@ -38,7 +38,7 @@ export const Route = createFileRoute("/reviews")({
       { name: "ICBM", content: "29.424122, -98.493628" },
     ],
     links: [
-      { rel: "canonical", href: "https://jrmconstructionservicellc.com/reviews" }
+      { rel: "canonical", href: "https://www.jrmconstructionservicellc.com/reviews" }
     ]
   }),
   component: ReviewsPage,
@@ -180,18 +180,18 @@ function ReviewsPage() {
             "@graph": [
               {
                 "@type": "WebPage",
-                "@id": "https://jrmconstructionservicellc.com/reviews#webpage",
-                "url": "https://jrmconstructionservicellc.com/reviews",
+                "@id": "https://www.jrmconstructionservicellc.com/reviews#webpage",
+                "url": "https://www.jrmconstructionservicellc.com/reviews",
                 "name": "Customer Reviews & Testimonials | JRM Construction",
                 "description": "Verified 5-star customer testimonials and reviews for JRM Construction Services LLC in San Antonio, TX.",
-                "isPartOf": { "@id": "https://jrmconstructionservicellc.com/#website" }
+                "isPartOf": { "@id": "https://www.jrmconstructionservicellc.com/#website" }
               },
               {
                 "@type": "BreadcrumbList",
-                "@id": "https://jrmconstructionservicellc.com/reviews#breadcrumb",
+                "@id": "https://www.jrmconstructionservicellc.com/reviews#breadcrumb",
                 "itemListElement": [
-                  { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jrmconstructionservicellc.com/" },
-                  { "@type": "ListItem", "position": 2, "name": "Reviews", "item": "https://jrmconstructionservicellc.com/reviews" }
+                  { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.jrmconstructionservicellc.com/" },
+                  { "@type": "ListItem", "position": 2, "name": "Reviews", "item": "https://www.jrmconstructionservicellc.com/reviews" }
                 ]
               }
             ]
@@ -239,6 +239,25 @@ function ReviewsPage() {
             <p className="mt-6 text-sm md:text-base text-neutral-300 font-light leading-relaxed max-w-3xl mx-auto">
               For over 35 years, JRM Construction Landscaping Design has been built on a foundation of trust, quality craftsmanship, and satisfied clients. We're honored to share the words of those who have entrusted their vision to owner Robert Thompson and our dedicated team.
             </p>
+
+            {/* Google Business Profile CTA */}
+            <div className="mt-8 flex flex-wrap items-center justify-center gap-3.5">
+              <a
+                href="https://share.google/6vds1ZiCWaO22GYBu"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-full bg-[#577a4c] hover:bg-[#46653c] px-6 py-3 text-white text-xs sm:text-sm font-bold tracking-wide shadow-lg transition-all hover:scale-[1.03]"
+              >
+                <Star className="w-4 h-4 text-amber-300 fill-current" />
+                <span>View &amp; Leave a Review on Google</span>
+              </a>
+              <Link
+                to="/lets-talk"
+                className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 hover:bg-white/20 backdrop-blur-md px-6 py-3 text-white text-xs sm:text-sm font-bold transition-all"
+              >
+                <span>Request a Free Consultation</span>
+              </Link>
+            </div>
           </motion.div>
 
           {/* Scroll Down Vertical Indicator */}

@@ -154,6 +154,14 @@ export function SiteFooter() {
               >
                 <span>Free Estimate</span>
               </Link>
+              <a
+                href="https://share.google/6vds1ZiCWaO22GYBu"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 rounded-full bg-white/5 border border-white/10 px-3.5 py-1.5 text-xs font-bold text-neutral-300 hover:bg-white/10 hover:text-white transition-all duration-200"
+              >
+                <span>Google Business Profile</span>
+              </a>
             </div>
           </div>
         </div>

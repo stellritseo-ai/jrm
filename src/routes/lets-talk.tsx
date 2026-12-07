@@ -35,13 +35,13 @@ export const Route = createFileRoute("/lets-talk")({
       { property: "og:title", content: "Schedule a Consultation | JRM Construction San Antonio TX" },
       { property: "og:description", content: "Connect with owner Robert Thompson for premium remodeling and landscape solutions across San Antonio & 80-mile radius." },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://jrmconstructionservicellc.com/lets-talk" },
+      { property: "og:url", content: "https://www.jrmconstructionservicellc.com/lets-talk" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "Schedule Consultation | JRM Construction San Antonio" },
       { name: "twitter:description", content: "Free estimates & design consultations with licensed master contractor Robert Thompson." }
     ],
     links: [
-      { rel: "canonical", href: "https://jrmconstructionservicellc.com/lets-talk" }
+      { rel: "canonical", href: "https://www.jrmconstructionservicellc.com/lets-talk" }
     ]
   }),
   component: LetUsTalkPage,

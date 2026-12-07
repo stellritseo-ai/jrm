@@ -33,16 +33,16 @@ import logo from "@/assets/jrm-logo.png";
 export const Route = createFileRoute("/house-remodeling")({
   head: () => ({
     meta: [
-      { title: "House Remodeling San Antonio | Kitchen & Bathroom Renovations | JRM Construction" },
-      { name: "description", content: "Transform your home with expert remodeling services in San Antonio. 35 years of experience in kitchen remodels, bathroom renovations & whole-home renovations. Licensed & insured. Free consultation. Call (210) 429-5526." },
-      { property: "og:title", content: "House Remodeling San Antonio | Kitchen & Bathroom Renovations | JRM Construction" },
-      { property: "og:description", content: "Transform your home with expert remodeling services in San Antonio. 35 years of experience in kitchen remodels, bathroom renovations & whole-home renovations. Licensed & insured. Free consultation. Call (210) 429-5526." },
+      { title: "Home, Kitchen & Bathroom Remodeling San Antonio TX | JRM" },
+      { name: "description", content: "Licensed home, kitchen & bathroom remodeling contractors in San Antonio, TX. 35+ years experience led by Robert Thompson. Free estimate: (210) 429-5526." },
+      { property: "og:title", content: "Home, Kitchen & Bathroom Remodeling San Antonio TX | JRM" },
+      { property: "og:description", content: "Licensed home, kitchen & bathroom remodeling contractors in San Antonio, TX. 35+ years experience led by Robert Thompson. Free estimate: (210) 429-5526." },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://jrmconstructionservicellc.com/house-remodeling" },
+      { property: "og:url", content: "https://www.jrmconstructionservicellc.com/house-remodeling" },
       { name: "twitter:card", content: "summary_large_image" }
     ],
     links: [
-      { rel: "canonical", href: "https://jrmconstructionservicellc.com/house-remodeling" }
+      { rel: "canonical", href: "https://www.jrmconstructionservicellc.com/house-remodeling" }
     ]
   }),
   component: HouseRemodelingPage,
@@ -173,7 +173,7 @@ function HouseRemodelingPage() {
                 "@type": "Service",
                 "serviceType": "House Remodeling",
                 "provider": {
-                  "@id": "https://jrmconstructionservicellc.com/#business"
+                  "@id": "https://www.jrmconstructionservicellc.com/#business"
                 },
                 "areaServed": "San Antonio, TX",
                 "description": "Full-service house remodeling including kitchen remodels, bathroom renovations, master suites, and room additions in San Antonio.",
@@ -186,14 +186,14 @@ function HouseRemodelingPage() {
               {
                 "@type": "BreadcrumbList",
                 "itemListElement": [
-                  { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jrmconstructionservicellc.com/" },
-                  { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://jrmconstructionservicellc.com/services" },
-                  { "@type": "ListItem", "position": 3, "name": "House Remodeling", "item": "https://jrmconstructionservicellc.com/house-remodeling" }
+                  { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.jrmconstructionservicellc.com/" },
+                  { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.jrmconstructionservicellc.com/services" },
+                  { "@type": "ListItem", "position": 3, "name": "House Remodeling", "item": "https://www.jrmconstructionservicellc.com/house-remodeling" }
                 ]
               },
               {
                 "@type": "FAQPage",
-                "@id": "https://jrmconstructionservicellc.com/house-remodeling#faq",
+                "@id": "https://www.jrmconstructionservicellc.com/house-remodeling#faq",
                 "mainEntity": faqs.map((faq) => ({
                   "@type": "Question",
                   "name": faq.q,
@@ -245,7 +245,7 @@ function HouseRemodelingPage() {
               className="text-[32px] sm:text-4xl md:text-5xl lg:text-6xl font-extrabold text-white leading-tight capitalize tracking-tight drop-shadow-[0_2px_10px_rgba(0,0,0,0.5)]"
               style={{ fontFamily: "Georgia, serif" }}
             >
-              House Remodeling Services in San Antonio
+              Home, Kitchen & Bathroom Remodeling in San Antonio, TX
             </h1>
 
             {/* Subtitle */}

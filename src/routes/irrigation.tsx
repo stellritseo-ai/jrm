@@ -35,7 +35,7 @@ export const Route = createFileRoute("/irrigation")({
       { property: "og:title", content: "Sprinkler Repair & Irrigation Services San Antonio TX | JRM" },
       { property: "og:description", content: "Professional sprinkler repair, smart irrigation installation & drip system design in San Antonio, TX. 35+ years experience. Free estimate. Call (210) 429-5526." },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://jrmconstructionservicellc.com/irrigation" },
+      { property: "og:url", content: "https://www.jrmconstructionservicellc.com/irrigation" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "Sprinkler & Irrigation Services San Antonio TX | JRM" },
       { name: "twitter:description", content: "Water-wise sprinkler design, drip systems, and smart controller upgrades in San Antonio, TX." },
@@ -45,7 +45,7 @@ export const Route = createFileRoute("/irrigation")({
       { name: "ICBM", content: "29.424122, -98.493628" },
     ],
     links: [
-      { rel: "canonical", href: "https://jrmconstructionservicellc.com/irrigation" }
+      { rel: "canonical", href: "https://www.jrmconstructionservicellc.com/irrigation" }
     ]
   }),
   component: IrrigationPage,

@@ -20,7 +20,7 @@ import logo from "@/assets/jrm-logo.png";
 export const Route = createFileRoute("/blog/")({
   head: () => ({
     meta: [
-      { title: "San Antonio Construction, Remodeling & Landscaping Guides | JRM Construction Blog" },
+      { title: "San Antonio Construction & Landscaping Guides | JRM Blog" },
       {
         name: "description",
         content:
@@ -33,11 +33,11 @@ export const Route = createFileRoute("/blog/")({
           "Practical cost breakdowns, material comparisons, and Texas soil & climate advice from owner Robert Thompson."
       },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://jrmconstructionservicellc.com/blog" },
+      { property: "og:url", content: "https://www.jrmconstructionservicellc.com/blog" },
       { name: "twitter:card", content: "summary_large_image" }
     ],
     links: [
-      { rel: "canonical", href: "https://jrmconstructionservicellc.com/blog" }
+      { rel: "canonical", href: "https://www.jrmconstructionservicellc.com/blog" }
     ]
   }),
   component: BlogHubPage
@@ -82,30 +82,30 @@ function BlogHubPage() {
             "@graph": [
               {
                 "@type": "Blog",
-                "@id": "https://jrmconstructionservicellc.com/blog/#blog",
+                "@id": "https://www.jrmconstructionservicellc.com/blog/#blog",
                 "name": "JRM Construction Landscaping Design Resource & Cost Guide Library",
                 "description": "Original construction, remodeling, hardscaping, and outdoor living guides for San Antonio and South Central Texas homeowners.",
-                "url": "https://jrmconstructionservicellc.com/blog",
+                "url": "https://www.jrmconstructionservicellc.com/blog",
                 "publisher": {
-                  "@id": "https://jrmconstructionservicellc.com/#business"
+                  "@id": "https://www.jrmconstructionservicellc.com/#business"
                 },
                 "blogPost": blogPosts.map((post) => ({
                   "@type": "BlogPosting",
                   "headline": post.title,
                   "description": post.excerpt,
-                  "url": `https://jrmconstructionservicellc.com/blog/${post.slug}`,
+                  "url": `https://www.jrmconstructionservicellc.com/blog/${post.slug}`,
                   "datePublished": post.publishedAt,
                   "dateModified": post.updatedAt || post.publishedAt,
                   "author": {
-                    "@id": "https://jrmconstructionservicellc.com/#robert-thompson"
+                    "@id": "https://www.jrmconstructionservicellc.com/#robert-thompson"
                   }
                 }))
               },
               {
                 "@type": "BreadcrumbList",
                 "itemListElement": [
-                  { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jrmconstructionservicellc.com/" },
-                  { "@type": "ListItem", "position": 2, "name": "Blog & Cost Guides", "item": "https://jrmconstructionservicellc.com/blog" }
+                  { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.jrmconstructionservicellc.com/" },
+                  { "@type": "ListItem", "position": 2, "name": "Blog & Cost Guides", "item": "https://www.jrmconstructionservicellc.com/blog" }
                 ]
               }
             ]

@@ -29,12 +29,12 @@ import logo from "@/assets/jrm-logo.png";
 export const Route = createFileRoute("/softscapes")({
   head: () => ({
     meta: [
-      { title: "Softscape & Planting Installation San Antonio TX | JRM Construction" },
+      { title: "Softscapes & Native Landscaping San Antonio TX | JRM" },
       { name: "description", content: "Custom softscapes, Texas native plants, drought-tolerant xeriscaping, flower beds & trees in San Antonio, TX. 35+ years experience. Call (210) 429-5526." },
-      { property: "og:title", content: "Softscape & Planting Installation San Antonio TX | JRM Construction" },
+      { property: "og:title", content: "Softscapes & Native Landscaping San Antonio TX | JRM" },
       { property: "og:description", content: "Custom softscapes, Texas native plants, drought-tolerant xeriscaping, flower beds & trees in San Antonio, TX. 35+ years experience. Call (210) 429-5526." },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://jrmconstructionservicellc.com/softscapes" },
+      { property: "og:url", content: "https://www.jrmconstructionservicellc.com/softscapes" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "Softscapes & Planting San Antonio TX | JRM Construction" },
       { name: "twitter:description", content: "Texas-native plantings, garden design, and lush softscapes across San Antonio & Central Texas." },
@@ -44,7 +44,7 @@ export const Route = createFileRoute("/softscapes")({
       { name: "ICBM", content: "29.424122, -98.493628" },
     ],
     links: [
-      { rel: "canonical", href: "https://jrmconstructionservicellc.com/softscapes" }
+      { rel: "canonical", href: "https://www.jrmconstructionservicellc.com/softscapes" }
     ]
   }),
   component: SoftscapesPage,
@@ -174,7 +174,7 @@ function SoftscapesPage() {
               className="text-[32px] sm:text-4xl md:text-5xl lg:text-6xl font-extrabold text-white leading-tight capitalize tracking-tight drop-shadow-[0_2px_10px_rgba(0,0,0,0.5)]"
               style={{ fontFamily: "Georgia, serif" }}
             >
-              Softscape Design & Installation
+              Softscape Design & Native Landscaping in San Antonio, TX
             </h1>
 
             {/* Subtitle */}

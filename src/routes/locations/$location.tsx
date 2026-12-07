@@ -1,4 +1,4 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { createFileRoute, Link, notFound, redirect } from "@tanstack/react-router";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { FloatingChat } from "@/components/floating-chat";
@@ -62,13 +62,13 @@ const locationsData: Record<string, LocationInfo> = {
     county: "Bexar County",
     state: "TX",
     slug: "san-antonio-tx",
-    title: "Construction, Landscaping & Outdoor Living Contractors in San Antonio, TX | JRM Construction",
+    title: "San Antonio TX Construction & Landscaping | Bexar County | JRM",
     description: "San Antonio's trusted construction & landscaping company with 35+ years experience. House remodeling, outdoor kitchens, covered patios, hardscapes & turf. Call (210) 429-5526.",
     landmarks: ["Stone Oak", "The Dominion", "Alamo Ranch", "Monte Vista", "Terrell Hills", "Shavano Park", "Pearl District"],
     zipCodes: ["78201", "78209", "78216", "78230", "78248", "78258", "78257", "78253"],
     lat: 29.424122,
     lng: -98.493628,
-    mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d222384.8115671569!2d-98.66579895!3d29.458319!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x865c58af04d00eaf%3A0x854728f2445b23d9!2sSan%20Antonio%2C%20TX!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus",
+    mapEmbedUrl: "https://www.google.com/maps?q=San%20Antonio%2C%20TX&output=embed",
     intro: "Since 1989, JRM Construction Landscaping Design has served as San Antonio's premier owner-led general contractor and outdoor living builder. From luxury interior kitchen renovations in Monte Vista and Terrell Hills to limestone outdoor kitchens, gable covered patios, and drought-tolerant landscapes in Stone Oak, The Dominion, and Alamo Ranch, owner Robert Thompson and his master craftsmen deliver turnkey construction engineered for South Central Texas.",
     localConsiderations: [
       {
@@ -114,7 +114,7 @@ const locationsData: Record<string, LocationInfo> = {
     zipCodes: ["78209"],
     lat: 29.483561,
     lng: -98.468075,
-    mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d111340.123456!2d-98.468075!3d29.483561!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x865c5e1183141f17%3A0x6b9d6eb34f71587d!2sAlamo%20Heights%2C%20TX!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus",
+    mapEmbedUrl: "https://www.google.com/maps?q=Alamo%20Heights%2C%20TX&output=embed",
     intro: "Alamo Heights (78209) features some of Greater San Antonio's most distinguished historic cottages, mid-century residences, and luxury estates. JRM Construction Landscaping Design delivers architecturally sensitive kitchen and whole-home remodeling, detached garage apartments/ADUs, custom limestone outdoor living spaces, and mature Heritage Oak landscape lighting tailored to Alamo Heights' exacting standards.",
     localConsiderations: [
       {
@@ -160,7 +160,7 @@ const locationsData: Record<string, LocationInfo> = {
     zipCodes: ["78006", "78015"],
     lat: 29.794664,
     lng: -98.731971,
-    mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d110825.29177874987!2d-98.80582845!3d29.794664!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x865c71bfa3c67597%3A0x6b4545ee7ff78e3a!2sBoerne%2C%20TX!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus",
+    mapEmbedUrl: "https://www.google.com/maps?q=Boerne%2C%20TX&output=embed",
     intro: "Nestled in the Texas Hill Country in Kendall County, Boerne properties require specialized construction and masonry craftsmanship that honors natural limestone elevations and scenic views. JRM Construction brings 35+ years of experience building custom Hill Country outdoor fireplaces, gable timber pavilions, outdoor kitchens, engineered retaining walls, and luxury home renovations across Boerne, Cordillera Ranch, Esperanza, and Fair Oaks Ranch.",
     localConsiderations: [
       {
@@ -206,7 +206,7 @@ const locationsData: Record<string, LocationInfo> = {
     zipCodes: ["78130", "78132"],
     lat: 29.703004,
     lng: -98.124451,
-    mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d111005.61205937123!2d-98.18843!3d29.703004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x865cb21183141f17%3A0x6b9d6eb34f71587d!2sNew%20Braunfels%2C%20TX!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus",
+    mapEmbedUrl: "https://www.google.com/maps?q=New%20Braunfels%2C%20TX&output=embed",
     intro: "Positioned along the Balcones Escarpment where the Texas Hill Country meets the I-35 corridor, New Braunfels homeowners trust JRM Construction Landscaping Design for structural patio covers, Ashlar slate stamped concrete patios, limestone outdoor kitchens, composite decks, and whole-home remodeling across Gruene, Vintage Oaks, Veramendi, and riverfront estates.",
     localConsiderations: [
       {
@@ -252,7 +252,7 @@ const locationsData: Record<string, LocationInfo> = {
     zipCodes: ["78155", "78156"],
     lat: 29.568843,
     lng: -97.964722,
-    mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d111234.123456!2d-97.964722!3d29.568843!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x865cf51b0f590b5d%3A0x5a18db4b423ef24!2sSeguin%2C%20TX!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus",
+    mapEmbedUrl: "https://www.google.com/maps?q=Seguin%2C%20TX&output=embed",
     intro: "With rapid residential growth across Guadalupe County and scenic waterfront homes along the Guadalupe River and Lake Placid, Seguin property owners rely on JRM Construction Landscaping Design for structural home remodeling, reinforced concrete flatwork, covered patios, custom decks, and acreage fencing.",
     localConsiderations: [
       {
@@ -298,7 +298,7 @@ const locationsData: Record<string, LocationInfo> = {
     zipCodes: ["78133"],
     lat: 29.875221,
     lng: -98.262512,
-    mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d110712.123456!2d-98.262512!3d29.875221!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x865c970b55555555%3A0x123456789abcdef!2sCanyon%20Lake%2C%20TX!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus",
+    mapEmbedUrl: "https://www.google.com/maps?q=Canyon%20Lake%2C%20TX&output=embed",
     intro: "Living at Canyon Lake is all about maximizing panoramic Hill Country water views and sloped limestone bluffs. JRM Construction Landscaping Design specializes in multi-level hillside composite and cedar decks, engineered stone retaining walls, wind-rated covered pavilions, outdoor kitchens, and lakehouse remodeling across Mystic Shores, Sattler, and Canyon Lake.",
     localConsiderations: [
       {
@@ -344,7 +344,7 @@ const locationsData: Record<string, LocationInfo> = {
     zipCodes: ["78028", "78029"],
     lat: 30.04743,
     lng: -99.140317,
-    mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d110300.123456!2d-99.140317!3d30.04743!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x865be1b2c451677d%3A0x7d877c2445b23d9!2sKerrville%2C%20TX!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus",
+    mapEmbedUrl: "https://www.google.com/maps?q=Kerrville%2C%20TX&output=embed",
     intro: "Located in the heart of Kerr County along the Guadalupe River, Kerrville estates and retirement residences demand authentic Hill Country stone masonry and dependable project management. JRM Construction Landscaping Design delivers custom limestone fireplaces, covered timber patios, accessibility-friendly home remodels, and deer-resistant landscapes across Comanche Trace, Riverhill, and Kerrville.",
     localConsiderations: [
       {
@@ -390,7 +390,7 @@ const locationsData: Record<string, LocationInfo> = {
     zipCodes: ["78624"],
     lat: 30.275201,
     lng: -98.871984,
-    mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d110000.123456!2d-98.871984!3d30.275201!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x865bc23183141f17%3A0x6b9d6eb34f71587d!2sFredericksburg%2C%20TX!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus",
+    mapEmbedUrl: "https://www.google.com/maps?q=Fredericksburg%2C%20TX&output=embed",
     intro: "Fredericksburg's German Hill Country heritage, Wine Road 290 estates, and thriving guest-house market demand artisan masonry and turnkey general contracting. JRM Construction Landscaping Design builds detached ADU guest casitas, custom limestone outdoor fireplaces, shaded wine-tasting pavilions, and high-end interior remodels across Gillespie County.",
     localConsiderations: [
       {
@@ -436,7 +436,7 @@ const locationsData: Record<string, LocationInfo> = {
     zipCodes: ["78163", "78070"],
     lat: 29.746611,
     lng: -98.419464,
-    mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d110900.123456!2d-98.419464!3d29.746611!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x865c6c2183141f17%3A0x6b9d6eb34f71587d!2sBulverde%2C%20TX!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus",
+    mapEmbedUrl: "https://www.google.com/maps?q=Bulverde%2C%20TX&output=embed",
     intro: "Known as the 'Front Door to the Texas Hill Country,' Bulverde and Spring Branch feature expansive acreage lots and master-planned communities like Johnson Ranch and Belle Oaks. JRM Construction Landscaping Design builds rock-drilled Western Red Cedar and wrought-iron fences, custom limestone outdoor kitchens, gable covered patios, artificial turf lawns, and home additions across Bulverde.",
     localConsiderations: [
       {
@@ -482,7 +482,7 @@ const locationsData: Record<string, LocationInfo> = {
     zipCodes: ["78154", "78108"],
     lat: 29.552167,
     lng: -98.269733,
-    mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d111200.123456!2d-98.269733!3d29.552167!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x865cf21183141f17%3A0x6b9d6eb34f71587d!2sSchertz%2C%20TX!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus",
+    mapEmbedUrl: "https://www.google.com/maps?q=Schertz%2C%20TX&output=embed",
     intro: "Schertz (78154) and neighboring Cibolo are among the fastest-growing family and military-friendly communities in the Northeast I-35 corridor. JRM Construction Landscaping Design helps Schertz homeowners upgrade builder-grade houses and backyards with pet-friendly artificial turf lawns, custom putting greens, roofed patio extensions, stamped concrete slabs, and full kitchen and bathroom renovations.",
     localConsiderations: [
       {
@@ -528,7 +528,7 @@ const locationsData: Record<string, LocationInfo> = {
     zipCodes: ["78109"],
     lat: 29.516058,
     lng: -98.316961,
-    mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d111300.123456!2d-98.316961!3d29.516058!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x865cf01183141f17%3A0x6b9d6eb34f71587d!2sConverse%2C%20TX!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus",
+    mapEmbedUrl: "https://www.google.com/maps?q=Converse%2C%20TX&output=embed",
     intro: "In Converse, TX (78109), JRM Construction Landscaping Design delivers high-value home remodeling, reinforced concrete patios and driveways, custom covered patios, cedar privacy fencing, and drought-tolerant landscaping backed by 35+ years of local building experience.",
     localConsiderations: [
       {
@@ -574,7 +574,7 @@ const locationsData: Record<string, LocationInfo> = {
     zipCodes: ["78023"],
     lat: 29.578006,
     lng: -98.689744,
-    mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d111150.123456!2d-98.689744!3d29.578006!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x865c6f1183141f17%3A0x6b9d6eb34f71587d!2sHelotes%2C%20TX!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus",
+    mapEmbedUrl: "https://www.google.com/maps?q=Helotes%2C%20TX&output=embed",
     intro: "Where Northwest San Antonio transitions into the scenic canyons of the Texas Hill Country, Helotes (78023) properties feature dramatic elevation changes, mature oak canopies, and limestone ledges. JRM Construction Landscaping Design specializes in engineered stone retaining walls, flagstone patios, custom outdoor kitchens, cedar covered pavilions, and full-home remodeling across Sonoma Ranch, Iron Horse Canyon, Triana, and Los Reyes.",
     localConsiderations: [
       {
@@ -620,7 +620,7 @@ const locationsData: Record<string, LocationInfo> = {
     zipCodes: ["78148"],
     lat: 29.548839,
     lng: -98.291125,
-    mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d111220.123456!2d-98.291125!3d29.548839!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x865cf11183141f17%3A0x6b9d6eb34f71587d!2sUniversal%20City%2C%20TX!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus",
+    mapEmbedUrl: "https://www.google.com/maps?q=Universal%20City%2C%20TX&output=embed",
     intro: "Serving military families, retirees, and homeowners near JBSA-Randolph and Olympia Hills in Universal City (78148), JRM Construction Landscaping Design provides dependable whole-home remodeling, covered patios, stamped concrete, custom decks, artificial turf, and commercial tenant build-outs.",
     localConsiderations: [
       {
@@ -666,7 +666,7 @@ const locationsData: Record<string, LocationInfo> = {
     zipCodes: ["78233"],
     lat: 29.565786,
     lng: -98.336406,
-    mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d111180.123456!2d-98.336406!3d29.565786!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x865cf31183141f17%3A0x6b9d6eb34f71587d!2sLive%20Oak%2C%20TX!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus",
+    mapEmbedUrl: "https://www.google.com/maps?q=Live%20Oak%2C%20TX&output=embed",
     intro: "JRM Construction Landscaping Design brings over 35 years of general contracting and outdoor living expertise to Live Oak, TX (78233). We modernize established homes with open-concept kitchens, spa bathrooms, structural room additions, covered patios, and shade-tolerant landscaping beneath mature live oaks.",
     localConsiderations: [
       {
@@ -712,7 +712,7 @@ const locationsData: Record<string, LocationInfo> = {
     zipCodes: ["78238", "78240"],
     lat: 29.496061,
     lng: -98.618633,
-    mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d111320.123456!2d-98.618633!3d29.496061!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x865c6d1183141f17%3A0x6b9d6eb34f71587d!2sLeon%20Valley%2C%20TX!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus",
+    mapEmbedUrl: "https://www.google.com/maps?q=Leon%20Valley%2C%20TX&output=embed",
     intro: "Located in Northwest Bexar County near the South Texas Medical Center, Leon Valley (78238 / 78240) homeowners trust JRM Construction Landscaping Design for whole-home interior remodeling, steel-reinforced stamped concrete driveways and patios, custom covered patios, cedar privacy fencing, and ADU in-law casitas.",
     localConsiderations: [
       {
@@ -749,18 +749,41 @@ const locationsData: Record<string, LocationInfo> = {
   }
 };
 
-function getLocationInfo(loc?: string): LocationInfo {
-  if (!loc) return locationsData["san-antonio-tx"];
-  if (locationsData[loc]) return locationsData[loc];
-  if (locationsData[`${loc}-tx`]) return locationsData[`${loc}-tx`];
-  const cleaned = loc.replace(/-tx$/, "");
+function resolveLocationInfo(loc?: string): LocationInfo | null {
+  if (!loc) return null;
+  const normalized = loc.toLowerCase().trim();
+  if (locationsData[normalized]) return locationsData[normalized];
+  if (locationsData[`${normalized}-tx`]) return locationsData[`${normalized}-tx`];
+  const cleaned = normalized.replace(/-tx$/, "");
   if (locationsData[cleaned]) return locationsData[cleaned];
-  return locationsData["san-antonio-tx"];
+  return null;
 }
 
 export const Route = createFileRoute("/locations/$location")({
+  beforeLoad: ({ params }) => {
+    const info = resolveLocationInfo(params.location);
+    if (!info) {
+      throw notFound();
+    }
+    if (params.location !== info.slug) {
+      throw redirect({
+        to: "/locations/$location",
+        params: { location: info.slug },
+        replace: true,
+        statusCode: 301,
+      });
+    }
+  },
   head: ({ params }) => {
-    const info = getLocationInfo(params.location);
+    const info = resolveLocationInfo(params.location);
+    if (!info) {
+      return {
+        meta: [
+          { title: "Service Area Not Found | JRM Construction" },
+          { name: "robots", content: "noindex, nofollow" },
+        ],
+      };
+    }
     return {
       meta: [
         { title: info.title },
@@ -768,7 +791,7 @@ export const Route = createFileRoute("/locations/$location")({
         { property: "og:title", content: info.title },
         { property: "og:description", content: info.description },
         { property: "og:type", content: "website" },
-        { property: "og:url", content: `https://jrmconstructionservicellc.com/locations/${info.slug}` },
+        { property: "og:url", content: `https://www.jrmconstructionservicellc.com/locations/${info.slug}` },
         { name: "twitter:card", content: "summary_large_image" },
         { name: "twitter:title", content: info.title },
         { name: "twitter:description", content: info.description },
@@ -778,7 +801,7 @@ export const Route = createFileRoute("/locations/$location")({
         { name: "ICBM", content: `${info.lat}, ${info.lng}` }
       ],
       links: [
-        { rel: "canonical", href: `https://jrmconstructionservicellc.com/locations/${info.slug}` }
+        { rel: "canonical", href: `https://www.jrmconstructionservicellc.com/locations/${info.slug}` }
       ]
     };
   },
@@ -787,7 +810,7 @@ export const Route = createFileRoute("/locations/$location")({
 
 function LocationPage() {
   const params = Route.useParams();
-  const info = getLocationInfo(params.location);
+  const info = resolveLocationInfo(params.location) ?? locationsData["san-antonio-tx"];
 
   const cityProjects = PROJECT_CASE_STUDIES.filter(
     (p) => p.locationSlug === info.slug
@@ -846,6 +869,15 @@ function LocationPage() {
             "@context": "https://schema.org",
             "@graph": [
               {
+                "@type": "WebPage",
+                "@id": `https://www.jrmconstructionservicellc.com/locations/${info.slug}#webpage`,
+                "url": `https://www.jrmconstructionservicellc.com/locations/${info.slug}`,
+                "name": info.title,
+                "description": info.description,
+                "isPartOf": { "@id": "https://www.jrmconstructionservicellc.com/#website" },
+                "about": { "@id": `https://www.jrmconstructionservicellc.com/locations/${info.slug}#service` }
+              },
+              {
                 "@type": "Service",
                 "@id": `https://www.jrmconstructionservicellc.com/locations/${info.slug}#service`,
                 "name": `Construction, Landscaping & Outdoor Living Services in ${info.city}, TX`,
@@ -853,7 +885,7 @@ function LocationPage() {
                 "description": info.description,
                 "url": `https://www.jrmconstructionservicellc.com/locations/${info.slug}`,
                 "provider": {
-                  "@id": "https://www.jrmconstructionservicellc.com/#organization"
+                  "@id": "https://www.jrmconstructionservicellc.com/#business"
                 },
                 "areaServed": {
                   "@type": "City",

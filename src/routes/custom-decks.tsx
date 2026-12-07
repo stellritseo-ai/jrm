@@ -31,12 +31,12 @@ import logo from "@/assets/jrm-logo.png";
 export const Route = createFileRoute("/custom-decks")({
   head: () => ({
     meta: [
-      { title: "Custom Decks San Antonio TX | Composite & Wood Deck Builder | JRM" },
+      { title: "Custom Deck Builders San Antonio TX | Composite & Wood | JRM" },
       { name: "description", content: "Custom composite decks, cedar decking, multi-tier platforms & deck railings in San Antonio, TX. 35+ years experience. Free estimate. Call (210) 429-5526." },
-      { property: "og:title", content: "Custom Decks San Antonio TX | Composite & Wood Deck Builder | JRM" },
+      { property: "og:title", content: "Custom Deck Builders San Antonio TX | Composite & Wood | JRM" },
       { property: "og:description", content: "Custom composite decks, cedar decking, multi-tier platforms & deck railings in San Antonio, TX. 35+ years experience. Free estimate. Call (210) 429-5526." },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://jrmconstructionservicellc.com/custom-decks" },
+      { property: "og:url", content: "https://www.jrmconstructionservicellc.com/custom-decks" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "Custom Decks San Antonio TX | JRM Construction" },
       { name: "twitter:description", content: "Premium Trex composite and wood deck builders in San Antonio & Hill Country." },
@@ -46,7 +46,7 @@ export const Route = createFileRoute("/custom-decks")({
       { name: "ICBM", content: "29.424122, -98.493628" },
     ],
     links: [
-      { rel: "canonical", href: "https://jrmconstructionservicellc.com/custom-decks" }
+      { rel: "canonical", href: "https://www.jrmconstructionservicellc.com/custom-decks" }
     ]
   }),
   component: CustomDecksPage,
@@ -126,11 +126,11 @@ function CustomDecksPage() {
             "@graph": [
               {
                 "@type": "Service",
-                "@id": "https://jrmconstructionservicellc.com/custom-decks/#service",
+                "@id": "https://www.jrmconstructionservicellc.com/custom-decks/#service",
                 "name": "Custom Deck Construction San Antonio",
                 "serviceType": "Deck Contracting, Composite Decking, Hardwood Decks, Multi-Tier Balconies",
                 "provider": {
-                  "@id": "https://jrmconstructionservicellc.com/#business"
+                  "@id": "https://www.jrmconstructionservicellc.com/#business"
                 },
                 "areaServed": {
                   "@type": "State",
@@ -145,19 +145,19 @@ function CustomDecksPage() {
                     "@type": "ListItem",
                     "position": 1,
                     "name": "Home",
-                    "item": "https://jrmconstructionservicellc.com/"
+                    "item": "https://www.jrmconstructionservicellc.com/"
                   },
                   {
                     "@type": "ListItem",
                     "position": 2,
                     "name": "Services",
-                    "item": "https://jrmconstructionservicellc.com/services"
+                    "item": "https://www.jrmconstructionservicellc.com/services"
                   },
                   {
                     "@type": "ListItem",
                     "position": 3,
                     "name": "Custom Decks",
-                    "item": "https://jrmconstructionservicellc.com/custom-decks"
+                    "item": "https://www.jrmconstructionservicellc.com/custom-decks"
                   }
                 ]
               },
@@ -207,7 +207,7 @@ function CustomDecksPage() {
               className="text-[32px] sm:text-4xl md:text-5xl lg:text-6xl font-extrabold text-white leading-tight tracking-tight drop-shadow-md"
               style={{ fontFamily: "Georgia, serif" }}
             >
-              Custom Deck Builder in San Antonio, TX
+              Custom Deck Builders in San Antonio, TX
             </h1>
 
             <p className="mt-6 text-sm md:text-base text-neutral-300 font-light leading-relaxed max-w-3xl mx-auto">

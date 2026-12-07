@@ -47,6 +47,19 @@ export function ServiceSeoSections({
         "@context": "https://schema.org",
         "@graph": [
           {
+            "@type": "WebPage",
+            "@id": `${canonicalUrl}#webpage`,
+            url: canonicalUrl,
+            name: `${data.serviceName} in San Antonio, TX | JRM Construction`,
+            description: data.shortSummary,
+            isPartOf: {
+              "@id": "https://www.jrmconstructionservicellc.com/#website",
+            },
+            about: {
+              "@id": `${canonicalUrl}#service`,
+            },
+          },
+          {
             "@type": "Service",
             "@id": `${canonicalUrl}#service`,
             name: data.serviceName,
@@ -54,7 +67,7 @@ export function ServiceSeoSections({
             description: data.shortSummary,
             url: canonicalUrl,
             provider: {
-              "@id": "https://www.jrmconstructionservicellc.com/#organization",
+              "@id": "https://www.jrmconstructionservicellc.com/#business",
             },
             areaServed: PRIORITY_SERVICE_LOCATIONS.map((loc) => ({
               "@type": "City",
@@ -222,7 +235,7 @@ export function ServiceSeoSections({
               to="/work"
               className="inline-flex items-center gap-2 text-sm font-bold text-[#0d3b26] hover:text-emerald-700 transition-colors"
             >
-              View All 10 Project Case Studies
+              View All {PROJECT_CASE_STUDIES.length} Project Case Studies
               <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
@@ -275,7 +288,13 @@ export function ServiceSeoSections({
               </div>
 
               <h3 className="text-xl sm:text-2xl font-black text-slate-900">
-                {caseStudy.projectName}
+                <Link
+                  to="/projects/$slug"
+                  params={{ slug: caseStudy.id }}
+                  className="hover:text-emerald-800 transition-colors"
+                >
+                  {caseStudy.projectName}
+                </Link>
               </h3>
 
               <p className="text-sm text-slate-600 leading-relaxed">

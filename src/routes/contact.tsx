@@ -35,7 +35,7 @@ export const Route = createFileRoute("/contact")({
       { property: "og:title", content: "Contact JRM Construction | Free Estimate San Antonio, TX" },
       { property: "og:description", content: "Contact JRM Construction Services LLC in San Antonio, TX. Call (210) 429-5526 or submit a request for your free remodeling or construction estimate." },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://jrmconstructionservicellc.com/contact" },
+      { property: "og:url", content: "https://www.jrmconstructionservicellc.com/contact" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "Contact JRM Construction | San Antonio TX" },
       { name: "twitter:description", content: "Call (210) 429-5526 for your free on-site consultation with owner Robert Thompson." },
@@ -45,7 +45,7 @@ export const Route = createFileRoute("/contact")({
       { name: "ICBM", content: "29.424122, -98.493628" },
     ],
     links: [
-      { rel: "canonical", href: "https://jrmconstructionservicellc.com/contact" }
+      { rel: "canonical", href: "https://www.jrmconstructionservicellc.com/contact" }
     ]
   }),
   component: ContactPage,
@@ -184,18 +184,18 @@ function ContactPage() {
             "@graph": [
               {
                 "@type": "ContactPage",
-                "@id": "https://jrmconstructionservicellc.com/contact#webpage",
-                "url": "https://jrmconstructionservicellc.com/contact",
+                "@id": "https://www.jrmconstructionservicellc.com/contact#webpage",
+                "url": "https://www.jrmconstructionservicellc.com/contact",
                 "name": "Contact JRM Construction Landscaping Design",
                 "description": "Get in touch with JRM Construction Services LLC for free estimates, consultations, and general contracting in San Antonio, TX.",
-                "isPartOf": { "@id": "https://jrmconstructionservicellc.com/#website" }
+                "isPartOf": { "@id": "https://www.jrmconstructionservicellc.com/#website" }
               },
               {
                 "@type": "BreadcrumbList",
-                "@id": "https://jrmconstructionservicellc.com/contact#breadcrumb",
+                "@id": "https://www.jrmconstructionservicellc.com/contact#breadcrumb",
                 "itemListElement": [
-                  { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jrmconstructionservicellc.com/" },
-                  { "@type": "ListItem", "position": 2, "name": "Contact", "item": "https://jrmconstructionservicellc.com/contact" }
+                  { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.jrmconstructionservicellc.com/" },
+                  { "@type": "ListItem", "position": 2, "name": "Contact", "item": "https://www.jrmconstructionservicellc.com/contact" }
                 ]
               }
             ]

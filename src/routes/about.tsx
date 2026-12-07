@@ -32,7 +32,7 @@ export const Route = createFileRoute("/about")({
       { property: "og:title", content: "About JRM Construction | 35+ Years General Contractor San Antonio TX" },
       { property: "og:description", content: "Learn about JRM Construction Services LLC & founder Robert Thompson. 35+ years of trusted general contracting, house remodeling & craftsmanship in San Antonio, TX." },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://jrmconstructionservicellc.com/about" },
+      { property: "og:url", content: "https://www.jrmconstructionservicellc.com/about" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "About JRM Construction | San Antonio General Contractor" },
       { name: "twitter:description", content: "35+ years of licensed, insured & bonded general contracting in San Antonio, TX." },
@@ -42,7 +42,7 @@ export const Route = createFileRoute("/about")({
       { name: "ICBM", content: "29.424122, -98.493628" },
     ],
     links: [
-      { rel: "canonical", href: "https://jrmconstructionservicellc.com/about" }
+      { rel: "canonical", href: "https://www.jrmconstructionservicellc.com/about" }
     ]
   }),
   component: AboutPage,
@@ -120,19 +120,19 @@ function AboutPage() {
             "@graph": [
               {
                 "@type": "AboutPage",
-                "@id": "https://jrmconstructionservicellc.com/about#webpage",
-                "url": "https://jrmconstructionservicellc.com/about",
+                "@id": "https://www.jrmconstructionservicellc.com/about#webpage",
+                "url": "https://www.jrmconstructionservicellc.com/about",
                 "name": "About JRM Construction Landscaping Design",
                 "description": "Learn about JRM Construction Services LLC, 35+ years of master general contracting, and founder Robert Thompson.",
-                "isPartOf": { "@id": "https://jrmconstructionservicellc.com/#website" },
-                "about": { "@id": "https://jrmconstructionservicellc.com/#business" }
+                "isPartOf": { "@id": "https://www.jrmconstructionservicellc.com/#website" },
+                "about": { "@id": "https://www.jrmconstructionservicellc.com/#business" }
               },
               {
                 "@type": "BreadcrumbList",
-                "@id": "https://jrmconstructionservicellc.com/about#breadcrumb",
+                "@id": "https://www.jrmconstructionservicellc.com/about#breadcrumb",
                 "itemListElement": [
-                  { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jrmconstructionservicellc.com/" },
-                  { "@type": "ListItem", "position": 2, "name": "About", "item": "https://jrmconstructionservicellc.com/about" }
+                  { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.jrmconstructionservicellc.com/" },
+                  { "@type": "ListItem", "position": 2, "name": "About", "item": "https://www.jrmconstructionservicellc.com/about" }
                 ]
               }
             ]

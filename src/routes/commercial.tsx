@@ -29,12 +29,12 @@ import logo from "@/assets/jrm-logo.png";
 export const Route = createFileRoute("/commercial")({
   head: () => ({
     meta: [
-      { title: "Commercial Contractor San Antonio TX | Commercial Construction | JRM Construction" },
+      { title: "Commercial Construction Contractor San Antonio TX | JRM" },
       { name: "description", content: "San Antonio's trusted commercial contractor for retail build-outs, tenant improvements, structural framing & commercial landscaping. Call (210) 429-5526." },
-      { property: "og:title", content: "Commercial Contractor San Antonio TX | Commercial Construction | JRM Construction" },
+      { property: "og:title", content: "Commercial Construction Contractor San Antonio TX | JRM" },
       { property: "og:description", content: "San Antonio's trusted commercial contractor for retail build-outs, tenant improvements, structural framing & commercial landscaping. Call (210) 429-5526." },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://jrmconstructionservicellc.com/commercial" },
+      { property: "og:url", content: "https://www.jrmconstructionservicellc.com/commercial" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "Commercial Contractor San Antonio TX | JRM Construction" },
       { name: "twitter:description", content: "Licensed, insured & bonded commercial construction contractor in San Antonio, TX." },
@@ -44,7 +44,7 @@ export const Route = createFileRoute("/commercial")({
       { name: "ICBM", content: "29.424122, -98.493628" },
     ],
     links: [
-      { rel: "canonical", href: "https://jrmconstructionservicellc.com/commercial" }
+      { rel: "canonical", href: "https://www.jrmconstructionservicellc.com/commercial" }
     ]
   }),
   component: CommercialPage,

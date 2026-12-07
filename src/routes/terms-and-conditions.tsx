@@ -14,10 +14,10 @@ export const Route = createFileRoute("/terms-and-conditions")({
           "Website Terms and Conditions for JRM Construction Landscaping Design (JRM Construction Services LLC) in San Antonio, TX."
       },
       { property: "og:title", content: "Terms & Conditions | JRM Construction Landscaping Design" },
-      { property: "og:url", content: "https://jrmconstructionservicellc.com/terms-and-conditions" },
+      { property: "og:url", content: "https://www.jrmconstructionservicellc.com/terms-and-conditions" },
       { property: "og:type", content: "website" }
     ],
-    links: [{ rel: "canonical", href: "https://jrmconstructionservicellc.com/terms-and-conditions" }]
+    links: [{ rel: "canonical", href: "https://www.jrmconstructionservicellc.com/terms-and-conditions" }]
   }),
   component: TermsAndConditionsPage
 });

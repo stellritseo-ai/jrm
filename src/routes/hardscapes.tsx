@@ -30,12 +30,12 @@ import logo from "@/assets/jrm-logo.png";
 export const Route = createFileRoute("/hardscapes")({
   head: () => ({
     meta: [
-      { title: "Hardscape Contractor San Antonio TX | Flagstone & Stone Masonry | JRM Construction" },
+      { title: "Hardscape & Retaining Wall Contractors San Antonio TX | JRM" },
       { name: "description", content: "Custom flagstone patios, stone retaining walls, paver walkways & masonry hardscapes in San Antonio, TX. 35+ years experience. Call (210) 429-5526." },
-      { property: "og:title", content: "Hardscape Contractor San Antonio TX | Flagstone & Stone Masonry | JRM Construction" },
+      { property: "og:title", content: "Hardscape & Retaining Wall Contractors San Antonio TX | JRM" },
       { property: "og:description", content: "Custom flagstone patios, stone retaining walls, paver walkways & masonry hardscapes in San Antonio, TX. 35+ years experience. Call (210) 429-5526." },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://jrmconstructionservicellc.com/hardscapes" },
+      { property: "og:url", content: "https://www.jrmconstructionservicellc.com/hardscapes" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "Hardscape Contractor San Antonio TX | JRM Construction" },
       { name: "twitter:description", content: "Custom flagstone, pavers, retaining walls & outdoor living masonry in San Antonio, TX." },
@@ -45,7 +45,7 @@ export const Route = createFileRoute("/hardscapes")({
       { name: "ICBM", content: "29.424122, -98.493628" },
     ],
     links: [
-      { rel: "canonical", href: "https://jrmconstructionservicellc.com/hardscapes" }
+      { rel: "canonical", href: "https://www.jrmconstructionservicellc.com/hardscapes" }
     ]
   }),
   component: HardscapesPage,
@@ -175,7 +175,7 @@ function HardscapesPage() {
               className="text-[32px] sm:text-4xl md:text-5xl lg:text-6xl font-extrabold text-white leading-tight capitalize tracking-tight drop-shadow-[0_2px_10px_rgba(0,0,0,0.5)]"
               style={{ fontFamily: "Georgia, serif" }}
             >
-              Hardscape Contractors in San Antonio, TX
+              Hardscape & Retaining Wall Contractors in San Antonio, TX
             </h1>
 
             {/* Subtitle */}

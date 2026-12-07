@@ -9,6 +9,7 @@ import palmTreesImg from "@/assets/svc-palm-trees.jpg";
 import aduImg from "@/assets/best-adu-construction.webp";
 import hardscapesImg from "@/assets/svc-hardscapes.jpg";
 import decksImg from "@/assets/svc-custom-decks.jpg";
+import lightingImg from "@/assets/svc-landscape-lighting.jpg";
 
 export interface BlogPost {
   slug: string;
@@ -751,6 +752,180 @@ export const blogPosts: BlogPost[] = [
       {
         q: "Can you remove the wall between my kitchen and living room?",
         a: "Yes! Open-concept wall removal is one of our most requested services. We evaluate load paths and install flush or drop engineered beams to safely support your roof and second floor."
+      }
+    ]
+  },
+  {
+    slug: "home-remodeling-cost-san-antonio",
+    title: "Home Remodeling Costs in San Antonio (2026 Whole-Home & Room Guide)",
+    metaTitle: "Home Remodeling Cost in San Antonio TX (2026 Guide) | JRM",
+    metaDescription: "Realistic 2026 home remodeling costs in San Antonio, TX for kitchens, bathrooms, room additions & whole-home renovations. Permits, timelines & tips by Robert Thompson.",
+    excerpt: "Planning a kitchen, bathroom, or whole-home remodel in San Antonio? Review real cost drivers, structural considerations, and City of San Antonio permit requirements.",
+    category: "Cost Guide",
+    readTime: "7 min read",
+    publishedAt: "2026-12-01",
+    updatedAt: "2026-12-07",
+    author: "Robert Thompson",
+    authorRole: "Owner & Lead General Contractor (35+ Years Experience)",
+    reviewerName: "Robert Thompson",
+    reviewerCredentials: "Founder of JRM Construction Landscaping Design · Building in San Antonio Since 1989",
+    image: kitchenImg,
+    imageAlt: "Completed San Antonio whole-home interior remodel with open kitchen and custom cabinetry by JRM Construction",
+    relatedServiceLinks: [
+      { label: "House Remodeling Services", to: "/house-remodeling" },
+      { label: "General Contracting", to: "/general-contracting" },
+      { label: "3D Architectural Design", to: "/design-service" }
+    ],
+    relatedLocationLinks: [
+      { label: "San Antonio, TX", to: "/locations/san-antonio-tx" },
+      { label: "Alamo Heights, TX", to: "/locations/alamo-heights-tx" },
+      { label: "Boerne, TX", to: "/locations/boerne-tx" }
+    ],
+    content: [
+      {
+        heading: "What Does Home Remodeling Cost in San Antonio, TX?",
+        paragraphs: [
+          "Across San Antonio, Alamo Heights, Helotes, and New Braunfels, home remodeling costs depend primarily on whether your renovation stays within existing plumbing and framing walls or involves structural reconfigurations, beam installations, and electrical panel upgrades.",
+          "In older Bexar County homes built in the 1960s through 1980s, budgeting a 10–15% contingency for hidden plumbing, subfloor leveling, or outdated wiring upgrades prevents mid-project stalls."
+        ],
+        bullets: [
+          "Primary Bathroom Remodel ($18,000 – $42,000+): Curbless tile shower waterproofing, custom vanity, quartz top, upgraded PEX supply lines, and recessed moisture-rated lighting.",
+          "Open-Concept Kitchen & Living Conversion ($45,000 – $95,000+): Load-bearing wall removal with engineered LVL beam, custom cabinetry, quartz island, flooring continuity, and NEC electrical updates.",
+          "Whole-Home Interior Renovation ($85 – $185+ per sq. ft.): Full interior modernization covering kitchen, baths, flooring, drywall texture, trim carpentry, interior doors, and HVAC/electrical upgrades."
+        ]
+      },
+      {
+        heading: "City of San Antonio Permits & Inspections",
+        paragraphs: [
+          "Cosmetic painting and flooring replacements generally do not require municipal permits, but removing walls, moving drain lines, modifying HVAC ductwork, or adding circuits requires City of San Antonio Development Services Department (DSD) permits—or City of Alamo Heights / Boerne permits in those municipalities.",
+          "An owner-led general contractor manages architectural drawings, trade licensing, and staged municipal inspections so your renovation remains fully insured and compliant when you sell."
+        ]
+      }
+    ],
+    faqs: [
+      {
+        q: "Should I remodel my home in phases or all at once?",
+        a: "Combining overlapping trades—such as flooring, drywall, electrical, and plumbing—into a single coordinated phase reduces mobilization fees and avoids duplicating demolition work."
+      },
+      {
+        q: "Can JRM Construction provide 3D renderings before demolition begins?",
+        a: "Yes. Through our 3D Design Service, we map floor plans, cabinetry clearances, and material finishes before breaking ground so you can approve every detail upfront."
+      }
+    ]
+  },
+  {
+    slug: "landscape-lighting-ideas-san-antonio",
+    title: "Landscape Lighting Ideas for San Antonio Homes: LED Design, Safety & Curb Appeal",
+    metaTitle: "Landscape Lighting Ideas San Antonio TX | LED Design | JRM",
+    metaDescription: "Explore low-voltage LED landscape lighting ideas for San Antonio homes: Live Oak uplighting, limestone wall grazing, patio & path lights, and Dark-Sky tips.",
+    excerpt: "Discover how solid-brass 12V LED uplighting, stone grazing, and Dark-Sky-friendly fixtures transform San Antonio yards, Live Oaks, and outdoor kitchens after sunset.",
+    category: "Landscaping",
+    readTime: "6 min read",
+    publishedAt: "2026-12-03",
+    updatedAt: "2026-12-07",
+    author: "Robert Thompson",
+    authorRole: "Owner & Lead General Contractor (35+ Years Experience)",
+    reviewerName: "Robert Thompson",
+    reviewerCredentials: "Founder of JRM Construction Landscaping Design · Building in San Antonio Since 1989",
+    image: lightingImg,
+    imageAlt: "Architectural low-voltage brass LED landscape lighting illuminating trees, pathways, and stonework in San Antonio, TX",
+    relatedServiceLinks: [
+      { label: "Landscape Lighting Installation", to: "/landscape-lighting" },
+      { label: "Hardscaping & Retaining Walls", to: "/hardscapes" },
+      { label: "Covered Patios & Outdoor Living", to: "/covered-patios" }
+    ],
+    relatedLocationLinks: [
+      { label: "San Antonio, TX", to: "/locations/san-antonio-tx" },
+      { label: "Boerne, TX", to: "/locations/boerne-tx" },
+      { label: "Alamo Heights, TX", to: "/locations/alamo-heights-tx" }
+    ],
+    content: [
+      {
+        heading: "High-Impact Landscape Lighting Techniques for Texas Homes",
+        paragraphs: [
+          "Great landscape lighting highlights architectural texture and specimen trees without creating harsh glare. In San Antonio and the Hill Country, warm 2700K–3000K low-voltage LED lighting brings out the natural warmth of Texas limestone, cedar beams, and sprawling Live Oak canopies.",
+          "We design layered lighting plans that combine safety illumination along steps and walkways with focal accent lighting."
+        ],
+        bullets: [
+          "Heritage Oak & Palm Uplighting: Narrow-beam brass spotlights positioned at the trunk base showcase branching structure and palm fronds.",
+          "Hardscape Wall Grazing & Under-Cap Strip Lights: Warm linear LEDs tucked beneath limestone seat walls, outdoor kitchen bar overhangs, and stone steps.",
+          "Downlighting (Moonlighting): Shielded fixtures mounted high inside Live Oak branches cast natural dappled light across patios and turf.",
+          "Dark-Sky Compliant Hill Country Fixtures: Full-cutoff shielded brass fixtures preserve starry skies in Boerne, Bulverde, Canyon Lake, and Kerrville while meeting HOA rules."
+        ]
+      },
+      {
+        heading: "Why Solid Cast-Brass Fixtures Outlast Big-Box Kits in Texas",
+        paragraphs: [
+          "San Antonio UV exposure, alkaline irrigation spray, and summer heat quickly corrode thin aluminum or plastic solar lights. Commercial-grade cast-brass 12V fixtures paired with waterproof silicone-filled wire splices, direct-burial 12/2 copper cable, and a stainless-steel multi-tap transformer deliver decades of trouble-free performance."
+        ]
+      }
+    ],
+    faqs: [
+      {
+        q: "How much electricity does a full LED landscape lighting system use?",
+        a: "Modern 12V LED bulbs draw only 3 to 7 watts per fixture. A 20-fixture whole-yard system uses roughly the same power as a single traditional incandescent porch bulb."
+      },
+      {
+        q: "Can landscape lighting be controlled automatically from my phone?",
+        a: "Yes. We install astronomical dusk-to-dawn photocell timers and smart Wi-Fi transformers so your lights adjust automatically as San Antonio sunset times shift across seasons."
+      }
+    ]
+  },
+  {
+    slug: "drought-tolerant-landscaping-san-antonio",
+    title: "Drought-Tolerant Landscaping in San Antonio: SAWS-Smart Xeriscaping & Native Plants",
+    metaTitle: "Drought-Tolerant Landscaping San Antonio TX | Xeriscape | JRM",
+    metaDescription: "Build a water-wise, drought-tolerant yard in San Antonio, TX. SAWS-friendly native plants, crushed granite, stone borders, drip irrigation & artificial turf guide.",
+    excerpt: "Learn how to design a lush, low-water San Antonio landscape that survives Stage 2 & Stage 3 watering restrictions without looking barren or rocky.",
+    category: "Landscaping",
+    readTime: "7 min read",
+    publishedAt: "2026-12-05",
+    updatedAt: "2026-12-07",
+    author: "Robert Thompson",
+    authorRole: "Owner & Lead General Contractor (35+ Years Experience)",
+    reviewerName: "Robert Thompson",
+    reviewerCredentials: "Founder of JRM Construction Landscaping Design · Building in San Antonio Since 1989",
+    image: softscapesImg,
+    imageAlt: "Drought-tolerant native Texas xeriscape garden with limestone borders, ornamental grasses, and drip irrigation in San Antonio, TX",
+    relatedServiceLinks: [
+      { label: "Softscapes & Native Planting", to: "/softscapes" },
+      { label: "Irrigation & Drip Systems", to: "/irrigation" },
+      { label: "Artificial Turf Installation", to: "/artificial-turf" }
+    ],
+    relatedLocationLinks: [
+      { label: "San Antonio, TX", to: "/locations/san-antonio-tx" },
+      { label: "Helotes, TX", to: "/locations/helotes-tx" },
+      { label: "New Braunfels, TX", to: "/locations/new-braunfels-tx" }
+    ],
+    content: [
+      {
+        heading: "Designing a Lush, Drought-Tolerant San Antonio Yard",
+        paragraphs: [
+          "Drought-tolerant landscaping in San Antonio does not mean replacing your lawn with bare gravel and cactus. True Texas xeriscaping layers structural hardscapes, evergreen native shrubs, seasonal bloomers, and targeted drip irrigation so your yard stays vibrant through 100°F+ summers and SAWS watering restrictions.",
+          "Reducing thirsty St. Augustine turf area in favor of expanded native planting beds, permeable flagstone walkways, or high-drainage artificial turf cuts outdoor water usage dramatically while boosting curb appeal."
+        ],
+        bullets: [
+          "Proven San Antonio Native Plants: Texas Sage (Cenizo), Red Yucca, Esperanza (Yellow Bells), Pride of Barbados, Mexican Feather Grass, Gulf Muhly, Rosemary, and Dwarf Yaupon Holly.",
+          "Soil Preparation & Mulch Depth: Amending alkaline Bexar County clay with 3–4 inches of organic compost and topping beds with 3 inches of native cedar or hardwood mulch locks in root moisture.",
+          "Pressure-Regulated Drip Irrigation: Delivering water slowly at the root zone eliminates wind drift and evaporation loss compared to overhead spray heads.",
+          "Clean Hardscape Framing: Chopped Texas limestone borders, steel edging, and decomposed granite pathways keep beds crisp and HOA-approved."
+        ]
+      },
+      {
+        heading: "Winter Freeze Resilience Matters as Much as Heat Tolerance",
+        paragraphs: [
+          "South Central Texas landscapes must survive both triple-digit July drought and sudden February hard freezes. Selecting Zone 8b/9a hardy natives and cold-hardy palms like Texas Sabal and Windmill palms prevents costly springtime replanting."
+        ]
+      }
+    ],
+    faqs: [
+      {
+        q: "Will a drought-tolerant xeriscape pass my San Antonio HOA review?",
+        a: "Yes. Texas Property Code protects homeowners' rights to install drought-resistant landscaping, and our layered native designs with limestone borders and defined planting zones routinely earn fast HOA approval."
+      },
+      {
+        q: "Can you convert my existing spray sprinklers to drip irrigation?",
+        a: "Yes. We retrofit existing spray zones with pressure-regulating valve kits and subsurface drip tubing to supply planting beds efficiently under SAWS guidelines."
       }
     ]
   }

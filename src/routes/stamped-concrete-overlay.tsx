@@ -34,12 +34,12 @@ import logo from "@/assets/jrm-logo.png";
 export const Route = createFileRoute("/stamped-concrete-overlay")({
   head: () => ({
     meta: [
-      { title: "Stamped Concrete Contractor San Antonio TX | Overlay Surfaces | JRM Construction" },
+      { title: "Stamped Concrete Contractors San Antonio TX | Overlays | JRM" },
       { name: "description", content: "Custom stamped concrete patios, driveways, pool decks & decorative concrete overlays in San Antonio, TX. 35+ years experience. Free estimate. Call (210) 429-5526." },
-      { property: "og:title", content: "Stamped Concrete Contractor San Antonio TX | Overlay Surfaces | JRM Construction" },
+      { property: "og:title", content: "Stamped Concrete Contractors San Antonio TX | Overlays | JRM" },
       { property: "og:description", content: "Custom stamped concrete patios, driveways, pool decks & decorative concrete overlays in San Antonio, TX. 35+ years experience. Free estimate. Call (210) 429-5526." },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://jrmconstructionservicellc.com/stamped-concrete-overlay" },
+      { property: "og:url", content: "https://www.jrmconstructionservicellc.com/stamped-concrete-overlay" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "Stamped Concrete Contractor San Antonio TX | JRM Construction" },
       { name: "twitter:description", content: "Decorative concrete overlays, stamped patios & driveways in San Antonio & Hill Country." },
@@ -49,7 +49,7 @@ export const Route = createFileRoute("/stamped-concrete-overlay")({
       { name: "ICBM", content: "29.424122, -98.493628" },
     ],
     links: [
-      { rel: "canonical", href: "https://jrmconstructionservicellc.com/stamped-concrete-overlay" }
+      { rel: "canonical", href: "https://www.jrmconstructionservicellc.com/stamped-concrete-overlay" }
     ]
   }),
   component: StampedConcretePage,
@@ -149,7 +149,7 @@ function StampedConcretePage() {
             </div>
 
             <h1 className="text-3xl md:text-5xl lg:text-[54px] font-black text-white leading-tight font-serif tracking-tight max-w-3xl">
-              Stamped Concrete Services in San Antonio
+              Stamped Concrete & Overlay Contractors in San Antonio, TX
             </h1>
 
             <p className="text-sm md:text-base text-neutral-300 font-light mt-6 max-w-2xl leading-relaxed">

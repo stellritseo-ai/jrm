@@ -32,12 +32,12 @@ import logo from "@/assets/jrm-logo.png";
 export const Route = createFileRoute("/outdoor-kitchens")({
   head: () => ({
     meta: [
-      { title: "Outdoor Kitchens San Antonio TX | Custom BBQ Islands | JRM Construction" },
+      { title: "Outdoor Kitchen Builders San Antonio TX | BBQ Islands | JRM" },
       { name: "description", content: "Custom outdoor kitchens, built-in BBQ grill islands, granite countertops & stone bars in San Antonio, TX. 35+ years experience. Free estimate. Call (210) 429-5526." },
-      { property: "og:title", content: "Outdoor Kitchens San Antonio TX | Custom BBQ Islands | JRM Construction" },
+      { property: "og:title", content: "Outdoor Kitchen Builders San Antonio TX | BBQ Islands | JRM" },
       { property: "og:description", content: "Custom outdoor kitchens, built-in BBQ grill islands, granite countertops & stone bars in San Antonio, TX. 35+ years experience. Free estimate. Call (210) 429-5526." },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://jrmconstructionservicellc.com/outdoor-kitchens" },
+      { property: "og:url", content: "https://www.jrmconstructionservicellc.com/outdoor-kitchens" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "Outdoor Kitchens San Antonio TX | JRM Construction" },
       { name: "twitter:description", content: "Custom outdoor kitchens, built-in grills, and bars in San Antonio and 80-mile radius." },
@@ -47,7 +47,7 @@ export const Route = createFileRoute("/outdoor-kitchens")({
       { name: "ICBM", content: "29.424122, -98.493628" },
     ],
     links: [
-      { rel: "canonical", href: "https://jrmconstructionservicellc.com/outdoor-kitchens" }
+      { rel: "canonical", href: "https://www.jrmconstructionservicellc.com/outdoor-kitchens" }
     ]
   }),
   component: OutdoorKitchensPage,
@@ -171,25 +171,25 @@ function OutdoorKitchensPage() {
             "@graph": [
               {
                 "@type": "Service",
-                "@id": "https://jrmconstructionservicellc.com/outdoor-kitchens#service",
+                "@id": "https://www.jrmconstructionservicellc.com/outdoor-kitchens#service",
                 "name": "Outdoor Kitchen Design & Construction San Antonio TX",
                 "serviceType": "Outdoor Kitchen Contractor",
-                "provider": { "@id": "https://jrmconstructionservicellc.com/#business" },
+                "provider": { "@id": "https://www.jrmconstructionservicellc.com/#business" },
                 "areaServed": "San Antonio, TX and 80-mile radius",
                 "description": "Custom masonry outdoor kitchens, built-in BBQ grills, pizza ovens, granite countertops, and bar seating in San Antonio, TX."
               },
               {
                 "@type": "BreadcrumbList",
-                "@id": "https://jrmconstructionservicellc.com/outdoor-kitchens#breadcrumb",
+                "@id": "https://www.jrmconstructionservicellc.com/outdoor-kitchens#breadcrumb",
                 "itemListElement": [
-                  { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jrmconstructionservicellc.com/" },
-                  { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://jrmconstructionservicellc.com/services" },
-                  { "@type": "ListItem", "position": 3, "name": "Outdoor Kitchens", "item": "https://jrmconstructionservicellc.com/outdoor-kitchens" }
+                  { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.jrmconstructionservicellc.com/" },
+                  { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.jrmconstructionservicellc.com/services" },
+                  { "@type": "ListItem", "position": 3, "name": "Outdoor Kitchens", "item": "https://www.jrmconstructionservicellc.com/outdoor-kitchens" }
                 ]
               },
               {
                 "@type": "FAQPage",
-                "@id": "https://jrmconstructionservicellc.com/outdoor-kitchens#faq",
+                "@id": "https://www.jrmconstructionservicellc.com/outdoor-kitchens#faq",
                 "mainEntity": faqs.map((faq) => ({
                   "@type": "Question",
                   "name": faq.q,
@@ -241,7 +241,7 @@ function OutdoorKitchensPage() {
               className="text-[32px] sm:text-4xl md:text-5xl lg:text-6xl font-extrabold text-white leading-tight capitalize tracking-tight drop-shadow-[0_2px_10px_rgba(0,0,0,0.5)]"
               style={{ fontFamily: "Georgia, serif" }}
             >
-              Custom Outdoor Kitchen Design & Construction
+              Outdoor Kitchen Builders & Construction in San Antonio, TX
             </h1>
 
             {/* Subtitle */}

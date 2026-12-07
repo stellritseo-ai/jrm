@@ -58,7 +58,7 @@ export const Route = createFileRoute("/services")({
       { property: "og:title", content: "Construction & Remodeling Services San Antonio TX | JRM Construction" },
       { property: "og:description", content: "Explore full-service residential & commercial general contracting, house remodeling, custom outdoor kitchens, covered patios & hardscapes in San Antonio, TX. 35+ years experience." },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://jrmconstructionservicellc.com/services" },
+      { property: "og:url", content: "https://www.jrmconstructionservicellc.com/services" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "Services | JRM Construction San Antonio TX" },
       { name: "twitter:description", content: "Comprehensive residential and commercial construction services in San Antonio and 80-mile radius." },
@@ -68,7 +68,7 @@ export const Route = createFileRoute("/services")({
       { name: "ICBM", content: "29.424122, -98.493628" },
     ],
     links: [
-      { rel: "canonical", href: "https://jrmconstructionservicellc.com/services" }
+      { rel: "canonical", href: "https://www.jrmconstructionservicellc.com/services" }
     ]
   }),
   component: ServicesPage,
@@ -499,19 +499,19 @@ function ServicesPage() {
             "@graph": [
               {
                 "@type": "Service",
-                "@id": "https://jrmconstructionservicellc.com/services#service",
+                "@id": "https://www.jrmconstructionservicellc.com/services#service",
                 "name": "Construction & Remodeling Services San Antonio TX",
                 "serviceType": "General Contracting & Landscape Design",
-                "provider": { "@id": "https://jrmconstructionservicellc.com/#business" },
+                "provider": { "@id": "https://www.jrmconstructionservicellc.com/#business" },
                 "areaServed": "San Antonio, TX and 80-mile radius",
                 "description": "Comprehensive residential and commercial construction, remodeling, and outdoor living design solutions in San Antonio, Texas."
               },
               {
                 "@type": "BreadcrumbList",
-                "@id": "https://jrmconstructionservicellc.com/services#breadcrumb",
+                "@id": "https://www.jrmconstructionservicellc.com/services#breadcrumb",
                 "itemListElement": [
-                  { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jrmconstructionservicellc.com/" },
-                  { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://jrmconstructionservicellc.com/services" }
+                  { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.jrmconstructionservicellc.com/" },
+                  { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.jrmconstructionservicellc.com/services" }
                 ]
               }
             ]
