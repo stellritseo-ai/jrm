@@ -1,4 +1,4 @@
-import { Facebook, Twitter, Youtube, Phone } from "lucide-react";
+import { Facebook, Instagram, Phone } from "lucide-react";
 import logo from "@/assets/jrm-logo.png";
 import { useTranslation } from "@/context/translation-context";
 import { useSettings } from "@/context/settings-context";
@@ -55,6 +55,30 @@ export function SiteFooter() {
             <p className="mt-4 text-sm text-neutral-300 leading-relaxed font-light pr-0 lg:pr-8">
               {t("footer.desc")}
             </p>
+
+            {/* Official Social Media Profiles */}
+            <div className="mt-6 flex flex-wrap items-center gap-3">
+              <a
+                href="https://www.facebook.com/jrmconstructionlandscaping"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Follow JRM Construction Landscaping Design on Facebook"
+                className="inline-flex items-center gap-2 rounded-full bg-white/5 border border-white/10 px-4 py-2 text-xs font-semibold text-neutral-200 hover:bg-[#1877F2] hover:border-[#1877F2] hover:text-white transition-all duration-200"
+              >
+                <Facebook className="w-4 h-4" aria-hidden="true" />
+                <span>Facebook</span>
+              </a>
+              <a
+                href="https://www.instagram.com/jrmconstructionlandscaping/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Follow JRM Construction Landscaping Design on Instagram"
+                className="inline-flex items-center gap-2 rounded-full bg-white/5 border border-white/10 px-4 py-2 text-xs font-semibold text-neutral-200 hover:bg-gradient-to-r hover:from-[#833AB4] hover:via-[#FD1D1D] hover:to-[#F77737] hover:border-transparent hover:text-white transition-all duration-200"
+              >
+                <Instagram className="w-4 h-4" aria-hidden="true" />
+                <span>Instagram</span>
+              </a>
+            </div>
           </div>
 
           {/* Column 2: Services (Width: 2/12) */}

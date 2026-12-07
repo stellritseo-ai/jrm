@@ -339,8 +339,27 @@ function ReviewsPage() {
                     <span className="truncate">Email: robertsa210@icloud.com</span>
                   </a>
                   <div className="flex items-center gap-3">
-                    <Star className="w-4 h-4 text-[#a5b89d] fill-current" />
-                    <span>Review on Google or Facebook</span>
+                    <Star className="w-4 h-4 text-[#a5b89d] fill-current shrink-0" />
+                    <span>
+                      Review on{" "}
+                      <a
+                        href="https://share.google/6vds1ZiCWaO22GYBu"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="underline hover:text-[#a5b89d] font-medium"
+                      >
+                        Google
+                      </a>{" "}
+                      or{" "}
+                      <a
+                        href="https://www.facebook.com/jrmconstructionlandscaping"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="underline hover:text-[#a5b89d] font-medium"
+                      >
+                        Facebook
+                      </a>
+                    </span>
                   </div>
                 </div>
               </motion.div>

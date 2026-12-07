@@ -1,4 +1,4 @@
-import { Mail, MapPin } from "lucide-react";
+import { Mail, MapPin, Facebook, Instagram } from "lucide-react";
 import { useTranslation } from "@/context/translation-context";
 import { useSettings } from "@/context/settings-context";
 
@@ -23,7 +23,7 @@ export function TopBar() {
             </span>
           </a>
           <a
-            href="https://maps.google.com/?q=San+Antonio,+TX"
+            href="https://share.google/6vds1ZiCWaO22GYBu"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-2 group transition-colors"
@@ -48,23 +48,46 @@ export function TopBar() {
           </span>
         </div>
 
-        {/* Language selector */}
-        <div className="flex items-center gap-2 text-[12px] font-medium select-none text-white/50">
-          <button
-            onClick={() => setLanguage("en")}
-            className={`flex items-center gap-1.5 cursor-pointer transition-colors ${language === "en" ? "text-white font-semibold" : "hover:text-white text-white/50"
-              }`}
-          >
-            <span className="text-sm">🇺🇸</span> EN
-          </button>
-          <span className="text-white/20">|</span>
-          <button
-            onClick={() => setLanguage("es")}
-            className={`flex items-center gap-1.5 cursor-pointer transition-colors ${language === "es" ? "text-white font-semibold" : "hover:text-white text-white/50"
-              }`}
-          >
-            <span className="text-sm">🇪🇸</span> ES
-          </button>
+        {/* Social Media & Language selector */}
+        <div className="flex items-center gap-4">
+          <div className="flex items-center gap-2">
+            <a
+              href="https://www.facebook.com/jrmconstructionlandscaping"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="JRM Construction on Facebook"
+              className="flex items-center justify-center rounded-full bg-white/10 hover:bg-[#1877F2] border border-white/10 text-white p-1.5 transition-all duration-200"
+            >
+              <Facebook className="h-3.5 w-3.5" aria-hidden="true" />
+            </a>
+            <a
+              href="https://www.instagram.com/jrmconstructionlandscaping/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="JRM Construction on Instagram"
+              className="flex items-center justify-center rounded-full bg-white/10 hover:bg-[#E1306C] border border-white/10 text-white p-1.5 transition-all duration-200"
+            >
+              <Instagram className="h-3.5 w-3.5" aria-hidden="true" />
+            </a>
+          </div>
+          <span className="text-white/20" aria-hidden="true">|</span>
+          <div className="flex items-center gap-2 text-[12px] font-medium select-none text-white/50">
+            <button
+              onClick={() => setLanguage("en")}
+              className={`flex items-center gap-1.5 cursor-pointer transition-colors ${language === "en" ? "text-white font-semibold" : "hover:text-white text-white/50"
+                }`}
+            >
+              <span className="text-sm">🇺🇸</span> EN
+            </button>
+            <span className="text-white/20">|</span>
+            <button
+              onClick={() => setLanguage("es")}
+              className={`flex items-center gap-1.5 cursor-pointer transition-colors ${language === "es" ? "text-white font-semibold" : "hover:text-white text-white/50"
+                }`}
+            >
+              <span className="text-sm">🇪🇸</span> ES
+            </button>
+          </div>
         </div>
       </div>
     </div>

@@ -228,7 +228,9 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
               "email": "robertsa210@icloud.com",
               "priceRange": "$$$",
               "sameAs": [
-                "https://share.google/6vds1ZiCWaO22GYBu"
+                "https://share.google/6vds1ZiCWaO22GYBu",
+                "https://www.facebook.com/jrmconstructionlandscaping",
+                "https://www.instagram.com/jrmconstructionlandscaping/"
               ],
               "description": "JRM Construction Landscaping Design (JRM Construction Services LLC) is a licensed, insured, and bonded general contractor, home remodeling specialist, and outdoor living & landscape builder in San Antonio, TX, led by owner Robert Thompson since 1989.",
               "foundingDate": "1989",
