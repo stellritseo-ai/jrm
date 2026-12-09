@@ -31,9 +31,9 @@ export const Route = createFileRoute("/covered-patios")({
   head: () => ({
     meta: [
       { title: "Covered Patio & Pergola Builders San Antonio TX | JRM" },
-      { name: "description", content: "Custom covered patio roofs, solid pavilions, pergolas & outdoor shelters in San Antonio, TX. 35+ years experience. Free consultation. Call (210) 429-5526." },
+      { name: "description", content: "San Antonio covered patio contractors & custom cedar pergola builders. Solid-roof patio extensions, pavilions & outdoor shade built since 1989. Call (210) 429-5526." },
       { property: "og:title", content: "Covered Patio & Pergola Builders San Antonio TX | JRM" },
-      { property: "og:description", content: "Custom covered patio roofs, solid pavilions, pergolas & outdoor shelters in San Antonio, TX. 35+ years experience. Free consultation. Call (210) 429-5526." },
+      { property: "og:description", content: "San Antonio covered patio contractors & custom cedar pergola builders. Solid-roof patio extensions, pavilions & outdoor shade built since 1989. Call (210) 429-5526." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://www.jrmconstructionservicellc.com/covered-patios" },
       { name: "twitter:card", content: "summary_large_image" },

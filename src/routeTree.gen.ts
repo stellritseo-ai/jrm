@@ -25,6 +25,7 @@ import { Route as CustomFireplacesRouteImport } from './routes/custom-fireplaces
 import { Route as DashboardRouteImport } from './routes/dashboard'
 import { Route as DesignServiceRouteImport } from './routes/design-service'
 import { Route as FencingRouteImport } from './routes/fencing'
+import { Route as FreeConsultationRouteImport } from './routes/free-consultation'
 import { Route as GeneralContractingRouteImport } from './routes/general-contracting'
 import { Route as GetFreeConsultationRouteImport } from './routes/get-free-consultation'
 import { Route as HardscapesRouteImport } from './routes/hardscapes'
@@ -129,6 +130,11 @@ const DesignServiceRoute = DesignServiceRouteImport.update({
 const FencingRoute = FencingRouteImport.update({
   id: '/fencing',
   path: '/fencing',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FreeConsultationRoute = FreeConsultationRouteImport.update({
+  id: '/free-consultation',
+  path: '/free-consultation',
   getParentRoute: () => rootRouteImport,
 } as any)
 const GeneralContractingRoute = GeneralContractingRouteImport.update({
@@ -274,6 +280,7 @@ export interface FileRoutesByFullPath {
   '/dashboard': typeof DashboardRoute
   '/design-service': typeof DesignServiceRoute
   '/fencing': typeof FencingRoute
+  '/free-consultation': typeof FreeConsultationRoute
   '/general-contracting': typeof GeneralContractingRoute
   '/get-free-consultation': typeof GetFreeConsultationRoute
   '/hardscapes': typeof HardscapesRoute
@@ -317,6 +324,7 @@ export interface FileRoutesByTo {
   '/dashboard': typeof DashboardRoute
   '/design-service': typeof DesignServiceRoute
   '/fencing': typeof FencingRoute
+  '/free-consultation': typeof FreeConsultationRoute
   '/general-contracting': typeof GeneralContractingRoute
   '/get-free-consultation': typeof GetFreeConsultationRoute
   '/hardscapes': typeof HardscapesRoute
@@ -361,6 +369,7 @@ export interface FileRoutesById {
   '/dashboard': typeof DashboardRoute
   '/design-service': typeof DesignServiceRoute
   '/fencing': typeof FencingRoute
+  '/free-consultation': typeof FreeConsultationRoute
   '/general-contracting': typeof GeneralContractingRoute
   '/get-free-consultation': typeof GetFreeConsultationRoute
   '/hardscapes': typeof HardscapesRoute
@@ -406,6 +415,7 @@ export interface FileRouteTypes {
     | '/dashboard'
     | '/design-service'
     | '/fencing'
+    | '/free-consultation'
     | '/general-contracting'
     | '/get-free-consultation'
     | '/hardscapes'
@@ -449,6 +459,7 @@ export interface FileRouteTypes {
     | '/dashboard'
     | '/design-service'
     | '/fencing'
+    | '/free-consultation'
     | '/general-contracting'
     | '/get-free-consultation'
     | '/hardscapes'
@@ -492,6 +503,7 @@ export interface FileRouteTypes {
     | '/dashboard'
     | '/design-service'
     | '/fencing'
+    | '/free-consultation'
     | '/general-contracting'
     | '/get-free-consultation'
     | '/hardscapes'
@@ -536,6 +548,7 @@ export interface RootRouteChildren {
   DashboardRoute: typeof DashboardRoute
   DesignServiceRoute: typeof DesignServiceRoute
   FencingRoute: typeof FencingRoute
+  FreeConsultationRoute: typeof FreeConsultationRoute
   GeneralContractingRoute: typeof GeneralContractingRoute
   GetFreeConsultationRoute: typeof GetFreeConsultationRoute
   HardscapesRoute: typeof HardscapesRoute
@@ -675,6 +688,13 @@ declare module '@tanstack/react-router' {
       path: '/fencing'
       fullPath: '/fencing'
       preLoaderRoute: typeof FencingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/free-consultation': {
+      id: '/free-consultation'
+      path: '/free-consultation'
+      fullPath: '/free-consultation'
+      preLoaderRoute: typeof FreeConsultationRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/general-contracting': {
@@ -872,6 +892,7 @@ const rootRouteChildren: RootRouteChildren = {
   DashboardRoute: DashboardRoute,
   DesignServiceRoute: DesignServiceRoute,
   FencingRoute: FencingRoute,
+  FreeConsultationRoute: FreeConsultationRoute,
   GeneralContractingRoute: GeneralContractingRoute,
   GetFreeConsultationRoute: GetFreeConsultationRoute,
   HardscapesRoute: HardscapesRoute,

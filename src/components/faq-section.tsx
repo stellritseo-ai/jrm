@@ -1,7 +1,19 @@
 import { useState } from "react";
-import { ChevronDown } from "lucide-react";
+import { ChevronDown, BookOpen, ArrowRight } from "lucide-react";
+import { Link } from "@tanstack/react-router";
 import { useTranslation } from "@/context/translation-context";
 import welBg from "@/assets/wel-bg.png";
+
+const featuredGuides = [
+  { title: "Outdoor Fireplace Design & Costs", slug: "custom-outdoor-fireplace-design-san-antonio" },
+  { title: "Covered Patio vs. Pergola in Texas", slug: "covered-patio-vs-pergola-texas" },
+  { title: "Outdoor Kitchen Costs (2026)", slug: "outdoor-kitchen-construction-costs-san-antonio" },
+  { title: "Choosing Deck Materials for Texas", slug: "choosing-right-deck-materials-texas" },
+  { title: "Retaining Wall Design & Drainage", slug: "retaining-wall-design-construction-san-antonio" },
+  { title: "Stamped Concrete vs. Pavers", slug: "stamped-concrete-vs-pavers-san-antonio" },
+  { title: "ADU Construction & Planning in TX", slug: "adu-construction-planning-texas" },
+  { title: "Landscaping Ideas for San Antonio", slug: "landscaping-ideas-san-antonio-homes" },
+] as const;
 
 export function FAQSection() {
   const [open, setOpen] = useState<number | null>(0);
@@ -43,9 +55,14 @@ export function FAQSection() {
             {/* Video Player Container */}
             <div className="w-full aspect-video rounded-2xl overflow-hidden shadow-[0_8px_30px_rgba(0,0,0,0.03)] border border-neutral-200/50 bg-black">
               <video
-                src="https://res.cloudinary.com/dgpdydebp/video/upload/v1781726798/IMG_0023_jcfal6.mov"
+                src="https://res.cloudinary.com/dgpdydebp/video/upload/w_960,f_mp4,vc_h264,q_auto/v1781726798/IMG_0023_jcfal6.mp4"
+                poster="https://res.cloudinary.com/dgpdydebp/video/upload/so_0,f_auto,w_800,q_auto/v1781726798/IMG_0023_jcfal6.jpg"
+                width={800}
+                height={450}
                 controls
                 playsInline
+                preload="none"
+                aria-label="JRM Construction Landscaping Design project walkthrough in San Antonio, TX"
                 className="w-full h-full object-cover"
               />
             </div>
@@ -96,6 +113,38 @@ export function FAQSection() {
             </div>
           </div>
 
+        </div>
+
+        {/* Crawlable Homepage Links to Expert San Antonio Cost & Planning Guides */}
+        <div className="mt-10 pt-8 border-t border-[#eae8e1] relative z-10">
+          <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
+            <div className="flex items-center gap-2">
+              <BookOpen className="w-4 h-4 text-[#3d5636]" aria-hidden="true" />
+              <h3 className="text-sm font-extrabold uppercase tracking-wider text-neutral-900">
+                San Antonio Construction &amp; Landscaping Guides
+              </h3>
+            </div>
+            <Link
+              to="/blog"
+              className="inline-flex items-center gap-1 text-xs font-bold text-[#3d5636] hover:underline"
+            >
+              <span>View All 14 Expert Guides</span>
+              <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+            </Link>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5">
+            {featuredGuides.map((guide) => (
+              <Link
+                key={guide.slug}
+                to="/blog/$slug"
+                params={{ slug: guide.slug }}
+                className="group flex items-center justify-between gap-2 rounded-xl bg-white border border-[#eae8e1] hover:border-[#577a4c]/50 px-4 py-3 text-xs font-semibold text-neutral-800 hover:text-[#3d5636] shadow-xs transition-all"
+              >
+                <span className="truncate">{guide.title}</span>
+                <ArrowRight className="w-3.5 h-3.5 shrink-0 text-[#577a4c] group-hover:translate-x-0.5 transition-transform" aria-hidden="true" />
+              </Link>
+            ))}
+          </div>
         </div>
       </section>
     </div>

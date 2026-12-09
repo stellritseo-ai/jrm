@@ -31,10 +31,10 @@ import logo from "@/assets/jrm-logo.png";
 export const Route = createFileRoute("/custom-decks")({
   head: () => ({
     meta: [
-      { title: "Custom Deck Builders San Antonio TX | Composite & Wood | JRM" },
-      { name: "description", content: "Custom composite decks, cedar decking, multi-tier platforms & deck railings in San Antonio, TX. 35+ years experience. Free estimate. Call (210) 429-5526." },
-      { property: "og:title", content: "Custom Deck Builders San Antonio TX | Composite & Wood | JRM" },
-      { property: "og:description", content: "Custom composite decks, cedar decking, multi-tier platforms & deck railings in San Antonio, TX. 35+ years experience. Free estimate. Call (210) 429-5526." },
+      { title: "Decking & Custom Deck Builders San Antonio TX | Trex | JRM" },
+      { name: "description", content: "San Antonio decking & custom deck builders specializing in Trex composite decking, Western Red Cedar decks, hillside piers & railings. Free quote: (210) 429-5526." },
+      { property: "og:title", content: "Decking & Custom Deck Builders San Antonio TX | Trex | JRM" },
+      { property: "og:description", content: "San Antonio decking & custom deck builders specializing in Trex composite decking, Western Red Cedar decks, hillside piers & railings. Free quote: (210) 429-5526." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://www.jrmconstructionservicellc.com/custom-decks" },
       { name: "twitter:card", content: "summary_large_image" },

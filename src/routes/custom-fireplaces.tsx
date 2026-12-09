@@ -31,10 +31,10 @@ import logo from "@/assets/jrm-logo.png";
 export const Route = createFileRoute("/custom-fireplaces")({
   head: () => ({
     meta: [
-      { title: "Outdoor Fireplace Builders San Antonio TX | Fire Pits | JRM" },
-      { name: "description", content: "Custom indoor stone fireplaces, outdoor fireplaces & gas fire pits in San Antonio, TX. 35+ years master masonry craftsmanship. Call (210) 429-5526." },
-      { property: "og:title", content: "Outdoor Fireplace Builders San Antonio TX | Fire Pits | JRM" },
-      { property: "og:description", content: "Custom indoor stone fireplaces, outdoor fireplaces & gas fire pits in San Antonio, TX. 35+ years master masonry craftsmanship. Call (210) 429-5526." },
+      { title: "Outdoor Fireplace Builder & Contractor San Antonio TX | JRM" },
+      { name: "description", content: "Top outdoor fireplace builder & contractor in San Antonio, TX. Custom Texas limestone fireplaces, gas fire pits & indoor hearths. 35+ yrs masonry. Call (210) 429-5526." },
+      { property: "og:title", content: "Outdoor Fireplace Builder & Contractor San Antonio TX | JRM" },
+      { property: "og:description", content: "Top outdoor fireplace builder & contractor in San Antonio, TX. Custom Texas limestone fireplaces, gas fire pits & indoor hearths. 35+ yrs masonry. Call (210) 429-5526." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://www.jrmconstructionservicellc.com/custom-fireplaces" },
       { name: "twitter:card", content: "summary_large_image" },

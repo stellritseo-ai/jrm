@@ -54,6 +54,60 @@ export default {
       return createGeoBlockedResponse(request, geo.country);
     }
 
+    // Technical SEO request normalization:
+    // 1. Return 410 Gone for literal route-template leaks (/locations/$location) and dead legacy WordPress URLs
+    // 2. Return 301 Permanent Redirect for trailing-slash URLs (eliminates GSC 302 redirects)
+    const url = new URL(request.url);
+    const decodedPath = (() => {
+      try {
+        return decodeURIComponent(url.pathname);
+      } catch {
+        return url.pathname;
+      }
+    })();
+
+    if (
+      decodedPath === "/locations/$location" ||
+      decodedPath === "/locations/$location/" ||
+      decodedPath.startsWith("/wp-content/") ||
+      decodedPath.startsWith("/wp-includes/") ||
+      decodedPath.startsWith("/wp-admin/")
+    ) {
+      return new Response("Gone", {
+        status: 410,
+        headers: {
+          "content-type": "text/plain; charset=utf-8",
+          "x-robots-tag": "noindex, nofollow",
+          "cache-control": "public, max-age=86400",
+        },
+      });
+    }
+
+    if (
+      (request.method === "GET" || request.method === "HEAD") &&
+      url.pathname.length > 1 &&
+      url.pathname.endsWith("/")
+    ) {
+      const normalizedPath = url.pathname.replace(/\/+$/, "");
+      const directRedirects: Record<string, string> = {
+        "/free-consultation": "/lets-talk",
+        "/get-free-consultation": "/lets-talk",
+        "/about-us": "/about",
+        "/contact-us": "/contact",
+        "/our-work": "/work",
+        "/best-selling-tree": "/best-selling-trees",
+        "/locations": "/service-areas",
+      };
+      const target = directRedirects[normalizedPath] ?? normalizedPath;
+      return new Response(null, {
+        status: 301,
+        headers: {
+          location: `${target}${url.search}`,
+          "cache-control": "public, max-age=3600",
+        },
+      });
+    }
+
     try {
       const handler = await getServerEntry();
       const response = await handler.fetch(request, env, ctx);
