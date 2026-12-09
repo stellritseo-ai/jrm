@@ -111,7 +111,20 @@ export default {
     try {
       const handler = await getServerEntry();
       const response = await handler.fetch(request, env, ctx);
-      return await normalizeCatastrophicSsrResponse(response);
+      const normalized = await normalizeCatastrophicSsrResponse(response);
+      // Ensure caches differentiate responses by visitor country
+      const nextHeaders = new Headers(normalized.headers);
+      const existingVary = nextHeaders.get("vary");
+      if (!existingVary) {
+        nextHeaders.set("vary", "x-vercel-ip-country, cf-ipcountry");
+      } else if (!existingVary.toLowerCase().includes("x-vercel-ip-country")) {
+        nextHeaders.set("vary", `${existingVary}, x-vercel-ip-country`);
+      }
+      return new Response(normalized.body, {
+        status: normalized.status,
+        statusText: normalized.statusText,
+        headers: nextHeaders,
+      });
     } catch (error) {
       console.error(error);
       return new Response(renderErrorPage(), {

@@ -29,5 +29,17 @@ export default defineConfig({
     externals: {
       external: ["mongoose", "mongodb"],
     },
+    vercel: {
+      config: {
+        routes: [
+          {
+            src: "/(.*)",
+            has: [{ type: "header", key: "x-vercel-ip-country" }],
+            missing: [{ type: "header", key: "x-vercel-ip-country", value: "^(US|NP)$" }],
+            dest: "/__server",
+          },
+        ],
+      },
+    },
   } as any,
 });

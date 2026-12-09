@@ -23,12 +23,19 @@ export function getRequestCountry(request: Request): string | null {
 
 /**
  * Allows traffic only from the United States (US) and Nepal (NP).
- * Requests without a geo header (e.g. localhost development) are permitted.
+ * - When a geo header is present, strictly allows only US and NP.
+ * - On Vercel production, fail-closes external requests that lack a country header.
+ * - In local development (no VERCEL env and no geo header), allows requests for testing.
  */
 export function checkGeoAccess(request: Request): GeoAccessResult {
   const country = getRequestCountry(request);
 
   if (!country) {
+    const isVercelProd = process.env.VERCEL === "1" || process.env.VERCEL_ENV === "production";
+    const hasForwardedIp = Boolean(request.headers.get("x-forwarded-for"));
+    if (isVercelProd && hasForwardedIp) {
+      return { allowed: false, country: "UNKNOWN" };
+    }
     return { allowed: true, country: null };
   }
 
