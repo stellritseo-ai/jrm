@@ -144,7 +144,7 @@ export function renderGeoBlockedPage(country: string | null): string {
       </p>
       ${regionBadge}
       <p class="hint">
-        If you are located in the United States and using a VPN or proxy, please disable it and refresh. For immediate assistance, call <a href="tel:2104295526">(210) 429-5526</a>.
+        If you are located in the United States and using a VPN or proxy, please disable it and refresh. For immediate assistance, call <a href="tel:2109520613">(210) 952-0613</a>.
       </p>
     </main>
   </body>

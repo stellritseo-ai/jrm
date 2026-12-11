@@ -58,11 +58,11 @@ export function StatsSection() {
             <div className="flex flex-wrap gap-4 mb-8 lg:mb-0 select-none">
               {/* Call Us Now */}
               <a
-                href="tel:2104295526"
+                href="tel:2109520613"
                 onClick={() => trackPhoneClick("Homepage Credibility Section")}
                 className="inline-flex items-center justify-center bg-[#577a4c] text-white text-[11px] md:text-xs font-bold uppercase tracking-[0.15em] rounded-full px-9 py-4 transition-all duration-300 shadow-md hover:bg-[#4d6c43] hover:-translate-y-0.5 active:translate-y-0 active:scale-95 cursor-pointer"
               >
-                {t("stats.btn.call")} · (210) 429-5526
+                {t("stats.btn.call")} · (210) 952-0613
               </a>
 
               {/* Get a Free Consultation */}

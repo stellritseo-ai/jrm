@@ -41,9 +41,9 @@ export const Route = createFileRoute("/general-contracting")({
   head: () => ({
     meta: [
       { title: "General Contractor San Antonio TX | Licensed Builder | JRM" },
-      { name: "description", content: "San Antonio's trusted licensed, insured & bonded general contracting services. 35+ years experience in turnkey residential & commercial construction. Call (210) 429-5526." },
+      { name: "description", content: "San Antonio's trusted licensed, insured & bonded general contracting services. 35+ years experience in turnkey residential & commercial construction. Call (210) 952-0613." },
       { property: "og:title", content: "General Contractor San Antonio TX | Licensed Builder | JRM" },
-      { property: "og:description", content: "San Antonio's trusted licensed, insured & bonded general contracting services. 35+ years experience in turnkey residential & commercial construction. Call (210) 429-5526." },
+      { property: "og:description", content: "San Antonio's trusted licensed, insured & bonded general contracting services. 35+ years experience in turnkey residential & commercial construction. Call (210) 952-0613." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://www.jrmconstructionservicellc.com/general-contracting" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -284,11 +284,11 @@ function GeneralContractingPage() {
                 <ChevronRight className="w-4 h-4 text-white/70 group-hover:translate-x-0.5 transition-transform" />
               </Link>
               <a
-                href="tel:2104295526"
+                href="tel:2109520613"
                 className="inline-flex items-center gap-2 rounded-full bg-white/10 hover:bg-white/20 border border-white/25 px-6 py-3 text-white text-sm font-bold backdrop-blur-md hover:scale-105 transition-all duration-300"
               >
                 <Phone className="w-4 h-4" />
-                <span>Call (210) 429-5526</span>
+                <span>Call (210) 952-0613</span>
               </a>
               <Link
                 to="/lets-talk"
@@ -476,10 +476,10 @@ function GeneralContractingPage() {
             </p>
             <div className="flex flex-wrap gap-4 justify-center">
               <a
-                href="tel:2104295526"
+                href="tel:2109520613"
                 className="rounded-full bg-[#577a4c] hover:bg-[#4d6c43] px-8 py-3.5 text-white text-sm font-bold uppercase transition-all shadow-lg hover:scale-105"
               >
-                Call Robert: (210) 429-5526
+                Call Robert: (210) 952-0613
               </a>
               <Link
                 to="/lets-talk"

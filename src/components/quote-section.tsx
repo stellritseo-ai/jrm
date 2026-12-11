@@ -72,7 +72,7 @@ export function QuoteSection() {
       setIsSubmitted(true);
     } catch (error) {
       console.error("Failed to submit landing page form:", error);
-      setSubmitError("We couldn't submit your request right now. Please try again or call Robert directly at (210) 429-5526.");
+      setSubmitError("We couldn't submit your request right now. Please try again or call Robert directly at (210) 952-0613.");
     } finally {
       setIsSubmitting(false);
     }
@@ -125,12 +125,12 @@ export function QuoteSection() {
                 <ArrowRight className="w-3.5 h-3.5" />
               </Link>
               <a
-                href="tel:2104295526"
+                href="tel:2109520613"
                 onClick={() => trackPhoneClick("Service Area Map Card")}
                 className="inline-flex items-center gap-1.5 text-xs font-bold text-white hover:text-[#a5b89d]"
               >
                 <Phone className="w-3.5 h-3.5 text-[#a5b89d]" />
-                <span>(210) 429-5526</span>
+                <span>(210) 952-0613</span>
               </a>
             </div>
           </div>
@@ -314,11 +314,11 @@ export function QuoteSection() {
                 <span className="text-xs text-neutral-500">
                   Or call Robert directly at{" "}
                   <a
-                    href="tel:2104295526"
+                    href="tel:2109520613"
                     onClick={() => trackPhoneClick("Quote Form Direct Link")}
                     className="font-bold text-[#3f4a1f] hover:underline"
                   >
-                    (210) 429-5526
+                    (210) 952-0613
                   </a>
                 </span>
               </div>

@@ -158,12 +158,12 @@ export function HeroSection() {
                 <span>{t("hero.btn.consultation")}</span>
               </Link>
               <a
-                href="tel:2104295526"
+                href="tel:2109520613"
                 onClick={() => trackPhoneClick("Homepage Hero")}
                 className="inline-flex items-center gap-2 rounded-full border border-white/40 bg-white/15 backdrop-blur-md px-6 py-3.5 text-white text-sm font-bold hover:bg-white hover:text-neutral-900 hover:scale-[1.03] active:scale-[0.98] transition-all duration-300 shadow-sm"
               >
                 <Phone className="w-4 h-4" />
-                <span>Call (210) 429-5526</span>
+                <span>Call (210) 952-0613</span>
               </a>
               <Link
                 to="/design-service"

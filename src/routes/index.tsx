@@ -22,7 +22,7 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Licensed San Antonio construction, remodeling & landscaping contractor with 35+ years experience. Outdoor kitchens, covered patios & hardscapes. Call (210) 429-5526."
+          "Licensed San Antonio construction, remodeling & landscaping contractor with 35+ years experience. Outdoor kitchens, covered patios & hardscapes. Call (210) 952-0613."
       },
       { property: "og:title", content: "Construction & Landscaping Contractor San Antonio TX | JRM" },
       {

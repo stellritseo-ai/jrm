@@ -1150,7 +1150,7 @@ function DashboardPage() {
   // Settings state
   const [settings, setSettings] = useState<PortalSettings>({
     adminEmail: "robertsa210@icloud.com",
-    officePhone: "(210) 429-5526",
+    officePhone: "(210) 952-0613",
     autoSmsTemplate: "Hi {Name}, thank you for contacting JRM Construction! Robert Thompson will contact you during the {Time} to discuss your {Type} project.",
     sendAutoEmail: true,
     sendAutoSms: true,

@@ -32,9 +32,9 @@ export const Route = createFileRoute("/custom-decks")({
   head: () => ({
     meta: [
       { title: "Decking & Custom Deck Builders San Antonio TX | Trex | JRM" },
-      { name: "description", content: "San Antonio decking & custom deck builders specializing in Trex composite decking, Western Red Cedar decks, hillside piers & railings. Free quote: (210) 429-5526." },
+      { name: "description", content: "San Antonio decking & custom deck builders specializing in Trex composite decking, Western Red Cedar decks, hillside piers & railings. Free quote: (210) 952-0613." },
       { property: "og:title", content: "Decking & Custom Deck Builders San Antonio TX | Trex | JRM" },
-      { property: "og:description", content: "San Antonio decking & custom deck builders specializing in Trex composite decking, Western Red Cedar decks, hillside piers & railings. Free quote: (210) 429-5526." },
+      { property: "og:description", content: "San Antonio decking & custom deck builders specializing in Trex composite decking, Western Red Cedar decks, hillside piers & railings. Free quote: (210) 952-0613." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://www.jrmconstructionservicellc.com/custom-decks" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -225,11 +225,11 @@ function CustomDecksPage() {
                 <ChevronRight className="w-3.5 h-3.5 text-white/70 group-hover:translate-x-0.5 transition-transform" />
               </Link>
               <a
-                href="tel:2104295526"
+                href="tel:2109520613"
                 className="inline-flex items-center gap-2 rounded-full bg-white/10 hover:bg-white/20 text-white border border-white/25 px-7 py-3 text-xs font-bold uppercase tracking-wider transition-all shadow-md hover:scale-105"
               >
                 <Phone className="w-4 h-4" />
-                <span>Call (210) 429-5526</span>
+                <span>Call (210) 952-0613</span>
               </a>
               <Link
                 to="/lets-talk"
@@ -401,10 +401,10 @@ function CustomDecksPage() {
             </p>
             <div className="flex flex-wrap gap-4 justify-center">
               <a
-                href="tel:2104295526"
+                href="tel:2109520613"
                 className="rounded-full bg-[#577a4c] hover:bg-[#4d6c43] px-8 py-3.5 text-white text-sm font-bold uppercase transition-all shadow-lg hover:scale-105"
               >
-                Call Robert: (210) 429-5526
+                Call Robert: (210) 952-0613
               </a>
               <Link
                 to="/lets-talk"

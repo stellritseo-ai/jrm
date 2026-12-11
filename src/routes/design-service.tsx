@@ -37,9 +37,9 @@ export const Route = createFileRoute("/design-service")({
   head: () => ({
     meta: [
       { title: "Landscape Design & 3D Renderings San Antonio TX | JRM" },
-      { name: "description", content: "Custom 3D landscape design, architectural renderings & site planning in San Antonio, TX. Visualize your remodel or outdoor living build first. Call (210) 429-5526." },
+      { name: "description", content: "Custom 3D landscape design, architectural renderings & site planning in San Antonio, TX. Visualize your remodel or outdoor living build first. Call (210) 952-0613." },
       { property: "og:title", content: "Landscape Design & 3D Renderings San Antonio TX | JRM" },
-      { property: "og:description", content: "Custom 3D landscape design, architectural renderings & site planning in San Antonio, TX. Visualize your remodel or outdoor living build first. Call (210) 429-5526." },
+      { property: "og:description", content: "Custom 3D landscape design, architectural renderings & site planning in San Antonio, TX. Visualize your remodel or outdoor living build first. Call (210) 952-0613." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://www.jrmconstructionservicellc.com/design-service" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -271,10 +271,10 @@ function DesignServicePage() {
                 <ArrowRight className="w-4 h-4" />
               </Link>
               <a
-                href="tel:2104295526"
+                href="tel:2109520613"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-white/10 hover:bg-white/20 text-white font-bold text-sm border border-white/20 backdrop-blur-sm hover:scale-[1.03] active:scale-[0.97] transition-all duration-300"
               >
-                Call (210) 429-5526
+                Call (210) 952-0613
               </a>
             </div>
           </motion.div>
@@ -630,7 +630,7 @@ function DesignServicePage() {
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4 w-full max-w-3xl mt-4 text-left">
               <a
-                href="tel:2104295526"
+                href="tel:2109520613"
                 className="bg-white/5 border border-white/15 rounded-2xl p-4 hover:bg-white/10 transition-all duration-300 flex items-center gap-3.5 group cursor-pointer"
               >
                 <div className="h-9 w-9 rounded-xl bg-[#577a4c] flex items-center justify-center text-white shrink-0 group-hover:scale-105 transition-transform">
@@ -638,7 +638,7 @@ function DesignServicePage() {
                 </div>
                 <div>
                   <span className="text-[9px] font-extrabold text-neutral-400 uppercase tracking-wider block">Call Direct (Robert)</span>
-                  <span className="text-xs font-black text-white">(210) 429-5526</span>
+                  <span className="text-xs font-black text-white">(210) 952-0613</span>
                 </div>
               </a>
 

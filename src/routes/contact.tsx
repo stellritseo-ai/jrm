@@ -31,14 +31,14 @@ export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
       { title: "Contact JRM Construction | Free Estimate San Antonio, TX" },
-      { name: "description", content: "Contact JRM Construction Services LLC in San Antonio, TX. Call (210) 429-5526 or submit a request for your free remodeling or construction estimate." },
+      { name: "description", content: "Contact JRM Construction Services LLC in San Antonio, TX. Call (210) 952-0613 or submit a request for your free remodeling or construction estimate." },
       { property: "og:title", content: "Contact JRM Construction | Free Estimate San Antonio, TX" },
-      { property: "og:description", content: "Contact JRM Construction Services LLC in San Antonio, TX. Call (210) 429-5526 or submit a request for your free remodeling or construction estimate." },
+      { property: "og:description", content: "Contact JRM Construction Services LLC in San Antonio, TX. Call (210) 952-0613 or submit a request for your free remodeling or construction estimate." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://www.jrmconstructionservicellc.com/contact" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "Contact JRM Construction | San Antonio TX" },
-      { name: "twitter:description", content: "Call (210) 429-5526 for your free on-site consultation with owner Robert Thompson." },
+      { name: "twitter:description", content: "Call (210) 952-0613 for your free on-site consultation with owner Robert Thompson." },
       { name: "geo.region", content: "US-TX" },
       { name: "geo.placename", content: "San Antonio, TX" },
       { name: "geo.position", content: "29.424122;-98.493628" },
@@ -792,7 +792,7 @@ function ContactPage() {
 
             <div className="flex flex-wrap gap-4 justify-center">
               <a
-                href="tel:2104295526"
+                href="tel:2109520613"
                 onClick={() => trackPhoneClick("contact_page_footer_cta")}
                 className="rounded-full bg-[#577a4c] hover:bg-[#4d6c43] px-8 py-3.5 text-white text-[14px] font-bold tracking-wider uppercase transition-all duration-300 shadow-lg hover:scale-[1.03]"
               >

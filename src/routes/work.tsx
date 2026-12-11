@@ -57,7 +57,7 @@ export const Route = createFileRoute("/work")({
   head: () => ({
     meta: [
       { title: "Construction & Outdoor Living Portfolio San Antonio TX | JRM" },
-      { name: "description", content: "Explore completed project case studies and jobsite photography from JRM Construction Landscaping Design in San Antonio, Alamo Heights, Boerne, New Braunfels & Canyon Lake. Call (210) 429-5526." },
+      { name: "description", content: "Explore completed project case studies and jobsite photography from JRM Construction Landscaping Design in San Antonio, Alamo Heights, Boerne, New Braunfels & Canyon Lake. Call (210) 952-0613." },
       { property: "og:title", content: "Construction & Outdoor Living Portfolio San Antonio TX | JRM" },
       { property: "og:description", content: "Explore completed project case studies and jobsite photography from JRM Construction Landscaping Design in San Antonio, Alamo Heights, Boerne, New Braunfels & Canyon Lake." },
       { property: "og:type", content: "website" },
@@ -724,12 +724,12 @@ function OurWorkPage() {
                           <ArrowRight className="w-3.5 h-3.5" />
                         </Link>
                         <a
-                          href="tel:2104295526"
+                          href="tel:2109520613"
                           onClick={() => trackPhoneClick(`Case Study: ${cs.projectName}`)}
                           className="inline-flex items-center gap-1 rounded-full border border-neutral-300 bg-white hover:bg-neutral-50 text-neutral-800 px-3.5 py-2 text-[11px] font-bold"
                         >
                           <Phone className="w-3 h-3 text-[#577a4c]" />
-                          <span>(210) 429-5526</span>
+                          <span>(210) 952-0613</span>
                         </a>
                       </div>
                     </div>
@@ -902,9 +902,9 @@ function OurWorkPage() {
                 Contact us today to schedule your free consultation.
               </h3>
               <div className="grid sm:grid-cols-2 gap-5 text-[15px] font-light">
-                <a href="tel:2104295526" className="flex items-center gap-3.5 hover:text-[#a5b89d] transition-colors">
+                <a href="tel:2109520613" className="flex items-center gap-3.5 hover:text-[#a5b89d] transition-colors">
                   <Phone className="w-5 h-5 text-[#a5b89d] shrink-0" />
-                  <span>(210) 429-5526</span>
+                  <span>(210) 952-0613</span>
                 </a>
                 <a href="mailto:robertsa210@icloud.com" className="flex items-center gap-3.5 hover:text-[#a5b89d] transition-colors">
                   <Mail className="w-5 h-5 text-[#a5b89d] shrink-0" />
@@ -923,7 +923,7 @@ function OurWorkPage() {
 
             <div className="flex flex-wrap gap-4 justify-center">
               <a
-                href="tel:2104295526"
+                href="tel:2109520613"
                 className="rounded-full bg-[#577a4c] hover:bg-[#4d6c43] px-8 py-3.5 text-white text-[14px] font-bold tracking-wider uppercase transition-all duration-300 shadow-lg hover:scale-[1.03]"
               >
                 Call Robert Now

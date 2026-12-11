@@ -163,7 +163,7 @@ export const LeadSettingsModel = mongoose.models.LeadSettings || mongoose.model(
 // 9. Portal Settings Schema
 const PortalSettingsSchema = new mongoose.Schema({
   adminEmail: { type: String, default: "robertsa210@icloud.com" },
-  officePhone: { type: String, default: "(210) 429-5526" },
+  officePhone: { type: String, default: "(210) 952-0613" },
   autoSmsTemplate: { type: String, default: "Hi {Name}, thank you for contacting JRM Construction! Robert Thompson will contact you during the {Time} to discuss your {Type} project." },
   sendAutoEmail: { type: Boolean, default: true },
   sendAutoSms: { type: Boolean, default: true },

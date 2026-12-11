@@ -268,7 +268,7 @@ export function FloatingChat() {
     }
   };
 
-  const whatsappNumber = "12104295526";
+  const whatsappNumber = "12109520613";
   const defaultMessage = language === "es"
     ? "Hola, estoy interesado en sus servicios de construcción y paisajismo."
     : "Hi, I'm interested in your construction and landscaping services.";
@@ -438,7 +438,7 @@ export function FloatingChat() {
 
                         {/* Call */}
                         <a
-                          href="tel:2104295526"
+                          href="tel:2109520613"
                           className="flex items-center justify-center gap-2 w-full bg-[#3f4a1f] hover:bg-[#323b18] text-white py-2 px-3 rounded-lg font-bold text-[10px] uppercase tracking-wider transition-all shadow-sm active:scale-98"
                         >
                           <Phone className="h-3.5 w-3.5" />

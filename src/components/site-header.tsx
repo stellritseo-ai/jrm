@@ -184,7 +184,7 @@ export function SiteHeader() {
             {/* Mobile controls */}
             <div className="lg:hidden flex items-center gap-2.5">
               <a
-                href="tel:2104295526"
+                href="tel:2109520613"
                 className="flex h-9 w-9 items-center justify-center rounded-full bg-gradient-to-br from-[#577a4c] to-[#3d5636] text-white shadow-md transition-all duration-200 hover:scale-105 active:scale-95"
               >
                 <Phone className="h-3.5 w-3.5 fill-white text-white" />

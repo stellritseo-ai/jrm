@@ -63,7 +63,7 @@ const locationsData: Record<string, LocationInfo> = {
     state: "TX",
     slug: "san-antonio-tx",
     title: "San Antonio TX Construction & Landscaping | Bexar County | JRM",
-    description: "San Antonio's trusted construction & landscaping company with 35+ years experience. House remodeling, outdoor kitchens, covered patios, hardscapes & turf. Call (210) 429-5526.",
+    description: "San Antonio's trusted construction & landscaping company with 35+ years experience. House remodeling, outdoor kitchens, covered patios, hardscapes & turf. Call (210) 952-0613.",
     landmarks: ["Stone Oak", "The Dominion", "Alamo Ranch", "Monte Vista", "Terrell Hills", "Shavano Park", "Pearl District"],
     zipCodes: ["78201", "78209", "78216", "78230", "78248", "78258", "78257", "78253"],
     lat: 29.424122,
@@ -99,7 +99,7 @@ const locationsData: Record<string, LocationInfo> = {
       },
       {
         q: "How do I schedule a free on-site consultation with Robert Thompson in San Antonio?",
-        a: "Call (210) 429-5526 (English) or (210) 379-3505 (Spanish), or submit our online consultation form. Owner Robert Thompson meets with you on-site to evaluate your property and provide an itemized written proposal."
+        a: "Call (210) 952-0613 (English) or (210) 379-3505 (Spanish), or submit our online consultation form. Owner Robert Thompson meets with you on-site to evaluate your property and provide an itemized written proposal."
       }
     ]
   },
@@ -109,7 +109,7 @@ const locationsData: Record<string, LocationInfo> = {
     state: "TX",
     slug: "alamo-heights-tx",
     title: "Luxury Home Remodeling, Construction & Landscaping in Alamo Heights, TX | JRM",
-    description: "Trusted luxury remodeling, custom kitchen renovations, ADU guest casitas, outdoor kitchens & stone hardscapes in Alamo Heights, TX (78209). Call (210) 429-5526.",
+    description: "Trusted luxury remodeling, custom kitchen renovations, ADU guest casitas, outdoor kitchens & stone hardscapes in Alamo Heights, TX (78209). Call (210) 952-0613.",
     landmarks: ["McNay Art Museum", "Broadway Corridor", "Olmos Basin", "Cambridge Elementary Area", "Terrell Hills Border"],
     zipCodes: ["78209"],
     lat: 29.483561,
@@ -155,7 +155,7 @@ const locationsData: Record<string, LocationInfo> = {
     state: "TX",
     slug: "boerne-tx",
     title: "General Contractor, Outdoor Living & Landscaping in Boerne, TX | JRM Construction",
-    description: "Premier general contractor and Hill Country outdoor living builder in Boerne, TX. Custom stone fireplaces, covered patios, remodeling & retaining walls. Call (210) 429-5526.",
+    description: "Premier general contractor and Hill Country outdoor living builder in Boerne, TX. Custom stone fireplaces, covered patios, remodeling & retaining walls. Call (210) 952-0613.",
     landmarks: ["Boerne Main Plaza", "Cordillera Ranch", "Fair Oaks Ranch", "Menger Springs", "Esperanza", "Cibolo Creek"],
     zipCodes: ["78006", "78015"],
     lat: 29.794664,
@@ -201,7 +201,7 @@ const locationsData: Record<string, LocationInfo> = {
     state: "TX",
     slug: "new-braunfels-tx",
     title: "Construction, Outdoor Kitchens & Stamped Concrete in New Braunfels, TX | JRM",
-    description: "Trusted general contractor & outdoor living builder in New Braunfels, TX. Stamped concrete patios, outdoor kitchens, covered patios, decks & home remodeling. Call (210) 429-5526.",
+    description: "Trusted general contractor & outdoor living builder in New Braunfels, TX. Stamped concrete patios, outdoor kitchens, covered patios, decks & home remodeling. Call (210) 952-0613.",
     landmarks: ["Gruene Historic District", "Vintage Oaks", "Veramendi", "Landa Park", "Comal River", "Guadalupe River"],
     zipCodes: ["78130", "78132"],
     lat: 29.703004,
@@ -237,7 +237,7 @@ const locationsData: Record<string, LocationInfo> = {
       },
       {
         q: "How do I get an estimate for a project in New Braunfels, TX?",
-        a: "Call Robert Thompson at (210) 429-5526 or request a consultation online for a free on-site evaluation at your New Braunfels property."
+        a: "Call Robert Thompson at (210) 952-0613 or request a consultation online for a free on-site evaluation at your New Braunfels property."
       }
     ]
   },
@@ -247,7 +247,7 @@ const locationsData: Record<string, LocationInfo> = {
     state: "TX",
     slug: "seguin-tx",
     title: "General Contractor, Remodeling & Concrete Patios in Seguin, TX | JRM Construction",
-    description: "Experienced general contractor serving Seguin, TX. Home remodeling, stamped concrete patios, covered patios, ADUs, custom fencing & landscaping. Call (210) 429-5526.",
+    description: "Experienced general contractor serving Seguin, TX. Home remodeling, stamped concrete patios, covered patios, ADUs, custom fencing & landscaping. Call (210) 952-0613.",
     landmarks: ["Lake Placid", "Meadowlake", "Guadalupe River", "Starcke Park", "Historic Downtown Seguin"],
     zipCodes: ["78155", "78156"],
     lat: 29.568843,
@@ -283,7 +283,7 @@ const locationsData: Record<string, LocationInfo> = {
       },
       {
         q: "How far in advance should I schedule a consultation in Seguin?",
-        a: "Call (210) 429-5526 anytime—we typically schedule free on-site consultations in Seguin within a few business days."
+        a: "Call (210) 952-0613 anytime—we typically schedule free on-site consultations in Seguin within a few business days."
       }
     ]
   },
@@ -293,7 +293,7 @@ const locationsData: Record<string, LocationInfo> = {
     state: "TX",
     slug: "canyon-lake-tx",
     title: "Custom Decks, Outdoor Living & Remodeling in Canyon Lake, TX | JRM Construction",
-    description: "Canyon Lake's trusted builder for multi-level hillside decks, covered patios, stone retaining walls, outdoor kitchens & home remodeling. Call (210) 429-5526.",
+    description: "Canyon Lake's trusted builder for multi-level hillside decks, covered patios, stone retaining walls, outdoor kitchens & home remodeling. Call (210) 952-0613.",
     landmarks: ["Canyon Lake Marina", "Mystic Shores", "Peninsula at Mystic Shores", "Overlook Park", "Hancock", "Sattler"],
     zipCodes: ["78133"],
     lat: 29.875221,
@@ -339,7 +339,7 @@ const locationsData: Record<string, LocationInfo> = {
     state: "TX",
     slug: "kerrville-tx",
     title: "General Contractor, Custom Fireplaces & Remodeling in Kerrville, TX | JRM",
-    description: "Trusted Hill Country general contractor serving Kerrville, TX. Custom stone fireplaces, covered patios, home remodeling, decks & retaining walls. Call (210) 429-5526.",
+    description: "Trusted Hill Country general contractor serving Kerrville, TX. Custom stone fireplaces, covered patios, home remodeling, decks & retaining walls. Call (210) 952-0613.",
     landmarks: ["Guadalupe River Park", "Comanche Trace", "Riverhill", "Kerrville River Trail", "Ingram Border"],
     zipCodes: ["78028", "78029"],
     lat: 30.04743,
@@ -385,7 +385,7 @@ const locationsData: Record<string, LocationInfo> = {
     state: "TX",
     slug: "fredericksburg-tx",
     title: "ADU Casita Builders, Remodeling & Outdoor Living in Fredericksburg, TX | JRM",
-    description: "Custom ADU guest casitas, historic home remodeling, outdoor fireplaces, covered patios & Hill Country stonework in Fredericksburg, TX. Call (210) 429-5526.",
+    description: "Custom ADU guest casitas, historic home remodeling, outdoor fireplaces, covered patios & Hill Country stonework in Fredericksburg, TX. Call (210) 952-0613.",
     landmarks: ["Main Street Historic District", "Wine Road 290", "Enchanted Rock Area", "Boot Ranch Area", "Cross Mountain"],
     zipCodes: ["78624"],
     lat: 30.275201,
@@ -421,7 +421,7 @@ const locationsData: Record<string, LocationInfo> = {
       },
       {
         q: "How do I schedule an on-site consultation in Fredericksburg?",
-        a: "Call owner Robert Thompson at (210) 429-5526 or submit our online consultation request to set up a site visit in Fredericksburg."
+        a: "Call owner Robert Thompson at (210) 952-0613 or submit our online consultation request to set up a site visit in Fredericksburg."
       }
     ]
   },
@@ -431,7 +431,7 @@ const locationsData: Record<string, LocationInfo> = {
     state: "TX",
     slug: "bulverde-tx",
     title: "Outdoor Living, Custom Fencing, Patios & Remodeling in Bulverde, TX | JRM",
-    description: "Bulverde's trusted contractor for rock-drilled cedar fencing, outdoor kitchens, covered patios, retaining walls, turf & remodeling. Call (210) 429-5526.",
+    description: "Bulverde's trusted contractor for rock-drilled cedar fencing, outdoor kitchens, covered patios, retaining walls, turf & remodeling. Call (210) 952-0613.",
     landmarks: ["Johnson Ranch", "Singing Hills", "Belle Oaks", "Bulverde Hills", "Spring Branch", "Guadalupe River State Park Area"],
     zipCodes: ["78163", "78070"],
     lat: 29.746611,
@@ -477,7 +477,7 @@ const locationsData: Record<string, LocationInfo> = {
     state: "TX",
     slug: "schertz-tx",
     title: "Construction, Covered Patios, Artificial Turf & Remodeling in Schertz, TX | JRM",
-    description: "Top-rated general contractor in Schertz, TX (78154). Pet-friendly artificial turf, covered patios, stamped concrete, kitchen remodeling & fencing. Call (210) 429-5526.",
+    description: "Top-rated general contractor in Schertz, TX (78154). Pet-friendly artificial turf, covered patios, stamped concrete, kitchen remodeling & fencing. Call (210) 952-0613.",
     landmarks: ["Crossvine", "Homestead", "Pickrell Park", "Cibolo Creek", "Randolph AFB Corridor"],
     zipCodes: ["78154", "78108"],
     lat: 29.552167,
@@ -523,7 +523,7 @@ const locationsData: Record<string, LocationInfo> = {
     state: "TX",
     slug: "converse-tx",
     title: "Remodeling, Concrete Patios & Construction Contractor in Converse, TX | JRM",
-    description: "Trusted general contractor in Converse, TX (78109). House remodeling, stamped concrete patios, covered patios, fencing & landscaping. Call (210) 429-5526.",
+    description: "Trusted general contractor in Converse, TX (78109). House remodeling, stamped concrete patios, covered patios, fencing & landscaping. Call (210) 952-0613.",
     landmarks: ["Converse City Park", "Northampton", "Miramar", "Loop 1604 East Corridor"],
     zipCodes: ["78109"],
     lat: 29.516058,
@@ -547,7 +547,7 @@ const locationsData: Record<string, LocationInfo> = {
     faqs: [
       {
         q: "Do you offer free on-site estimates for Converse homeowners?",
-        a: "Yes! Call (210) 429-5526 to schedule your free, no-obligation consultation at your Converse property."
+        a: "Yes! Call (210) 952-0613 to schedule your free, no-obligation consultation at your Converse property."
       },
       {
         q: "What remodeling and outdoor living services do you provide in Converse?",
@@ -559,7 +559,7 @@ const locationsData: Record<string, LocationInfo> = {
       },
       {
         q: "Do you offer Spanish-speaking project consultations?",
-        a: "Yes! You can call Robert at (210) 429-5526 (English) or Arturo at (210) 379-3505 (Español)."
+        a: "Yes! You can call Robert at (210) 952-0613 (English) or Arturo at (210) 379-3505 (Español)."
       }
     ]
   },
@@ -569,7 +569,7 @@ const locationsData: Record<string, LocationInfo> = {
     state: "TX",
     slug: "helotes-tx",
     title: "Retaining Walls, Outdoor Living & Remodeling in Helotes, TX | JRM Construction",
-    description: "Premier general contractor in Helotes, TX (78023). Engineered stone retaining walls, flagstone patios, outdoor kitchens, covered patios & remodeling. Call (210) 429-5526.",
+    description: "Premier general contractor in Helotes, TX (78023). Engineered stone retaining walls, flagstone patios, outdoor kitchens, covered patios & remodeling. Call (210) 952-0613.",
     landmarks: ["Old Town Helotes", "Sonoma Ranch", "Iron Horse Canyon", "Triana", "Los Reyes Canyons", "Government Canyon Area"],
     zipCodes: ["78023"],
     lat: 29.578006,
@@ -615,7 +615,7 @@ const locationsData: Record<string, LocationInfo> = {
     state: "TX",
     slug: "universal-city-tx",
     title: "Construction, Remodeling & Outdoor Living in Universal City, TX | JRM",
-    description: "Universal City's trusted general contractor near Randolph AFB (78148). House remodeling, covered patios, stamped concrete, turf & fencing. Call (210) 429-5526.",
+    description: "Universal City's trusted general contractor near Randolph AFB (78148). House remodeling, covered patios, stamped concrete, turf & fencing. Call (210) 952-0613.",
     landmarks: ["Randolph AFB", "Olympia Hills Golf & Event Center", "Universal City Park", "Pat Booker Rd Corridor"],
     zipCodes: ["78148"],
     lat: 29.548839,
@@ -661,7 +661,7 @@ const locationsData: Record<string, LocationInfo> = {
     state: "TX",
     slug: "live-oak-tx",
     title: "General Contractor, Remodeling & Outdoor Living in Live Oak, TX | JRM",
-    description: "Trusted construction & landscaping company serving Live Oak, TX (78233). Kitchen & bath remodeling, covered patios, concrete & tree care. Call (210) 429-5526.",
+    description: "Trusted construction & landscaping company serving Live Oak, TX (78233). Kitchen & bath remodeling, covered patios, concrete & tree care. Call (210) 952-0613.",
     landmarks: ["Live Oak Main City Park", "Woodcrest Park", "I-35 / Loop 1604 Interchange", "Toepperwein Rd Corridor"],
     zipCodes: ["78233"],
     lat: 29.565786,
@@ -697,7 +697,7 @@ const locationsData: Record<string, LocationInfo> = {
       },
       {
         q: "How do I schedule a free estimate in Live Oak, TX?",
-        a: "Call Robert Thompson at (210) 429-5526 or submit our online consultation request form."
+        a: "Call Robert Thompson at (210) 952-0613 or submit our online consultation request form."
       }
     ]
   },
@@ -707,7 +707,7 @@ const locationsData: Record<string, LocationInfo> = {
     state: "TX",
     slug: "leon-valley-tx",
     title: "Construction, Remodeling & Stamped Concrete in Leon Valley, TX | JRM",
-    description: "Licensed general contractor in Leon Valley, TX (78238 / 78240). House remodeling, stamped concrete driveways, covered patios, fencing & turf. Call (210) 429-5526.",
+    description: "Licensed general contractor in Leon Valley, TX (78238 / 78240). House remodeling, stamped concrete driveways, covered patios, fencing & turf. Call (210) 952-0613.",
     landmarks: ["Raymond Rimkus Park", "Huebner-Onion Natural Area", "Bandera Rd Corridor", "Medical Center Proximity"],
     zipCodes: ["78238", "78240"],
     lat: 29.496061,
@@ -743,7 +743,7 @@ const locationsData: Record<string, LocationInfo> = {
       },
       {
         q: "How can I request a free quote in Leon Valley?",
-        a: "Call (210) 429-5526 to speak directly with owner Robert Thompson and schedule a free on-site consultation."
+        a: "Call (210) 952-0613 to speak directly with owner Robert Thompson and schedule a free on-site consultation."
       }
     ]
   }
@@ -974,12 +974,12 @@ function LocationPage() {
 
             <div className="mt-8 flex flex-wrap gap-4 justify-center">
               <a
-                href="tel:2104295526"
+                href="tel:2109520613"
                 onClick={() => trackPhoneClick(`Location Hero - ${info.city}`)}
                 className="inline-flex items-center gap-2 rounded-full bg-[#577a4c] hover:bg-[#4d6c43] px-7 py-3 text-white text-sm font-bold shadow-lg hover:scale-105 transition-all duration-300"
               >
                 <Phone className="w-4 h-4" />
-                <span>Call (210) 429-5526</span>
+                <span>Call (210) 952-0613</span>
               </a>
               <Link
                 to="/lets-talk"
@@ -1064,12 +1064,12 @@ function LocationPage() {
                 </p>
                 <div className="space-y-2 text-xs">
                   <a
-                    href="tel:2104295526"
+                    href="tel:2109520613"
                     onClick={() => trackPhoneClick(`Location Sidebar - ${info.city}`)}
                     className="flex items-center gap-2 text-[#a5b89d] font-bold hover:underline"
                   >
                     <Phone className="w-3.5 h-3.5" />
-                    (210) 429-5526 — Robert (English)
+                    (210) 952-0613 — Robert (English)
                   </a>
                   <a
                     href="tel:2103793505"
@@ -1290,11 +1290,11 @@ function LocationPage() {
             </p>
             <div className="flex flex-wrap gap-4 justify-center">
               <a
-                href="tel:2104295526"
+                href="tel:2109520613"
                 onClick={() => trackPhoneClick(`Location Bottom CTA - ${info.city}`)}
                 className="rounded-full bg-[#577a4c] hover:bg-[#4d6c43] px-8 py-3.5 text-white text-sm font-bold uppercase transition-all shadow-lg hover:scale-105"
               >
-                Call Robert: (210) 429-5526
+                Call Robert: (210) 952-0613
               </a>
               <Link
                 to="/lets-talk"

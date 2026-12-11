@@ -77,10 +77,10 @@ function NotFoundComponent() {
             Back to Homepage
           </Link>
           <a
-            href="tel:2104295526"
+            href="tel:2109520613"
             className="inline-flex items-center justify-center rounded-full border border-neutral-300 bg-white px-6 py-2.5 text-xs font-bold text-neutral-800 hover:bg-neutral-50 transition-colors"
           >
-            Call (210) 429-5526
+            Call (210) 952-0613
           </a>
         </div>
       </div>
@@ -149,7 +149,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { name: "msvalidate.01", content: "028651FABCA0EB84B344A4A9221DFA02" },
       { title: "JRM Construction Landscaping Design | San Antonio Construction, Remodeling & Outdoor Living Experts" },
-      { name: "description", content: "San Antonio's premier licensed, insured & bonded general contractor with 35+ years experience. Expert house remodeling, custom outdoor kitchens, fireplaces, covered patios, hardscapes & artificial turf. Call (210) 429-5526." },
+      { name: "description", content: "San Antonio's premier licensed, insured & bonded general contractor with 35+ years experience. Expert house remodeling, custom outdoor kitchens, fireplaces, covered patios, hardscapes & artificial turf. Call (210) 952-0613." },
       { name: "author", content: "JRM Construction Landscaping Design" },
       { name: "robots", content: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" },
       { property: "og:title", content: "JRM Construction Landscaping Design | San Antonio's Premier General Contractor" },
@@ -160,7 +160,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:locale", content: "en_US" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "JRM Construction Landscaping Design | San Antonio TX" },
-      { name: "twitter:description", content: "35+ years of trusted construction, house remodeling & outdoor living in San Antonio. Licensed, insured & bonded. Call (210) 429-5526." },
+      { name: "twitter:description", content: "35+ years of trusted construction, house remodeling & outdoor living in San Antonio. Licensed, insured & bonded. Call (210) 952-0613." },
       { property: "og:image", content: "https://www.jrmconstructionservicellc.com/assets/og-image.jpg" },
       { property: "og:image:secure_url", content: "https://www.jrmconstructionservicellc.com/assets/og-image.jpg" },
       { property: "og:image:type", content: "image/jpeg" },
@@ -229,7 +229,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
                 "url": "https://www.jrmconstructionservicellc.com/assets/jrm-logo.png"
               },
               "image": "https://www.jrmconstructionservicellc.com/assets/svc-house-remodeling.jpg",
-              "telephone": "+1-210-429-5526",
+              "telephone": "+1-210-952-0613",
               "email": "robertsa210@icloud.com",
               "priceRange": "$$$",
               "sameAs": [
@@ -256,7 +256,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
               "contactPoint": [
                 {
                   "@type": "ContactPoint",
-                  "telephone": "+1-210-429-5526",
+                  "telephone": "+1-210-952-0613",
                   "contactType": "customer service",
                   "areaServed": "US-TX",
                   "availableLanguage": ["English"]

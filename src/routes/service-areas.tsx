@@ -21,9 +21,9 @@ export const Route = createFileRoute("/service-areas")({
   head: () => ({
     meta: [
       { title: "Service Areas | San Antonio & Hill Country Contractors | JRM" },
-      { name: "description", content: "Explore JRM Construction's 80-mile service radius across San Antonio, Boerne, New Braunfels, Schertz, Seguin, Canyon Lake, Kerrville & Fredericksburg. Call (210) 429-5526." },
+      { name: "description", content: "Explore JRM Construction's 80-mile service radius across San Antonio, Boerne, New Braunfels, Schertz, Seguin, Canyon Lake, Kerrville & Fredericksburg. Call (210) 952-0613." },
       { property: "og:title", content: "Service Areas | San Antonio & Hill Country Contractors | JRM" },
-      { property: "og:description", content: "Explore JRM Construction's 80-mile service radius across San Antonio, Boerne, New Braunfels, Schertz, Seguin, Canyon Lake, Kerrville & Fredericksburg. Call (210) 429-5526." },
+      { property: "og:description", content: "Explore JRM Construction's 80-mile service radius across San Antonio, Boerne, New Braunfels, Schertz, Seguin, Canyon Lake, Kerrville & Fredericksburg. Call (210) 952-0613." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://www.jrmconstructionservicellc.com/service-areas" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -99,7 +99,7 @@ function ServiceAreasPage() {
     },
     {
       q: "How can I check if my property is within your service area?",
-      a: "Simply call owner Robert Thompson at (210) 429-5526 or submit our online consultation request form. We will verify your location and schedule an on-site visit."
+      a: "Simply call owner Robert Thompson at (210) 952-0613 or submit our online consultation request form. We will verify your location and schedule an on-site visit."
     }
   ];
 
@@ -192,11 +192,11 @@ function ServiceAreasPage() {
 
             <div className="mt-8 flex flex-wrap gap-4 justify-center">
               <a
-                href="tel:2104295526"
+                href="tel:2109520613"
                 className="inline-flex items-center gap-2 rounded-full bg-[#577a4c] hover:bg-[#4d6c43] px-7 py-3 text-white text-sm font-bold shadow-lg hover:scale-105 transition-all duration-300"
               >
                 <Phone className="w-4 h-4" />
-                <span>Call (210) 429-5526</span>
+                <span>Call (210) 952-0613</span>
               </a>
               <Link
                 to="/lets-talk"
@@ -346,14 +346,14 @@ function ServiceAreasPage() {
               Ready to Build in Your Community?
             </h2>
             <p className="text-sm text-neutral-300 font-light mb-8 leading-relaxed">
-              Call owner Robert Thompson at (210) 429-5526 to schedule your free on-site estimate anywhere within our 80-mile Texas service area.
+              Call owner Robert Thompson at (210) 952-0613 to schedule your free on-site estimate anywhere within our 80-mile Texas service area.
             </p>
             <div className="flex flex-wrap gap-4 justify-center">
               <a
-                href="tel:2104295526"
+                href="tel:2109520613"
                 className="rounded-full bg-[#577a4c] hover:bg-[#4d6c43] px-8 py-3.5 text-white text-sm font-bold uppercase transition-all shadow-lg hover:scale-105"
               >
-                Call Robert: (210) 429-5526
+                Call Robert: (210) 952-0613
               </a>
               <Link
                 to="/lets-talk"

@@ -447,12 +447,12 @@ function BlogPostPage() {
               </p>
               <div className="flex flex-wrap gap-4 justify-center">
                 <a
-                  href="tel:2104295526"
+                  href="tel:2109520613"
                   onClick={() => trackPhoneClick(`Blog Article: ${post.slug}`)}
                   className="inline-flex items-center gap-2 rounded-full bg-[#577a4c] hover:bg-[#4d6c43] px-8 py-3.5 text-white text-sm font-bold uppercase transition-all shadow-lg hover:scale-105"
                 >
                   <Phone className="w-4 h-4" />
-                  <span>Call Robert: (210) 429-5526</span>
+                  <span>Call Robert: (210) 952-0613</span>
                 </a>
                 <Link
                   to="/lets-talk"

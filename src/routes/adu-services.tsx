@@ -36,9 +36,9 @@ export const Route = createFileRoute("/adu-services")({
   head: () => ({
     meta: [
       { title: "ADU Builders San Antonio TX | Guest Houses & Casitas | JRM" },
-      { name: "description", content: "Custom detached ADU builders in San Antonio, TX. In-law suites, backyard cottages, casitas & garage conversions. 35+ years experience. Free consultation: (210) 429-5526." },
+      { name: "description", content: "Custom detached ADU builders in San Antonio, TX. In-law suites, backyard cottages, casitas & garage conversions. 35+ years experience. Free consultation: (210) 952-0613." },
       { property: "og:title", content: "ADU Builders San Antonio TX | Guest Houses & Casitas | JRM" },
-      { property: "og:description", content: "Custom detached ADU builders in San Antonio, TX. In-law suites, backyard cottages, casitas & garage conversions. 35+ years experience. Free consultation: (210) 429-5526." },
+      { property: "og:description", content: "Custom detached ADU builders in San Antonio, TX. In-law suites, backyard cottages, casitas & garage conversions. 35+ years experience. Free consultation: (210) 952-0613." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://www.jrmconstructionservicellc.com/adu-services" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -283,11 +283,11 @@ function ADUServicesPage() {
                 <ArrowRight className="w-4 h-4" />
               </Link>
               <a
-                href="tel:2104295526"
+                href="tel:2109520613"
                 className="bg-white/10 hover:bg-white/20 border border-white/20 hover:border-white/30 backdrop-blur-md text-white px-7 py-3.5 rounded-xl text-xs font-bold uppercase tracking-wider transition-all duration-300 flex items-center justify-center gap-2"
               >
                 <Phone className="w-4 h-4" />
-                <span>Call (210) 429-5526</span>
+                <span>Call (210) 952-0613</span>
               </a>
             </div>
           </motion.div>
@@ -619,7 +619,7 @@ function ADUServicesPage() {
             {/* Direct Contact Numbers & Info */}
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 w-full max-w-lg mt-4 text-left">
               <a
-                href="tel:2104295526"
+                href="tel:2109520613"
                 className="bg-white/5 border border-white/15 rounded-2xl p-4 hover:bg-white/10 transition-all duration-300 flex items-center gap-3.5 group cursor-pointer"
               >
                 <div className="h-9 w-9 rounded-xl bg-[#577a4c] flex items-center justify-center text-white shrink-0 group-hover:scale-105 transition-transform">
@@ -627,7 +627,7 @@ function ADUServicesPage() {
                 </div>
                 <div>
                   <span className="text-[9px] font-extrabold text-neutral-400 uppercase tracking-wider block">Call Direct</span>
-                  <span className="text-xs font-black text-white">(210) 429-5526</span>
+                  <span className="text-xs font-black text-white">(210) 952-0613</span>
                 </div>
               </a>
 

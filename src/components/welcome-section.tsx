@@ -44,13 +44,13 @@ export function WelcomeSection() {
             </p>
 
             <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 gap-5">
-              <ContactCard label={t("welcome.contact.title")} name="Robert" phone="(210) 429-5526" />
+              <ContactCard label={t("welcome.contact.title")} name="Robert" phone="(210) 952-0613" />
               <ContactCard label={t("welcome.contact.title")} name="Arturo (Spanish)" phone="210-379-3505" />
             </div>
 
             <div className="mt-8 flex flex-wrap gap-4">
               <a
-                href="tel:2104295526"
+                href="tel:2109520613"
                 className="rounded-full bg-gradient-to-r from-[#32322d] to-[#1e1e1a] hover:from-[#23231f] hover:to-[#121210] px-7 py-3 text-white text-sm font-normal hover:scale-[1.02] active:scale-[0.98] transition-all duration-300 shadow-md"
               >
                 {t("welcome.btn.call")}

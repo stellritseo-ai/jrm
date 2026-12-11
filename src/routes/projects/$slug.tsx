@@ -239,12 +239,12 @@ function ProjectCaseStudyPage() {
                       <ArrowRight className="w-4 h-4" />
                     </Link>
                     <a
-                      href="tel:2104295526"
+                      href="tel:2109520613"
                       onClick={() => trackPhoneClick(`Project Case Study: ${project.projectName}`)}
                       className="inline-flex items-center gap-2 rounded-full border border-neutral-300 bg-white hover:bg-neutral-50 text-neutral-900 px-5 py-3 text-xs font-bold transition-colors"
                     >
                       <Phone className="w-4 h-4 text-[#577a4c]" />
-                      <span>Call (210) 429-5526</span>
+                      <span>Call (210) 952-0613</span>
                     </a>
                   </div>
                 </div>

@@ -147,10 +147,10 @@ export function SiteFooter() {
               <li>
                 <span className="text-neutral-400">Robert:</span>{" "}
                 <a
-                  href={`tel:${phoneClean || "2104295526"}`}
+                  href={`tel:${phoneClean || "2109520613"}`}
                   className="font-medium text-white hover:underline transition-all"
                 >
-                  {settings.officePhone || "(210) 429-5526"}
+                  {settings.officePhone || "(210) 952-0613"}
                 </a>
               </li>
               <li>
@@ -180,12 +180,12 @@ export function SiteFooter() {
             {/* Direct Contact Quick Actions */}
             <div className="mt-6 flex flex-wrap items-center gap-2.5">
               <a
-                href={`tel:${phoneClean || "2104295526"}`}
+                href={`tel:${phoneClean || "2109520613"}`}
                 onClick={() => trackPhoneClick("Footer")}
                 className="inline-flex items-center gap-1.5 rounded-full bg-[#577a4c]/20 border border-[#577a4c]/40 px-3.5 py-1.5 text-xs font-bold text-[#a5b89d] hover:bg-[#577a4c] hover:text-white transition-all duration-200"
               >
                 <Phone className="w-3.5 h-3.5" />
-                <span>Call {settings.officePhone || "(210) 429-5526"}</span>
+                <span>Call {settings.officePhone || "(210) 952-0613"}</span>
               </a>
               <Link
                 to="/lets-talk"

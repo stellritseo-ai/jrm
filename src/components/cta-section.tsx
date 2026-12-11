@@ -80,11 +80,11 @@ export function CTASection() {
           <p className="text-neutral-700 leading-relaxed max-w-2xl mx-auto text-sm mb-6">
             {t("cta.desc")} Call Robert Thompson directly at{" "}
             <a
-              href="tel:2104295526"
+              href="tel:2109520613"
               onClick={() => trackPhoneClick("Homepage Bottom CTA Description")}
               className="font-bold text-[#3f4a1f] underline"
             >
-              (210) 429-5526
+              (210) 952-0613
             </a>{" "}
             or submit your project details below.
           </p>

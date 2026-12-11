@@ -206,12 +206,12 @@ export function ServiceSeoSections({
                 </p>
               </div>
               <a
-                href="tel:2104295526"
+                href="tel:2109520613"
                 onClick={() => trackPhoneClick(`Service Engineering Card - ${data.slug}`)}
                 className="inline-flex items-center gap-2 bg-[#c8f542] hover:bg-[#b8e532] text-slate-950 font-bold text-xs px-4 py-2.5 rounded-lg transition-colors shrink-0"
               >
                 <Phone className="w-3.5 h-3.5" />
-                (210) 429-5526
+                (210) 952-0613
               </a>
             </div>
           </div>

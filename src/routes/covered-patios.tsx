@@ -31,9 +31,9 @@ export const Route = createFileRoute("/covered-patios")({
   head: () => ({
     meta: [
       { title: "Covered Patio & Pergola Builders San Antonio TX | JRM" },
-      { name: "description", content: "San Antonio covered patio contractors & custom cedar pergola builders. Solid-roof patio extensions, pavilions & outdoor shade built since 1989. Call (210) 429-5526." },
+      { name: "description", content: "San Antonio covered patio contractors & custom cedar pergola builders. Solid-roof patio extensions, pavilions & outdoor shade built since 1989. Call (210) 952-0613." },
       { property: "og:title", content: "Covered Patio & Pergola Builders San Antonio TX | JRM" },
-      { property: "og:description", content: "San Antonio covered patio contractors & custom cedar pergola builders. Solid-roof patio extensions, pavilions & outdoor shade built since 1989. Call (210) 429-5526." },
+      { property: "og:description", content: "San Antonio covered patio contractors & custom cedar pergola builders. Solid-roof patio extensions, pavilions & outdoor shade built since 1989. Call (210) 952-0613." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://www.jrmconstructionservicellc.com/covered-patios" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -568,9 +568,9 @@ function CoveredPatiosPage() {
               </h3>
               
               <div className="grid sm:grid-cols-2 gap-5 text-[15px] font-light">
-                <a href="tel:2104295526" className="flex items-center gap-3.5 hover:text-[#a5b89d] transition-colors">
+                <a href="tel:2109520613" className="flex items-center gap-3.5 hover:text-[#a5b89d] transition-colors">
                   <Phone className="w-5 h-5 text-[#a5b89d] shrink-0" />
-                  <span>(210) 429-5526</span>
+                  <span>(210) 952-0613</span>
                 </a>
                 <a href="mailto:robertsa210@icloud.com" className="flex items-center gap-3.5 hover:text-[#a5b89d] transition-colors">
                   <Mail className="w-5 h-5 text-[#a5b89d] shrink-0" />
@@ -589,7 +589,7 @@ function CoveredPatiosPage() {
 
             <div className="flex flex-wrap gap-4 justify-center">
               <a
-                href="tel:2104295526"
+                href="tel:2109520613"
                 className="rounded-full bg-[#577a4c] hover:bg-[#4d6c43] px-8 py-3.5 text-white text-[14px] font-bold tracking-wider uppercase transition-all duration-300 shadow-lg hover:scale-[1.03]"
               >
                 Call Robert Now

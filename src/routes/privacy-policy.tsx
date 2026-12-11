@@ -70,7 +70,7 @@ function PrivacyPolicyPage() {
               <div className="bg-[#fcfbf8] border border-[#eae8e1] rounded-xl p-5 space-y-2 text-xs font-medium text-neutral-800 mt-3">
                 <p className="font-bold text-neutral-900">JRM Construction Landscaping Design (JRM Construction Services LLC)</p>
                 <p className="flex items-center gap-2"><MapPin className="w-4 h-4 text-[#577a4c]" /> San Antonio, TX & 80-Mile Surrounding Service Area</p>
-                <p className="flex items-center gap-2"><Phone className="w-4 h-4 text-[#577a4c]" /> <a href="tel:2104295526" className="hover:underline">(210) 429-5526</a> (Robert Thompson)</p>
+                <p className="flex items-center gap-2"><Phone className="w-4 h-4 text-[#577a4c]" /> <a href="tel:2109520613" className="hover:underline">(210) 952-0613</a> (Robert Thompson)</p>
                 <p className="flex items-center gap-2"><Mail className="w-4 h-4 text-[#577a4c]" /> <a href="mailto:robertsa210@icloud.com" className="hover:underline">robertsa210@icloud.com</a></p>
               </div>
             </section>

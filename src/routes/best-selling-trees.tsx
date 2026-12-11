@@ -55,7 +55,7 @@ export const Route = createFileRoute("/best-selling-trees")({
       {
         name: "description",
         content:
-          "Discover San Antonio's best-selling specimen trees: Live Oak, Sabal Palm, Japanese Blueberry, Little Gem Magnolia, Red Maple, and Shumard Oak. Hand-selected nursery stock, precision planting, 35+ years experience. Call (210) 429-5526."
+          "Discover San Antonio's best-selling specimen trees: Live Oak, Sabal Palm, Japanese Blueberry, Little Gem Magnolia, Red Maple, and Shumard Oak. Hand-selected nursery stock, precision planting, 35+ years experience. Call (210) 952-0613."
       },
       {
         property: "og:title",
@@ -627,11 +627,11 @@ function BestSellingTreesPage() {
 
               <div className="pt-4 flex flex-wrap gap-4 items-center">
                 <a
-                  href="tel:2104295526"
+                  href="tel:2109520613"
                   className="inline-flex items-center gap-2 rounded-full bg-[#3d5636] hover:bg-[#2d4028] px-6 py-3 text-white text-sm font-semibold transition-all duration-300 shadow-md"
                 >
                   <Phone className="w-4 h-4" />
-                  <span>Call Robert: (210) 429-5526</span>
+                  <span>Call Robert: (210) 952-0613</span>
                 </a>
                 <Link
                   to="/palm-trees"
@@ -1067,7 +1067,7 @@ function BestSellingTreesPage() {
             </p>
 
             <p className="text-sm font-bold text-[#a5b89d] mb-10 tracking-widest uppercase">
-              Call (210) 429-5526 for Immediate Consultation & Pricing
+              Call (210) 952-0613 for Immediate Consultation & Pricing
             </p>
 
             <div className="bg-white/5 border border-white/10 backdrop-blur-md rounded-2xl p-8 w-full max-w-3xl mb-10 text-left">
@@ -1076,9 +1076,9 @@ function BestSellingTreesPage() {
               </h3>
 
               <div className="grid sm:grid-cols-2 gap-5 text-[15px] font-light">
-                <a href="tel:2104295526" className="flex items-center gap-3.5 hover:text-[#a5b89d] transition-colors">
+                <a href="tel:2109520613" className="flex items-center gap-3.5 hover:text-[#a5b89d] transition-colors">
                   <Phone className="w-5 h-5 text-[#a5b89d] shrink-0" />
-                  <span>(210) 429-5526</span>
+                  <span>(210) 952-0613</span>
                 </a>
                 <a href="mailto:robertsa210@icloud.com" className="flex items-center gap-3.5 hover:text-[#a5b89d] transition-colors">
                   <Mail className="w-5 h-5 text-[#a5b89d] shrink-0" />
@@ -1097,7 +1097,7 @@ function BestSellingTreesPage() {
 
             <div className="flex flex-wrap gap-4 justify-center">
               <a
-                href="tel:2104295526"
+                href="tel:2109520613"
                 className="rounded-full bg-[#577a4c] hover:bg-[#4d6c43] px-8 py-3.5 text-white text-[14px] font-bold tracking-wider uppercase transition-all duration-300 shadow-lg hover:scale-[1.03]"
               >
                 Call Robert Directly
@@ -1238,7 +1238,7 @@ function BestSellingTreesPage() {
                     <ArrowRight className="w-4 h-4" />
                   </Link>
                   <a
-                    href="tel:2104295526"
+                    href="tel:2109520613"
                     className="inline-flex items-center justify-center gap-2 rounded-full border border-neutral-300 hover:bg-neutral-100 text-neutral-800 py-3 px-4 text-xs font-bold uppercase tracking-wider transition-colors"
                   >
                     <Phone className="w-4 h-4" />
