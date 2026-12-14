@@ -63,7 +63,7 @@ export const translations = {
 
     // Hero Section
     "hero.title": "Construction, Landscaping &\nOutdoor Living Contractors in San Antonio, TX",
-    "hero.description": "Led by owner Robert Thompson with 35+ years of experience since 1989, JRM Construction Landscaping Design delivers licensed general contracting, house remodeling, outdoor kitchens, covered patios, custom hardscaping, stamped concrete, and landscape design across San Antonio and the Texas Hill Country.",
+    "hero.description": "Principal & Design Consultant Robert Thompson with 35+ years of experience since 1989, JRM Construction Landscaping Design delivers licensed general contracting, house remodeling, outdoor kitchens, covered patios, custom hardscaping, stamped concrete, and landscape design across San Antonio and the Texas Hill Country.",
     "hero.btn.consultation": "Get Your Free Consultation",
     "hero.btn.book": "Book A Service",
     "hero.btn.design": "Design Service",
