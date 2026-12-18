@@ -314,7 +314,7 @@ export function FloatingChat() {
               <img
                 src={favIcon}
                 alt="JRM Construction Landscaping Design"
-                className="h-10 w-10 rounded-full object-cover bg-white border-2 border-white/20"
+                className="h-10 w-10 rounded-full object-contain p-1 bg-white border-2 border-white/20"
               />
               <span className="absolute bottom-0 right-0 w-2.5 h-2.5 bg-green-500 rounded-full border-2 border-[#2c241d]"></span>
             </div>
@@ -516,7 +516,7 @@ export function FloatingChat() {
           <img
             src={favIcon}
             alt="Chat"
-            className="h-10 w-10 rounded-full object-cover transition-transform duration-300 group-hover:scale-105 shadow-sm"
+            className="h-11 w-11 rounded-full object-contain p-1 transition-transform duration-300 group-hover:scale-105"
           />
         )}
       </button>
