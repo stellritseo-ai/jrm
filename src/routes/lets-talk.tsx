@@ -31,9 +31,9 @@ export const Route = createFileRoute("/lets-talk")({
   head: () => ({
     meta: [
       { title: "Schedule a Consultation | JRM Construction San Antonio TX" },
-      { name: "description", content: "Schedule your free on-site consultation with owner Robert Thompson. 35+ years general contracting, home remodeling & outdoor living in San Antonio, TX. Call (210) 952-0613." },
+      { name: "description", content: "Schedule your free on-site consultation with Principal & Design Consultant Robert Thompson. 35+ years general contracting, home remodeling & outdoor living in San Antonio, TX. Call (210) 952-0613." },
       { property: "og:title", content: "Schedule a Consultation | JRM Construction San Antonio TX" },
-      { property: "og:description", content: "Connect with owner Robert Thompson for premium remodeling and landscape solutions across San Antonio & 80-mile radius." },
+      { property: "og:description", content: "Connect with Principal & Design Consultant Robert Thompson for premium remodeling and landscape solutions across San Antonio & 80-mile radius." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://www.jrmconstructionservicellc.com/lets-talk" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -108,7 +108,7 @@ export function LetUsTalkPage() {
       icon: ShieldCheck,
     },
     {
-      title: "Owner-Led Oversight",
+      title: "Principal & Design Consultant Oversight",
       desc: "Robert Thompson is personally involved in every project.",
       icon: Building,
     },
@@ -174,7 +174,7 @@ export function LetUsTalkPage() {
                 "@id": "https://www.jrmconstructionservicellc.com/lets-talk#webpage",
                 "url": "https://www.jrmconstructionservicellc.com/lets-talk",
                 "name": "Schedule a Free Consultation | JRM Construction Landscaping Design",
-                "description": "Schedule your free on-site consultation with owner Robert Thompson in San Antonio, TX.",
+                "description": "Schedule your free on-site consultation with Principal & Design Consultant Robert Thompson in San Antonio, TX.",
                 "isPartOf": { "@id": "https://www.jrmconstructionservicellc.com/#website" }
               },
               {
@@ -229,7 +229,7 @@ export function LetUsTalkPage() {
 
             {/* Subtitle */}
             <p className="mt-6 text-sm md:text-base text-neutral-300 font-light leading-relaxed max-w-3xl mx-auto">
-              Every great project begins with a simple conversation. At JRM Construction Landscaping Design, we believe that the foundation of any successful partnership is clear communication, mutual understanding, and shared vision. Owner Robert Thompson personally leads every initial discussion because we know that your project deserves the attention and expertise that only 35 years of experience can provide.
+              Every great project begins with a simple conversation. At JRM Construction Landscaping Design, we believe that the foundation of any successful partnership is clear communication, mutual understanding, and shared vision. Principal & Design Consultant Robert Thompson personally leads every initial discussion because we know that your project deserves the attention and expertise that only 35 years of experience can provide.
             </p>
           </motion.div>
 
@@ -460,7 +460,7 @@ export function LetUsTalkPage() {
                   </div>
                   <h4 className="text-sm font-bold text-neutral-900">📞 Call Robert Directly</h4>
                   <p className="mt-2.5 text-xs text-neutral-500 font-light leading-relaxed">
-                    Speak with the owner today to schedule your consultation or discuss your project.
+                    Speak with Principal & Design Consultant Robert Thompson today to schedule your consultation or discuss your project.
                   </p>
                   <p className="mt-3 text-md font-bold text-[#3d5636] group-hover:underline">{settings.officePhone}</p>
                 </a>
@@ -721,7 +721,7 @@ export function LetUsTalkPage() {
                         Thank You, {formData.name}!
                       </h3>
                       <p className="text-sm text-neutral-600 font-light max-w-sm mx-auto">
-                        Your message was successfully received. Owner Robert Thompson will contact you during the {formData.contactTime} to discuss details.
+                        Your message was successfully received. Principal & Design Consultant Robert Thompson will contact you during the {formData.contactTime} to discuss details.
                       </p>
                     </div>
                     <button

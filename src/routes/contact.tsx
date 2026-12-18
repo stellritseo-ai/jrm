@@ -38,7 +38,7 @@ export const Route = createFileRoute("/contact")({
       { property: "og:url", content: "https://www.jrmconstructionservicellc.com/contact" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "Contact JRM Construction | San Antonio TX" },
-      { name: "twitter:description", content: "Call (210) 952-0613 for your free on-site consultation with owner Robert Thompson." },
+      { name: "twitter:description", content: "Call (210) 952-0613 for your free on-site consultation with Principal & Design Consultant Robert Thompson." },
       { name: "geo.region", content: "US-TX" },
       { name: "geo.placename", content: "San Antonio, TX" },
       { name: "geo.position", content: "29.424122;-98.493628" },
@@ -105,7 +105,7 @@ function ContactPage() {
       icon: ShieldCheck,
     },
     {
-      title: "Owner-Led Oversight",
+      title: "Principal & Design Consultant Oversight",
       desc: "Robert Thompson is personally involved in every project.",
       icon: Building,
     },
@@ -242,7 +242,7 @@ function ContactPage() {
 
             {/* Subtitle */}
             <p className="mt-6 text-sm md:text-base text-neutral-300 font-light leading-relaxed max-w-3xl mx-auto">
-              At JRM Construction Landscaping Design, we believe great projects begin with great communication. Whether you're ready to schedule your free consultation, have questions about our services, or need emergency assistance, owner Robert Thompson and our team are here to listen, guide, and support you every step of the way.
+              At JRM Construction Landscaping Design, we believe great projects begin with great communication. Whether you're ready to schedule your free consultation, have questions about our services, or need emergency assistance, Principal & Design Consultant Robert Thompson and our team are here to listen, guide, and support you every step of the way.
             </p>
           </motion.div>
 
@@ -579,7 +579,7 @@ function ContactPage() {
                         Thank You, {formData.name}!
                       </h3>
                       <p className="text-sm text-neutral-600 font-light max-w-sm mx-auto">
-                        Your message was successfully received. Owner Robert Thompson will contact you during the {formData.contactTime} to discuss details.
+                        Your message was successfully received. Principal & Design Consultant Robert Thompson will contact you during the {formData.contactTime} to discuss details.
                       </p>
                     </div>
                     <button

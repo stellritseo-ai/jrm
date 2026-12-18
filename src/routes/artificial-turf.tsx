@@ -252,7 +252,7 @@ function ArtificialTurfPage() {
                 Imagine a lawn that stays perfectly green and lush through the hottest Texas summer, requires no watering, and never needs mowing, fertilizing, or pesticides. At JRM Construction Landscaping Design, we specialize in premium artificial turf installation that delivers exactly that: timeless beauty with permanent practicality.
               </p>
               <p className="text-base text-neutral-700 leading-relaxed font-light">
-                With over 35 years of landscaping and construction expertise, owner Robert Thompson understands that superior artificial grass is about more than the blade—it's about expert site preparation, professional base compaction, and seamless integration with your overall landscape design.
+                With over 35 years of landscaping and construction expertise, Principal & Design Consultant Robert Thompson understands that superior artificial grass is about more than the blade—it's about expert site preparation, professional base compaction, and seamless integration with your overall landscape design.
               </p>
               <p className="text-base text-neutral-700 leading-relaxed font-light">
                 We go beyond a simple roll-out. As a fully licensed, insured, and bonded contractor, we engineer every synthetic lawn project for optimal drainage, durability, and natural aesthetics, creating a safe, usable green space that enhances your property value and frees up your weekends for years to come.

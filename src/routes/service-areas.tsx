@@ -99,7 +99,7 @@ function ServiceAreasPage() {
     },
     {
       q: "How can I check if my property is within your service area?",
-      a: "Simply call owner Robert Thompson at (210) 952-0613 or submit our online consultation request form. We will verify your location and schedule an on-site visit."
+      a: "Simply call Principal & Design Consultant Robert Thompson at (210) 952-0613 or submit our online consultation request form. We will verify your location and schedule an on-site visit."
     }
   ];
 
@@ -288,7 +288,7 @@ function ServiceAreasPage() {
                 </div>
                 <div className="flex items-center gap-2">
                   <CheckCircle2 className="w-4 h-4 text-[#577a4c]" />
-                  <span>Owner Robert Thompson directly oversees all regional jobsites</span>
+                  <span>Principal & Design Consultant Robert Thompson directly oversees all regional jobsites</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <CheckCircle2 className="w-4 h-4 text-[#577a4c]" />
@@ -346,7 +346,7 @@ function ServiceAreasPage() {
               Ready to Build in Your Community?
             </h2>
             <p className="text-sm text-neutral-300 font-light mb-8 leading-relaxed">
-              Call owner Robert Thompson at (210) 952-0613 to schedule your free on-site estimate anywhere within our 80-mile Texas service area.
+              Call Principal & Design Consultant Robert Thompson at (210) 952-0613 to schedule your free on-site estimate anywhere within our 80-mile Texas service area.
             </p>
             <div className="flex flex-wrap gap-4 justify-center">
               <a

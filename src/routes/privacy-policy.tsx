@@ -51,7 +51,7 @@ function PrivacyPolicyPage() {
             <section className="space-y-2">
               <h2 className="text-lg font-bold text-neutral-900 font-serif">2. How We Use Your Information</h2>
               <p>
-                We use the information you submit solely to respond to your inquiry, schedule on-site consultations with owner Robert Thompson or our team, prepare accurate construction or landscaping proposals, and communicate updates regarding your project. We never sell, rent, or trade your personal contact information to third-party lead brokers or marketers.
+                We use the information you submit solely to respond to your inquiry, schedule on-site consultations with Principal & Design Consultant Robert Thompson or our team, prepare accurate construction or landscaping proposals, and communicate updates regarding your project. We never sell, rent, or trade your personal contact information to third-party lead brokers or marketers.
               </p>
             </section>
 

@@ -148,7 +148,7 @@ export function QuoteSection() {
               Quote Request Received!
             </h3>
             <p className="text-xs text-neutral-600 max-w-sm leading-relaxed">
-              Thank you, {firstName}! Your request has been sent directly to owner Robert Thompson. We will review your project details and contact you within 24 hours.
+              Thank you, {firstName}! Your request has been sent directly to Principal & Design Consultant Robert Thompson. We will review your project details and contact you within 24 hours.
             </p>
           </div>
         ) : (

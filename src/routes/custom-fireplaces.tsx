@@ -258,7 +258,7 @@ function CustomFireplacesPage() {
                 A fireplace is more than a source of warmth; it’s the soulful centerpiece of a room—a gathering place that tells a story of craftsmanship, comfort, and style. At JRM Construction Landscaping Design, we specialize in truly custom indoor and outdoor fireplaces, designed and built from the ground up to reflect your personal aesthetic and enhance your living space.
               </p>
               <p className="text-base text-neutral-700 leading-relaxed font-light">
-                With over 35 years of hands-on masonry and fine construction experience, owner Robert Thompson approaches each fireplace as a unique work of functional art, blending material, form, and flame into a statement piece that elevates your home.
+                With over 35 years of hands-on masonry and fine construction experience, Principal & Design Consultant Robert Thompson approaches each fireplace as a unique work of functional art, blending material, form, and flame into a statement piece that elevates your home.
               </p>
               <p className="text-base text-neutral-700 leading-relaxed font-light">
                 Whether you envision a grand stone hearth in your great room or a sleek modern fire feature on your patio, we build with permanence and passion. As a fully licensed, insured, and bonded contractor, we ensure every fireplace is constructed to the highest safety codes and structural standards, giving you a legacy feature that is as safe as it is stunning.

@@ -28,7 +28,7 @@ export const Route = createFileRoute("/")({
       {
         property: "og:description",
         content:
-          "35+ years of owner-led general contracting, house remodeling, outdoor kitchens, covered patios, hardscaping, and landscaping across San Antonio & Hill Country."
+          "35+ years of Principal & Design Consultant-led general contracting, house remodeling, outdoor kitchens, covered patios, hardscaping, and landscaping across San Antonio & Hill Country."
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://www.jrmconstructionservicellc.com/" },
@@ -83,7 +83,7 @@ export const Route = createFileRoute("/")({
                   "name": "Are you licensed, insured, and bonded?",
                   "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Yes, JRM Construction Landscaping Design (JRM Construction Services LLC) is fully licensed, insured, and bonded. Owner Robert Thompson brings over 35 years of hands-on general contracting and landscape construction experience since 1989."
+                    "text": "Yes, JRM Construction Landscaping Design (JRM Construction Services LLC) is fully licensed, insured, and bonded. Principal & Design Consultant Robert Thompson brings over 35 years of hands-on general contracting and landscape construction experience since 1989."
                   }
                 },
                 {
@@ -107,7 +107,7 @@ export const Route = createFileRoute("/")({
                   "name": "What makes JRM Construction's 35+ years of experience different?",
                   "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Unlike single-trade contractors or volume builders who hand off projects to unsupervised sub-crews, owner Robert Thompson personally oversees every jobsite, combining structural general contracting with custom masonry, concrete, and landscape architecture."
+                    "text": "Unlike single-trade contractors or volume builders who hand off projects to unsupervised sub-crews, Principal & Design Consultant Robert Thompson personally oversees every jobsite, combining structural general contracting with custom masonry, concrete, and landscape architecture."
                   }
                 }
               ]

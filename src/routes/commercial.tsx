@@ -138,7 +138,7 @@ function CommercialPage() {
       desc: "We install energy-saving low-voltage LEDs and TCEQ-compliant smart water controllers that slash ongoing utility bills."
     },
     {
-      title: "Owner-Led Quality Oversight",
+      title: "Principal & Design Consultant Quality Oversight",
       desc: "Every phase of site preparation, material delivery, and final construction undergoes direct quality reviews by Robert Thompson."
     }
   ];
@@ -259,7 +259,7 @@ function CommercialPage() {
                 We bring the same dedication, quality, and professionalism to commercial projects. Whether you need commercial construction, landscaping, or hardscaping for your business, we deliver results that make a lasting impression.
               </p>
               <p className="text-base text-neutral-700 leading-relaxed font-light">
-                For over 35 years, owner Robert Thompson has led our team in creating professional, durable structures and inviting properties for local businesses, offices, retail spaces, and commercial developments across the San Antonio area.
+                For over 35 years, Principal & Design Consultant Robert Thompson has led our team in creating professional, durable structures and inviting properties for local businesses, offices, retail spaces, and commercial developments across the San Antonio area.
               </p>
               <p className="text-base text-neutral-700 leading-relaxed font-light">
                 As a fully licensed, insured, and bonded general contractor, we manage all phases of construction, exterior hardscaping, utility runs, code filings, and softscape perimeters, ensuring a flawless process with complete accountability.

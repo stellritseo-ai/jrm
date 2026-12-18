@@ -237,7 +237,7 @@ function ReviewsPage() {
 
             {/* Subtitle */}
             <p className="mt-6 text-sm md:text-base text-neutral-300 font-light leading-relaxed max-w-3xl mx-auto">
-              For over 35 years, JRM Construction Landscaping Design has been built on a foundation of trust, quality craftsmanship, and satisfied clients. We're honored to share the words of those who have entrusted their vision to owner Robert Thompson and our dedicated team.
+              For over 35 years, JRM Construction Landscaping Design has been built on a foundation of trust, quality craftsmanship, and satisfied clients. We're honored to share the words of those who have entrusted their vision to Principal & Design Consultant Robert Thompson and our dedicated team.
             </p>
 
             {/* Google Business Profile CTA */}
@@ -439,12 +439,12 @@ function ReviewsPage() {
                       </div>
                     )}
 
-                    {/* Owner Reply */}
+                    {/* Principal & Design Consultant Reply */}
                     {r.replyText && (
                       <div className="mt-4 p-4 rounded-xl bg-[#577a4c]/5 border-l-2 border-[#577a4c] text-left">
                         <div className="flex items-center gap-1.5 text-[#3d5636] font-bold text-[10px] uppercase tracking-wider mb-1">
                           <CheckCircle2 className="w-3.5 h-3.5" />
-                          <span>Response from Robert Thompson (Owner)</span>
+                          <span>Response from Robert Thompson (Principal & Design Consultant)</span>
                         </div>
                         <p className="text-xs text-neutral-700 font-light leading-relaxed">
                           "{r.replyText}"

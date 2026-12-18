@@ -209,7 +209,7 @@ function ADUServicesPage() {
       desc: "We design your ADU to complement your existing home and landscape."
     },
     {
-      title: "Owner-Led Oversight",
+      title: "Principal & Design Consultant Oversight",
       desc: "Robert Thompson is personally involved in every project's quality check."
     },
     {
@@ -305,7 +305,7 @@ function ADUServicesPage() {
               An Accessory Dwelling Unit (ADU) is one of the smartest investments you can make in your property. Whether you need extra space for family, a dedicated home office, a rental unit for additional income, or a private guest suite, JRM Construction Landscaping Design specializes in designing and building custom ADUs that seamlessly integrate with your existing property.
             </p>
             <p className="text-neutral-600 text-xs md:text-sm font-light leading-relaxed">
-              With over 35 years of construction and design experience, owner Robert Thompson brings the expertise to navigate local regulations, optimize your space, and deliver a beautifully crafted structure that enhances both your lifestyle and property value.
+              With over 35 years of construction and design experience, Principal & Design Consultant Robert Thompson brings the expertise to navigate local regulations, optimize your space, and deliver a beautifully crafted structure that enhances both your lifestyle and property value.
             </p>
             <p className="text-neutral-700 text-xs md:text-sm font-bold leading-relaxed">
               As a fully licensed, insured, and bonded contractor, we manage every aspect of your ADU project—from initial design and permitting to construction and final landscaping—ensuring a smooth, stress-free experience from start to finish.
@@ -557,7 +557,7 @@ function ADUServicesPage() {
                 Why Choose JRM for Your ADU?
               </h2>
               <p className="text-neutral-500 text-xs font-light mt-3">
-                Our 35-year legacy of quality craftsmanship and owner-led construction gives you complete peace of mind.
+                Our 35-year legacy of quality craftsmanship and Principal & Design Consultant-led construction gives you complete peace of mind.
               </p>
             </div>
 

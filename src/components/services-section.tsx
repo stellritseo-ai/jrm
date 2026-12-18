@@ -232,7 +232,7 @@ export function ServicesSection() {
                 Complete Construction, Remodeling &amp; Landscaping Services in San Antonio
               </h2>
               <p className="mt-4 text-neutral-600 text-sm md:text-base leading-relaxed font-normal">
-                Unlike single-trade contractors, JRM Construction Landscaping Design handles structural building, interior home remodeling, engineered concrete flatwork, custom outdoor living structures, and complete landscape installation under one roof with owner Robert Thompson on-site.
+                Unlike single-trade contractors, JRM Construction Landscaping Design handles structural building, interior home remodeling, engineered concrete flatwork, custom outdoor living structures, and complete landscape installation under one roof with Principal & Design Consultant Robert Thompson on-site.
               </p>
               <div className="mt-7 flex flex-wrap gap-3">
                 <Link

@@ -338,7 +338,7 @@ function BlogPostPage() {
               <div className="mt-14 p-6 md:p-8 bg-[#f8f8f8] border border-neutral-200 rounded-2xl flex flex-col sm:flex-row gap-6 items-center sm:items-start text-center sm:text-left">
                 <img
                   src={logo}
-                  alt="Robert Thompson - Owner of JRM Construction Landscaping Design"
+                  alt="Robert Thompson - Principal & Design Consultant of JRM Construction Landscaping Design"
                   width={64}
                   height={64}
                   loading="lazy"
@@ -353,7 +353,7 @@ function BlogPostPage() {
                     {post.authorRole} · {post.reviewerCredentials}
                   </p>
                   <p className="text-xs text-neutral-600 leading-relaxed">
-                    Robert Thompson is the owner and principal general contractor of JRM Construction Landscaping Design (JRM Construction Services LLC). Since 1989, Robert has personally supervised residential remodeling, structural concrete, custom masonry, outdoor living structures, and landscape installations across San Antonio and an 80-mile surrounding Hill Country radius.
+                    Robert Thompson is the Principal & Design Consultant of JRM Construction Landscaping Design (JRM Construction Services LLC). Since 1989, Robert has personally supervised residential remodeling, structural concrete, custom masonry, outdoor living structures, and landscape installations across San Antonio and an 80-mile surrounding Hill Country radius.
                   </p>
                 </div>
               </div>
@@ -443,7 +443,7 @@ function BlogPostPage() {
                 Ready to Plan Your Project in San Antonio?
               </h2>
               <p className="text-sm text-neutral-300 font-light mb-8 leading-relaxed">
-                Schedule a free, no-obligation on-site consultation directly with owner Robert Thompson. 35+ years of licensed, insured, and bonded craftsmanship across San Antonio and the Texas Hill Country.
+                Schedule a free, no-obligation on-site consultation directly with Principal & Design Consultant Robert Thompson. 35+ years of licensed, insured, and bonded craftsmanship across San Antonio and the Texas Hill Country.
               </p>
               <div className="flex flex-wrap gap-4 justify-center">
                 <a

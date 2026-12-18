@@ -117,7 +117,7 @@ export function HeroSection() {
               transition={{ duration: 0.7, delay: 0.1, ease: "easeOut" }}
               className="text-xs md:text-sm font-bold uppercase tracking-widest text-[#a5b89d] mb-3 drop-shadow-[0_2px_4px_rgba(0,0,0,0.6)]"
             >
-              Owner-Led by Robert Thompson · 35+ Years of San Antonio Craftsmanship
+              Led by Principal & Design Consultant Robert Thompson · 35+ Years of San Antonio Craftsmanship
             </motion.p>
 
             <motion.h1

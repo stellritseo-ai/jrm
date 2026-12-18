@@ -146,7 +146,7 @@ function NewConstructionPage() {
     },
     {
       title: "Personalized Partnership",
-      desc: "You collaborate directly with owner Robert Thompson. This guarantees accountability, clear lines of communication, and custom results."
+      desc: "You collaborate directly with Principal & Design Consultant Robert Thompson. This guarantees accountability, clear lines of communication, and custom results."
     }
   ];
 
@@ -266,7 +266,7 @@ function NewConstructionPage() {
                 The opportunity to build a new home or commercial space is a milestone moment—a chance to create an environment perfectly tailored to your vision, needs, and dreams. At JRM Construction Landscaping Design, we partner with you to turn that vision into a enduring reality.
               </p>
               <p className="text-base text-neutral-700 leading-relaxed font-light">
-                With over 35 years of experience as a licensed, insured, and bonded contractor, owner Robert Thompson provides the foundational expertise, integrity, and personalized attention required to guide your new construction project from an empty lot to your dream property.
+                With over 35 years of experience as a licensed, insured, and bonded contractor, Principal & Design Consultant Robert Thompson provides the foundational expertise, integrity, and personalized attention required to guide your new construction project from an empty lot to your dream property.
               </p>
               <p className="text-base text-neutral-700 leading-relaxed font-light">
                 We specialize in constructing high-quality, custom spaces that are built to last, blending structural excellence with the creative design sensibility that defines our work. Whether you're planning a custom family home, a multi-unit residential property, or a commercial building, we manage the entire process with precision and transparency.

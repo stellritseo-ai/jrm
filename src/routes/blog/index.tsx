@@ -30,7 +30,7 @@ export const Route = createFileRoute("/blog/")({
       {
         property: "og:description",
         content:
-          "Practical cost breakdowns, material comparisons, and Texas soil & climate advice from owner Robert Thompson."
+          "Practical cost breakdowns, material comparisons, and Texas soil & climate advice from Principal & Design Consultant Robert Thompson."
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://www.jrmconstructionservicellc.com/blog" },
@@ -146,7 +146,7 @@ function BlogHubPage() {
               </h1>
 
               <p className="mt-5 text-sm md:text-base text-neutral-200 font-light leading-relaxed max-w-3xl mx-auto">
-                Practical pricing breakdowns, South Texas soil and climate engineering insights, permitting advice, and material comparisons authored and reviewed by owner <strong>Robert Thompson</strong> (35+ years experience since 1989).
+                Practical pricing breakdowns, South Texas soil and climate engineering insights, permitting advice, and material comparisons authored and reviewed by Principal & Design Consultant <strong>Robert Thompson</strong> (35+ years experience since 1989).
               </p>
             </motion.div>
           </section>

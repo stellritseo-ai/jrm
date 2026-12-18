@@ -548,7 +548,7 @@ function OurWorkPage() {
               Completed Construction, Remodeling &amp; Outdoor Living Case Studies
             </h1>
             <p className="mt-6 text-sm md:text-base text-neutral-200 font-light leading-relaxed max-w-3xl mx-auto">
-              Explore detailed project case studies and original jobsite photographs from real residential and commercial projects built by owner Robert Thompson and JRM Construction Landscaping Design across San Antonio, Alamo Heights, Boerne, New Braunfels, Canyon Lake, and the Texas Hill Country.
+              Explore detailed project case studies and original jobsite photographs from real residential and commercial projects built by Principal & Design Consultant Robert Thompson and JRM Construction Landscaping Design across San Antonio, Alamo Heights, Boerne, New Braunfels, Canyon Lake, and the Texas Hill Country.
             </p>
           </motion.div>
         </section>

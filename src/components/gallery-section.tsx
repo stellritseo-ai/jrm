@@ -150,7 +150,7 @@ const DEFAULT_PHOTOS: GalleryPhoto[] = [
     url: svcNewConstruction,
     category: "New Construction",
     title: "Engineered Slab Foundation & Custom Structural Framing",
-    caption: "Turnkey residential construction and structural framing overseen by owner Robert Thompson."
+    caption: "Turnkey residential construction and structural framing overseen by Principal & Design Consultant Robert Thompson."
   },
   {
     id: "default-16",

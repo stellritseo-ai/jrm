@@ -48,7 +48,7 @@ export const Route = createFileRoute("/general-contracting")({
       { property: "og:url", content: "https://www.jrmconstructionservicellc.com/general-contracting" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "General Contractor San Antonio TX | JRM Construction Services LLC" },
-      { name: "twitter:description", content: "35+ years of trusted general contracting in San Antonio & 80-mile radius. Owner Robert Thompson oversees every project." },
+      { name: "twitter:description", content: "35+ years of trusted general contracting in San Antonio & 80-mile radius. Principal & Design Consultant Robert Thompson oversees every project." },
       { name: "geo.region", content: "US-TX" },
       { name: "geo.placename", content: "San Antonio, TX" },
       { name: "geo.position", content: "29.424122;-98.493628" },
@@ -89,7 +89,7 @@ function GeneralContractingPage() {
     {
       step: "01",
       title: "Discovery & Feasibility",
-      desc: "We meet on-site for a free consultation to evaluate your project scope, site conditions, zoning requirements, and budget expectations. Owner Robert Thompson provides direct, practical guidance based on 35+ years of local building experience."
+      desc: "We meet on-site for a free consultation to evaluate your project scope, site conditions, zoning requirements, and budget expectations. Principal & Design Consultant Robert Thompson provides direct, practical guidance based on 35+ years of local building experience."
     },
     {
       step: "02",
@@ -103,7 +103,7 @@ function GeneralContractingPage() {
     },
     {
       step: "04",
-      title: "Owner-Led Construction & Quality Control",
+      title: "Principal & Design Consultant Construction & Quality Control",
       desc: "Our skilled craftsmen execute foundation, framing, MEP trades, and finish carpentry under the daily, hands-on supervision of founder Robert Thompson. Work sites are kept clean, safe, and organized."
     },
     {
@@ -125,7 +125,7 @@ function GeneralContractingPage() {
       icon: Award
     },
     {
-      title: "Direct Owner Oversight",
+      title: "Direct Principal & Design Consultant Oversight",
       desc: "Robert Thompson is personally on-site managing trades, inspecting welds, framing, and finishes—no unaccountable third-party handoffs.",
       icon: HardHat
     },
@@ -270,7 +270,7 @@ function GeneralContractingPage() {
             </h1>
 
             <p className="mt-6 text-sm md:text-base text-neutral-300 font-light leading-relaxed max-w-3xl mx-auto">
-              From full-scale residential construction and whole-home remodeling to commercial build-outs and luxury outdoor living spaces, JRM Construction Services LLC delivers turnkey general contracting with owner-led oversight, unyielding structural integrity, and transparent communication.
+              From full-scale residential construction and whole-home remodeling to commercial build-outs and luxury outdoor living spaces, JRM Construction Services LLC delivers turnkey general contracting with Principal & Design Consultant oversight, unyielding structural integrity, and transparent communication.
             </p>
 
             <div className="mt-8 flex flex-wrap gap-4 justify-center">
@@ -472,7 +472,7 @@ function GeneralContractingPage() {
               Start Your Construction Project with San Antonio's Best
             </h2>
             <p className="text-sm text-neutral-300 font-light mb-8 leading-relaxed">
-              Schedule your free, on-site consultation with owner Robert Thompson. We evaluate your goals, provide transparent proposals, and bring 35+ years of master craftsmanship to your build.
+              Schedule your free, on-site consultation with Principal & Design Consultant Robert Thompson. We evaluate your goals, provide transparent proposals, and bring 35+ years of master craftsmanship to your build.
             </p>
             <div className="flex flex-wrap gap-4 justify-center">
               <a

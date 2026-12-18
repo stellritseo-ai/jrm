@@ -261,7 +261,7 @@ function LandscapeLightingPage() {
                 Your landscape deserves to be enjoyed long after the sun goes down. At JRM Construction Landscaping Design, we specialize in custom landscape lighting installation that transforms your outdoor spaces into stunning nighttime environments—enhancing beauty, improving security, and extending your usable living hours.
               </p>
               <p className="text-base text-neutral-700 leading-relaxed font-light">
-                With over 35 years of landscape and construction experience, owner Robert Thompson understands the art and science of proper illumination, creating lighting designs that highlight your property's best features while ensuring safety and efficiency.
+                With over 35 years of landscape and construction experience, Principal & Design Consultant Robert Thompson understands the art and science of proper illumination, creating lighting designs that highlight your property's best features while ensuring safety and efficiency.
               </p>
               <p className="text-base text-neutral-700 leading-relaxed font-light">
                 As a fully licensed, insured, and bonded contractor, we design and install professional-grade lighting systems that are durable, energy-efficient, and code-compliant. From subtle path lighting to dramatic uplighting and festive seasonal displays, we bring your outdoor spaces to life after dark.

@@ -101,7 +101,7 @@ function ServicesPage() {
         "Residential & Commercial Builds",
         "Permitting & Engineering Coordination",
         "Structural Wall Removals & Framing",
-        "Owner Robert Thompson Supervision"
+        "Principal & Design Consultant Robert Thompson Supervision"
       ],
       link: "/general-contracting",
       linkText: "Learn More About General Contracting →"
@@ -156,7 +156,7 @@ function ServicesPage() {
         "Attached Guest Houses",
         "Garage Conversions & Additions",
         "Full-Service Permitting & Planning",
-        "Owner-Led Construction Oversight"
+        "Principal & Design Consultant Construction Oversight"
       ],
       link: "/adu-services",
       linkText: "Learn More About ADU Services →"
@@ -453,7 +453,7 @@ function ServicesPage() {
       icon: ShieldCheck,
     },
     {
-      title: "Owner-Led Oversight",
+      title: "Principal & Design Consultant Oversight",
       desc: "Robert Thompson is personally involved in every project.",
       icon: Building,
     },
@@ -561,7 +561,7 @@ function ServicesPage() {
 
             {/* Subtitle */}
             <p className="mt-6 text-sm md:text-base text-neutral-300 font-light leading-relaxed max-w-3xl mx-auto">
-              At JRM Construction Landscaping Design, we offer a full spectrum of residential and commercial services designed to transform your property into a space of beauty, function, and lasting value. With over 35 years of experience, owner Robert Thompson and our skilled team bring unmatched craftsmanship, integrity, and attention to detail to every project—from the smallest repair to the most ambitious new construction.
+              At JRM Construction Landscaping Design, we offer a full spectrum of residential and commercial services designed to transform your property into a space of beauty, function, and lasting value. With over 35 years of experience, Principal & Design Consultant Robert Thompson and our skilled team bring unmatched craftsmanship, integrity, and attention to detail to every project—from the smallest repair to the most ambitious new construction.
             </p>
 
             {/* Action Buttons */}

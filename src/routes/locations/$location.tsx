@@ -69,7 +69,7 @@ const locationsData: Record<string, LocationInfo> = {
     lat: 29.424122,
     lng: -98.493628,
     mapEmbedUrl: "https://www.google.com/maps?q=San%20Antonio%2C%20TX&output=embed",
-    intro: "Since 1989, JRM Construction Landscaping Design has served as San Antonio's premier owner-led general contractor and outdoor living builder. From luxury interior kitchen renovations in Monte Vista and Terrell Hills to limestone outdoor kitchens, gable covered patios, and drought-tolerant landscapes in Stone Oak, The Dominion, and Alamo Ranch, owner Robert Thompson and his master craftsmen deliver turnkey construction engineered for South Central Texas.",
+    intro: "Since 1989, JRM Construction Landscaping Design has served as San Antonio's premier Principal & Design Consultant-led general contractor and outdoor living builder. From luxury interior kitchen renovations in Monte Vista and Terrell Hills to limestone outdoor kitchens, gable covered patios, and drought-tolerant landscapes in Stone Oak, The Dominion, and Alamo Ranch, Principal & Design Consultant Robert Thompson and his master craftsmen deliver turnkey construction engineered for South Central Texas.",
     localConsiderations: [
       {
         title: "Balcones Fault Zone Soil Transition (Clay vs. Limestone)",
@@ -99,7 +99,7 @@ const locationsData: Record<string, LocationInfo> = {
       },
       {
         q: "How do I schedule a free on-site consultation with Robert Thompson in San Antonio?",
-        a: "Call (210) 952-0613 (English) or (210) 379-3505 (Spanish), or submit our online consultation form. Owner Robert Thompson meets with you on-site to evaluate your property and provide an itemized written proposal."
+        a: "Call (210) 952-0613 (English) or (210) 379-3505 (Spanish), or submit our online consultation form. Principal & Design Consultant Robert Thompson meets with you on-site to evaluate your property and provide an itemized written proposal."
       }
     ]
   },
@@ -363,7 +363,7 @@ const locationsData: Record<string, LocationInfo> = {
     faqs: [
       {
         q: "Do you travel to Kerrville for remodeling and outdoor living construction?",
-        a: "Yes. Kerrville is well within our verified 80-mile Hill Country service radius, and owner Robert Thompson personally oversees our Kerr County projects."
+        a: "Yes. Kerrville is well within our verified 80-mile Hill Country service radius, and Principal & Design Consultant Robert Thompson personally oversees our Kerr County projects."
       },
       {
         q: "Do you build custom wood-burning and gas stone fireplaces in Kerrville?",
@@ -421,7 +421,7 @@ const locationsData: Record<string, LocationInfo> = {
       },
       {
         q: "How do I schedule an on-site consultation in Fredericksburg?",
-        a: "Call owner Robert Thompson at (210) 952-0613 or submit our online consultation request to set up a site visit in Fredericksburg."
+        a: "Call Principal & Design Consultant Robert Thompson at (210) 952-0613 or submit our online consultation request to set up a site visit in Fredericksburg."
       }
     ]
   },
@@ -601,7 +601,7 @@ const locationsData: Record<string, LocationInfo> = {
       },
       {
         q: "Can you remodel interiors as well as backyards in Helotes?",
-        a: "Yes. Owner Robert Thompson oversees complete kitchen renovations, master bathroom remodels, structural wall removals, and detached guest casitas (ADUs) in Helotes."
+        a: "Yes. Principal & Design Consultant Robert Thompson oversees complete kitchen renovations, master bathroom remodels, structural wall removals, and detached guest casitas (ADUs) in Helotes."
       },
       {
         q: "What plants won't get eaten by deer in Helotes neighborhoods?",
@@ -633,7 +633,7 @@ const locationsData: Record<string, LocationInfo> = {
       },
       {
         title: "Disciplined Scheduling for Military & PCS Timelines",
-        detail: "We respect tight PCS move-in/move-out and pre-sale renovation schedules with direct owner supervision and transparent milestone pricing."
+        detail: "We respect tight PCS move-in/move-out and pre-sale renovation schedules with direct Principal & Design Consultant supervision and transparent milestone pricing."
       }
     ],
     faqs: [
@@ -743,7 +743,7 @@ const locationsData: Record<string, LocationInfo> = {
       },
       {
         q: "How can I request a free quote in Leon Valley?",
-        a: "Call (210) 952-0613 to speak directly with owner Robert Thompson and schedule a free on-site consultation."
+        a: "Call (210) 952-0613 to speak directly with Principal & Design Consultant Robert Thompson and schedule a free on-site consultation."
       }
     ]
   }
@@ -1006,7 +1006,7 @@ function LocationPage() {
                   Building for {info.city}'s Soil, Terrain &amp; Municipal Codes
                 </h2>
                 <p className="text-sm text-neutral-600 leading-relaxed font-light">
-                  With 35+ years of continuous active leadership since 1989, owner Robert Thompson provides direct on-site supervision for every construction, remodeling, and landscaping project in {info.city} ({info.zipCodes.join(", ")}). Here is how we engineer projects specifically for {info.city} properties:
+                  With 35+ years of continuous active leadership since 1989, Principal & Design Consultant Robert Thompson provides direct on-site supervision for every construction, remodeling, and landscaping project in {info.city} ({info.zipCodes.join(", ")}). Here is how we engineer projects specifically for {info.city} properties:
                 </p>
               </div>
 
@@ -1060,7 +1060,7 @@ function LocationPage() {
                   Schedule an On-Site Consultation in {info.city}
                 </h3>
                 <p className="text-xs text-neutral-300 font-light leading-relaxed mb-4">
-                  Speak directly with owner Robert Thompson for an itemized written estimate:
+                  Speak directly with Principal & Design Consultant Robert Thompson for an itemized written estimate:
                 </p>
                 <div className="space-y-2 text-xs">
                   <a
@@ -1286,7 +1286,7 @@ function LocationPage() {
               Ready to Upgrade Your Property in {info.city}, TX?
             </h2>
             <p className="text-sm text-neutral-300 font-light mb-8 leading-relaxed">
-              Contact owner Robert Thompson today for a free, on-site estimate in {info.city}. 35+ years of trusted construction, remodeling, and outdoor living design.
+              Contact Principal & Design Consultant Robert Thompson today for a free, on-site estimate in {info.city}. 35+ years of trusted construction, remodeling, and outdoor living design.
             </p>
             <div className="flex flex-wrap gap-4 justify-center">
               <a

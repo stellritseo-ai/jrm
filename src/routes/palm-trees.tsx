@@ -251,7 +251,7 @@ function PalmTreesPage() {
                 Create an instant oasis of relaxation and resort-style elegance with professionally installed palm trees. At JRM Construction Landscaping Design, we specialize in integrating majestic palm tree installations into cohesive landscape designs that thrive in the San Antonio climate.
               </p>
               <p className="text-base text-neutral-700 leading-relaxed font-light">
-                With over 35 years of horticultural and construction expertise, owner Robert Thompson knows that successful palm cultivation in Texas is about more than just planting—it's about expert selection, strategic placement, and holistic design that complements your home's architecture and your outdoor living spaces.
+                With over 35 years of horticultural and construction expertise, Principal & Design Consultant Robert Thompson knows that successful palm cultivation in Texas is about more than just planting—it's about expert selection, strategic placement, and holistic design that complements your home's architecture and your outdoor living spaces.
               </p>
               <p className="text-base text-neutral-700 leading-relaxed font-light">
                 A palm tree is a statement of style and a long-term investment in your property's curb appeal. As a fully licensed, insured, and bonded contractor, we ensure every palm is selected for hardiness, installed with precision, and cared for as part of your complete landscape vision.

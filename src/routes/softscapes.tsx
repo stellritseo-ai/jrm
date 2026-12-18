@@ -250,7 +250,7 @@ function SoftscapesPage() {
                 The soul of any beautiful outdoor space lies in its living elements—the vibrant colors, textured foliage, and seasonal blooms that create atmosphere and harmony. At JRM Construction Landscaping Design, we specialize in custom softscape design and installation, transforming blank canvases of soil into thriving, dynamic landscapes that engage the senses and complement your home’s architecture.
               </p>
               <p className="text-base text-neutral-700 leading-relaxed font-light">
-                With over 35 years of dedicated horticultural and design experience, owner Robert Thompson brings a deep understanding of Texas-native and adapted plants to create gardens that are not only stunning but also sustainable and manageable.
+                With over 35 years of dedicated horticultural and design experience, Principal & Design Consultant Robert Thompson brings a deep understanding of Texas-native and adapted plants to create gardens that are not only stunning but also sustainable and manageable.
               </p>
               <p className="text-base text-neutral-700 leading-relaxed font-light">
                 Softscaping is the art of balancing beauty with biology. As a fully licensed, insured, and bonded contractor, we approach planting with the same professional rigor as our construction projects, ensuring proper soil preparation, plant selection, and long-term health for a landscape that matures beautifully year after year.

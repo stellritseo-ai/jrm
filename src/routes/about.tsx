@@ -96,7 +96,7 @@ function AboutPage() {
       desc: "Deep-rooted knowledge of San Antonio architectural styles, local building codes, soil requirements, and climate conditions.",
     },
     {
-      title: "Owner-Led Oversight",
+      title: "Principal & Design Consultant Oversight",
       desc: "Robert Thompson is directly involved in the planning and execution of every project, ensuring superior quality control and attention to detail.",
     },
     {
@@ -462,7 +462,7 @@ function AboutPage() {
                 <span className="text-sm font-black text-[#3d5636] bg-[#577a4c]/10 border border-[#577a4c]/20 px-3 py-1 rounded-full mb-2">Present</span>
                 <h3 className="text-lg font-bold text-neutral-900">San Antonio's Trusted Team</h3>
                 <p className="mt-2 text-xs md:text-sm text-neutral-600 font-light leading-relaxed">
-                  Now celebrating over 35 years of trusted craftsmanship, owner Robert Thompson maintains active oversight on every single premium project we start.
+                  Now celebrating over 35 years of trusted craftsmanship, Principal & Design Consultant Robert Thompson maintains active oversight on every single premium project we start.
                 </p>
               </div>
             </div>
@@ -490,7 +490,7 @@ function AboutPage() {
               Meet Our Leadership
             </h2>
             <p className="mt-4 text-neutral-700 text-sm md:text-base leading-relaxed">
-              The direct, owner-led attention that guarantees the success and lasting value of your property.
+              The direct Principal & Design Consultant attention that guarantees the success and lasting value of your property.
             </p>
           </motion.div>
 
@@ -554,7 +554,7 @@ function AboutPage() {
               <div className="mt-8 pt-6 border-t border-white/10 flex items-center justify-between">
                 <div>
                   <h4 className="text-sm font-bold tracking-wide">Robert Thompson</h4>
-                  <span className="text-[10px] text-neutral-400 font-semibold uppercase tracking-wider">Owner, JRM Construction</span>
+                  <span className="text-[10px] text-neutral-400 font-semibold uppercase tracking-wider">Principal &amp; Design Consultant, JRM Construction</span>
                 </div>
                 {/* Simulated signature using Georgia italic styling */}
                 <span className="text-2xl text-[#a5b89d] font-normal italic select-none" style={{ fontFamily: "Georgia, 'Times New Roman', serif" }}>
@@ -591,7 +591,7 @@ function AboutPage() {
                 Why Property Owners Choose JRM
               </h2>
               <p className="text-base text-neutral-700 leading-relaxed font-light">
-                Whether you need 24/7 emergency service or are planning a dream renovation, our skilled team brings the same level of dedication, precision, and hands-on expertise that owner Robert Thompson has personally guaranteed since day one.
+                Whether you need 24/7 emergency service or are planning a dream renovation, our skilled team brings the same level of dedication, precision, and hands-on expertise that Principal & Design Consultant Robert Thompson has personally guaranteed since day one.
               </p>
             </motion.div>
 

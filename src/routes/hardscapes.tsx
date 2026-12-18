@@ -251,7 +251,7 @@ function HardscapesPage() {
                 Transform your outdoor space from ordinary to extraordinary with custom hardscapes designed for entertainment, relaxation, and lasting beauty. At JRM Construction Landscaping Design, we specialize in designing and building premium hardscape features that extend your living area and create seamless flow between your home and nature.
               </p>
               <p className="text-base text-neutral-700 leading-relaxed font-light">
-                With over 35 years of hands-on experience, owner Robert Thompson combines artistic vision with structural expertise to create patios, walkways, and outdoor rooms that are as durable as they are stunning.
+                With over 35 years of hands-on experience, Principal & Design Consultant Robert Thompson combines artistic vision with structural expertise to create patios, walkways, and outdoor rooms that are as durable as they are stunning.
               </p>
               <p className="text-base text-neutral-700 leading-relaxed font-light">
                 A well-executed hardscape is more than just pavement—it's the architectural backbone of your landscape. As a fully licensed, insured, and bonded contractor, we engineer every project for stability, drainage, and longevity, ensuring your investment withstands the Texas climate and enhances your property value for decades.

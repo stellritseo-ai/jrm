@@ -199,7 +199,7 @@ export function ServiceSeoSections({
             <div className="mt-8 pt-6 border-t border-white/15 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
               <div>
                 <p className="text-xs uppercase tracking-wider text-white/60 font-semibold">
-                  Direct Owner Consultation
+                  Direct Principal & Design Consultant Consultation
                 </p>
                 <p className="text-sm font-bold text-white">
                   Robert Thompson • 35+ Years in San Antonio
@@ -465,7 +465,7 @@ export function ServiceSeoSections({
                 Helpful San Antonio Cost &amp; Planning Guides
               </h2>
               <p className="text-xs sm:text-sm text-slate-600 mb-5">
-                In-depth articles reviewed by owner Robert Thompson:
+                In-depth articles reviewed by Principal & Design Consultant Robert Thompson:
               </p>
               <div className="space-y-4">
                 {relatedBlogs.map((post) => (

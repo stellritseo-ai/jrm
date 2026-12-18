@@ -1231,7 +1231,7 @@ function DashboardPage() {
               {currentUser?.username || "Robert Thompson"}
             </p>
             <p className="text-[10px] text-neutral-400 capitalize">
-              {currentUser?.role ? `${currentUser.role} Account` : "Owner & Administrator"}
+              {currentUser?.role ? `${currentUser.role} Account` : "Principal & Design Consultant & Administrator"}
             </p>
           </div>
           <div className="h-9 w-9 rounded-full bg-[#577a4c] text-white flex items-center justify-center font-bold text-sm shadow-inner uppercase">
@@ -1921,7 +1921,7 @@ function DashboardPage() {
                             <div className="absolute left-0 top-0 bottom-0 w-[3px] bg-[#577a4c] rounded-full" />
                             <div className="flex items-center gap-1.5 text-[#3d5636] font-bold text-[10px] uppercase tracking-wider">
                               <Building className="h-3 w-3" />
-                              <span>Owner Reply (Robert Thompson)</span>
+                              <span>Principal & Design Consultant Reply (Robert Thompson)</span>
                             </div>
                             <p className="text-xs text-neutral-600 leading-relaxed font-light font-sans">
                               "{review.replyText}"

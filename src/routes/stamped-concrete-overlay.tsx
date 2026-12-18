@@ -196,7 +196,7 @@ function StampedConcretePage() {
               Stamped concrete offers the perfect blend of durability, affordability, and aesthetic appeal—transforming ordinary poured concrete into stunning surfaces that mimic natural stone, brick, slate, flagstone, tile, or wood planks.
             </p>
             <p className="text-neutral-600 text-xs md:text-sm font-light leading-relaxed">
-              At JRM Construction Landscaping Design, we specialize in professional stamped concrete installation for patios, driveways, walkways, pool decks, and more. With over 35 years of construction and hardscape experience, owner Robert Thompson brings unmatched expertise in creating beautiful, long-lasting decorative concrete surfaces that enhance your property's curb appeal and value.
+              At JRM Construction Landscaping Design, we specialize in professional stamped concrete installation for patios, driveways, walkways, pool decks, and more. With over 35 years of construction and hardscape experience, Principal & Design Consultant Robert Thompson brings unmatched expertise in creating beautiful, long-lasting decorative concrete surfaces that enhance your property's curb appeal and value.
             </p>
             <p className="text-neutral-700 text-xs md:text-sm font-bold leading-relaxed">
               As a fully licensed, insured, and bonded contractor, we ensure every stamped concrete project is installed with precision, proper sub-grade surface preparation, and high-strength concrete mixes for results that stand the test of Texas weather.
@@ -445,7 +445,7 @@ function StampedConcretePage() {
                 Why Choose JRM Concrete?
               </h4>
               <p className="text-neutral-500 text-[11px] font-light leading-relaxed">
-                With 35 years of hardscape expertise, owner Robert Thompson oversees every pour, color dilution, stamp timing, and control joint cutting personally to guarantee complete satisfaction.
+                With 35 years of hardscape expertise, Principal & Design Consultant Robert Thompson oversees every pour, color dilution, stamp timing, and control joint cutting personally to guarantee complete satisfaction.
               </p>
             </div>
           </div>

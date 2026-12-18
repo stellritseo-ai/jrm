@@ -307,7 +307,7 @@ function CoveredPatiosPage() {
                 Transform your backyard into a true extension of your home with a custom covered patio designed for year-round enjoyment. At JRM Construction Landscaping Design, we specialize in designing and building bespoke covered patio structures that provide shade, shelter, and style—turning your outdoor area into a protected oasis for relaxation and entertainment.
               </p>
               <p className="text-base text-neutral-700 leading-relaxed font-light">
-                With over 35 years of combined construction and landscape design experience, owner Robert Thompson creates seamless transitions from indoor to outdoor living, focusing on architectural integrity and daily usability.
+                With over 35 years of combined construction and landscape design experience, Principal & Design Consultant Robert Thompson creates seamless transitions from indoor to outdoor living, focusing on architectural integrity and daily usability.
               </p>
               <p className="text-base text-neutral-700 leading-relaxed font-light">
                 A well-built covered patio is an investment in your lifestyle and property value. As a fully licensed, insured, and bonded contractor, we engineer every structure for safety, durability, and compliance with local building codes, ensuring it stands strong against San Antonio's sun, rain, and wind for decades to come.

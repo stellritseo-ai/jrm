@@ -317,7 +317,7 @@ function OutdoorKitchensPage() {
                 Transform your backyard into the ultimate destination for dining, entertaining, and memory-making with a custom outdoor kitchen designed for both the serious chef and the gracious host. At JRM Construction Landscaping Design, we specialize in designing and building fully integrated outdoor kitchen and living spaces that combine expert masonry, luxury amenities, and seamless landscape design.
               </p>
               <p className="text-base text-neutral-700 leading-relaxed font-light">
-                With over 35 years of construction and hardscaping mastery, owner Robert Thompson approaches each project as a permanent extension of your home, built to withstand the Texas elements while providing a stunning centerpiece for your outdoor life.
+                With over 35 years of construction and hardscaping mastery, Principal & Design Consultant Robert Thompson approaches each project as a permanent extension of your home, built to withstand the Texas elements while providing a stunning centerpiece for your outdoor life.
               </p>
               <p className="text-base text-neutral-700 leading-relaxed font-light">
                 An outdoor kitchen is more than a grill island—it’s a functional, flowing entertainment hub. As a fully licensed, insured, and bonded contractor, we ensure every aspect, from gas and electrical lines to stonework and cabinetry, is executed to the highest standards of safety, durability, and craftsmanship.

@@ -95,7 +95,7 @@ export const SERVICE_SEO_DATA: Record<string, ServiceSeoEntry> = {
     beforeState:
       "Aging, compartmentalized structure with load-bearing partition walls, outdated electrical distribution, and fragmented trade scheduling.",
     afterState:
-      "Fully permitted, structurally engineered open-concept build completed on schedule under single-point owner supervision by Robert Thompson.",
+      "Fully permitted, structurally engineered open-concept build completed on schedule under single-point supervision by Principal & Design Consultant Robert Thompson.",
     testimonials: [
       {
         quote: "Robert and his crews handled every phase of our structural remodel and patio addition without us having to chase subcontractors. Every city inspection passed on the first visit.",

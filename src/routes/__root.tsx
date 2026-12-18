@@ -27,7 +27,7 @@ function NotFoundComponent() {
           Looking for Construction Services?
         </h1>
         <p className="text-sm text-neutral-600 font-light leading-relaxed mb-8">
-          The page you are looking for may have been moved or updated. Explore our main construction services or contact owner Robert Thompson directly.
+          The page you are looking for may have been moved or updated. Explore our main construction services or contact Principal & Design Consultant Robert Thompson directly.
         </p>
 
         <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 text-left mb-8">
@@ -237,7 +237,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
                 "https://www.facebook.com/jrmconstructionlandscaping",
                 "https://www.instagram.com/jrmconstructionlandscaping/"
               ],
-              "description": "JRM Construction Landscaping Design (JRM Construction Services LLC) is a licensed, insured, and bonded general contractor, home remodeling specialist, and outdoor living & landscape builder in San Antonio, TX, led by owner Robert Thompson since 1989.",
+              "description": "JRM Construction Landscaping Design (JRM Construction Services LLC) is a licensed, insured, and bonded general contractor, home remodeling specialist, and outdoor living & landscape builder in San Antonio, TX, led by Principal & Design Consultant Robert Thompson since 1989.",
               "foundingDate": "1989",
               "founder": {
                 "@id": "https://www.jrmconstructionservicellc.com/#robert-thompson"
@@ -315,12 +315,12 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
               "@type": "Person",
               "@id": "https://www.jrmconstructionservicellc.com/#robert-thompson",
               "name": "Robert Thompson",
-              "jobTitle": "Owner & Lead General Contractor",
+              "jobTitle": "Principal & Design Consultant",
               "worksFor": {
                 "@id": "https://www.jrmconstructionservicellc.com/#business"
               },
               "url": "https://www.jrmconstructionservicellc.com/about",
-              "description": "Founder and owner of JRM Construction Landscaping Design with over 35 years of hands-on residential and commercial general contracting, remodeling, hardscaping, and outdoor living construction experience in San Antonio, Texas."
+              "description": "Founder and Principal & Design Consultant of JRM Construction Landscaping Design with over 35 years of hands-on residential and commercial general contracting, remodeling, hardscaping, and outdoor living construction experience in San Antonio, Texas."
             },
             {
               "@type": "WebSite",

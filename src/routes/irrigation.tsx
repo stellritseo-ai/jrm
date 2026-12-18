@@ -139,8 +139,8 @@ function IrrigationPage() {
       desc: "We prioritize smart weather controllers, pressure-regulated heads, and drip lines to maximize water conservation while keeping your turf lush."
     },
     {
-      title: "Direct Owner Oversight",
-      desc: "Owner Robert Thompson directly oversees every project, ensuring visual layout details and structural trenches meet JRM's high standards."
+      title: "Direct Principal & Design Consultant Oversight",
+      desc: "Principal & Design Consultant Robert Thompson directly oversees every project, ensuring visual layout details and structural trenches meet JRM's high standards."
     }
   ];
 
@@ -260,7 +260,7 @@ function IrrigationPage() {
                 A beautiful landscape deserves a reliable watering system that keeps it thriving while conserving water and protecting your investment. At JRM Construction Landscaping Design, we provide professional irrigation installation and maintenance services designed for the unique needs of San Antonio properties.
               </p>
               <p className="text-base text-neutral-700 leading-relaxed font-light">
-                With over 35 years of landscape and construction experience, owner Robert Thompson understands that proper irrigation is the unsung hero of a healthy, vibrant property. We build water-wise, fully automated systems that feed your plants and lawn exactly what they need, without wasting a drop.
+                With over 35 years of landscape and construction experience, Principal & Design Consultant Robert Thompson understands that proper irrigation is the unsung hero of a healthy, vibrant property. We build water-wise, fully automated systems that feed your plants and lawn exactly what they need, without wasting a drop.
               </p>
               <p className="text-base text-neutral-700 leading-relaxed font-light">
                 As a fully licensed, insured, and bonded contractor, we design and install irrigation systems that meet all local regulations and water conservation requirements. From new system installation to repairs and maintenance, we ensure your landscape receives the right amount of water at the right time—efficiently and reliably.

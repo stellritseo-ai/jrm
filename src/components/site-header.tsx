@@ -236,7 +236,7 @@ export function SiteHeader() {
                               Custom Hardscapes & Remodeling
                             </h3>
                             <p className="text-[#8fa886] text-[10px] font-light leading-relaxed">
-                              35 years of trusted craftsmanship, license, and owner-led oversight in San Antonio, Texas.
+                              35 years of trusted craftsmanship, license, and Principal & Design Consultant oversight in San Antonio, Texas.
                             </p>
                           </div>
 

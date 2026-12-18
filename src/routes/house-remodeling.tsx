@@ -125,7 +125,7 @@ function HouseRemodelingPage() {
       desc: "Total financial security, liability coverage, and workers' compensation for your absolute peace of mind."
     },
     {
-      title: "Owner-Direct Communication",
+      title: "Principal & Design Consultant Direct Communication",
       desc: "Robert Thompson maintains active day-to-day project involvement, providing you with direct updates and clear answers."
     },
     {
@@ -157,7 +157,7 @@ function HouseRemodelingPage() {
     },
     {
       q: "Is JRM Construction Services licensed, bonded, and insured in Texas?",
-      a: "Yes. We maintain comprehensive general liability insurance, workers' compensation coverage, and bonding. Owner Robert Thompson brings over 35 years of local construction experience to every job site."
+      a: "Yes. We maintain comprehensive general liability insurance, workers' compensation coverage, and bonding. Principal & Design Consultant Robert Thompson brings over 35 years of local construction experience to every job site."
     }
   ];
 
@@ -318,7 +318,7 @@ function HouseRemodelingPage() {
                 Is Your San Antonio Home Ready for a New Chapter?
               </h2>
               <p className="text-base text-neutral-700 leading-relaxed font-light first-letter:text-5xl first-letter:font-extrabold first-letter:text-[#3d5636] first-letter:float-left first-letter:mr-3 first-letter:mt-1">
-                At JRM Construction Landscaping Design, we specialize in full-service house remodeling that seamlessly blends innovative design with time-tested construction integrity. For over three decades, owner Robert Thompson has led our team in transforming outdated, inefficient, or damaged spaces into beautiful, functional areas that enhance your daily life and increase your property's value.
+                At JRM Construction Landscaping Design, we specialize in full-service house remodeling that seamlessly blends innovative design with time-tested construction integrity. For over three decades, Principal & Design Consultant Robert Thompson has led our team in transforming outdated, inefficient, or damaged spaces into beautiful, functional areas that enhance your daily life and increase your property's value.
               </p>
               <p className="text-base text-neutral-700 leading-relaxed font-light">
                 We understand that remodeling your home is a significant investment of trust and resources. As a fully licensed, insured, and bonded contractor, we protect that investment at every stage. From the initial free consultation to the final walk-through, you benefit from Robert's direct oversight and our team's hands-on experience with every aspect of residential construction.

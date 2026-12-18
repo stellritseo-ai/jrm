@@ -129,7 +129,7 @@ function FencingPage() {
     },
     {
       title: "35 Years of Local Trust",
-      desc: "A solid reputation for clean work sites, honest property boundary coordination, and owner-direct accountability."
+      desc: "A solid reputation for clean work sites, honest property boundary coordination, and direct Principal & Design Consultant accountability."
     }
   ];
 
@@ -249,7 +249,7 @@ function FencingPage() {
                 Your property's perimeter is its first line of defense, a statement of privacy, and a frame for its beauty. At JRM Construction Landscaping Design, we build custom fencing solutions that do more than mark a boundary—they enhance security, increase privacy, and elevate your property's curb appeal with enduring quality.
               </p>
               <p className="text-base text-neutral-700 leading-relaxed font-light">
-                With over 35 years of experience in San Antonio, owner Robert Thompson understands that a great fence requires the perfect balance of aesthetic design, structural integrity, and practical function.
+                With over 35 years of experience in San Antonio, Principal & Design Consultant Robert Thompson understands that a great fence requires the perfect balance of aesthetic design, structural integrity, and practical function.
               </p>
               <p className="text-base text-neutral-700 leading-relaxed font-light">
                 From classic wood privacy fences to elegant ornamental iron and low-maintenance modern composites, we provide tailored solutions for both residential and commercial properties. As a fully licensed, insured, and bonded contractor, we stand behind every post we set, ensuring your fence is built to last and installed with professional precision.
