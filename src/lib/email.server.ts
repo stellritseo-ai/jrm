@@ -3,8 +3,6 @@
 // No npm package needed — uses the native fetch API.
 // Set RESEND_API_KEY in your .env file (get a free key at https://resend.com).
 
-import process from "node:process";
-
 export interface EmailPayload {
   senderName: string;
   senderEmail: string;
