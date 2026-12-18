@@ -25,10 +25,7 @@ export default defineConfig({
     server: { entry: "server" },
   },
   nitro: {
-    preset: "vercel",
-    externals: {
-      external: ["mongoose", "mongodb"],
-    },
+    preset: process.env.VERCEL ? "vercel" : (process.env.NITRO_PRESET || "node-server"),
     vercel: {
       config: {
         routes: [

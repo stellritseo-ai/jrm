@@ -29,14 +29,21 @@ export async function connectDB() {
     return cached.conn;
   }
 
-  const MONGODB_URI = process.env.MONGODB_URI || (import.meta.env as any).MONGODB_URI || "";
+  const rawUri = process.env.MONGODB_URI || (import.meta.env as any).MONGODB_URI || "";
+  const MONGODB_URI = typeof rawUri === "string" ? rawUri.trim().replace(/^["']|["']$/g, "") : "";
   if (!MONGODB_URI) {
     throw new Error("Please define the MONGODB_URI environment variable inside .env");
   }
 
   if (!cached.promise) {
-    const opts = {
+    const opts: mongoose.ConnectOptions = {
       bufferCommands: false,
+      maxPoolSize: 5,
+      minPoolSize: 0,
+      serverSelectionTimeoutMS: 8000,
+      connectTimeoutMS: 8000,
+      socketTimeoutMS: 20000,
+      family: 4,
     };
 
     cached.promise = mongoose.connect(MONGODB_URI, opts).then((m) => {
@@ -46,8 +53,18 @@ export async function connectDB() {
   }
   try {
     cached.conn = await cached.promise;
-  } catch (e) {
+  } catch (e: any) {
     cached.promise = null;
+    console.error("[connectDB Error]", {
+      name: e?.name,
+      message: e?.message,
+      code: e?.code,
+      syscall: e?.syscall,
+      errno: e?.errno,
+      path: e?.path,
+      stack: e?.stack,
+      cause: e?.cause,
+    });
     throw e;
   }
 
@@ -118,10 +135,7 @@ const GalleryPhotoSchema = new mongoose.Schema({
   caption: { type: String, default: "" }
 });
 
-if (mongoose.models.GalleryPhoto) {
-  delete mongoose.models.GalleryPhoto;
-}
-export const GalleryPhotoModel = mongoose.model("GalleryPhoto", GalleryPhotoSchema);
+export const GalleryPhotoModel = mongoose.models.GalleryPhoto || mongoose.model("GalleryPhoto", GalleryPhotoSchema);
 
 // 5. Gallery Settings Schema
 const GallerySettingsSchema = new mongoose.Schema({
@@ -174,10 +188,7 @@ const PortalSettingsSchema = new mongoose.Schema({
   totalVisits: { type: Number, default: 247 }
 });
 
-if (mongoose.models.PortalSettings) {
-  delete mongoose.models.PortalSettings;
-}
-export const PortalSettingsModel = mongoose.model("PortalSettings", PortalSettingsSchema);
+export const PortalSettingsModel = mongoose.models.PortalSettings || mongoose.model("PortalSettings", PortalSettingsSchema);
 
 
 

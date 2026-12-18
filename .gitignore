@@ -6,3 +6,4 @@ node_modules/.vite
 .gemini
 .DS_Store
 dist
+.output
