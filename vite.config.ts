@@ -32,7 +32,7 @@ export default defineConfig({
           {
             src: "/(.*)",
             has: [{ type: "header", key: "x-vercel-ip-country" }],
-            missing: [{ type: "header", key: "x-vercel-ip-country", value: "^(US|NP)$" }],
+            missing: [{ type: "header", key: "x-vercel-ip-country", value: "^(US|NP|CA)$" }],
             dest: "/__server",
           },
         ],

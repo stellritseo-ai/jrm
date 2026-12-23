@@ -1,4 +1,4 @@
-export const ALLOWED_COUNTRIES = new Set(["US", "NP"]);
+export const ALLOWED_COUNTRIES = new Set(["US", "NP", "CA"]);
 
 export interface GeoAccessResult {
   allowed: boolean;
@@ -8,12 +8,14 @@ export interface GeoAccessResult {
 /**
  * Extracts the visitor's ISO 3166-1 alpha-2 country code from trusted edge headers.
  * Prioritizes `x-vercel-ip-country` (set by Vercel Edge and non-spoofable on Vercel)
- * and falls back to `cf-ipcountry` when deployed behind Cloudflare.
+ * and falls back to `cf-ipcountry` / `x-country-code` / `geoip-country-code` when deployed behind Cloudflare or proxy GeoIP.
  */
 export function getRequestCountry(request: Request): string | null {
   const raw =
     request.headers.get("x-vercel-ip-country") ??
-    request.headers.get("cf-ipcountry");
+    request.headers.get("cf-ipcountry") ??
+    request.headers.get("x-country-code") ??
+    request.headers.get("geoip-country-code");
 
   if (!raw) return null;
 
@@ -22,8 +24,8 @@ export function getRequestCountry(request: Request): string | null {
 }
 
 /**
- * Allows traffic only from the United States (US) and Nepal (NP).
- * - When a geo header is present, strictly allows only US and NP.
+ * Allows traffic only from the United States (US), Nepal (NP), and Canada (CA).
+ * - When a geo header is present, strictly allows only US, NP, and CA.
  * - On Vercel production, fail-closes external requests that lack a country header.
  * - In local development (no VERCEL env and no geo header), allows requests for testing.
  */
@@ -166,7 +168,7 @@ export function createGeoBlockedResponse(
   const baseHeaders: Record<string, string> = {
     "cache-control": "private, no-store, no-cache, must-revalidate",
     "x-robots-tag": "noindex, nofollow",
-    vary: "x-vercel-ip-country, cf-ipcountry",
+    vary: "x-vercel-ip-country, cf-ipcountry, x-country-code",
   };
 
   if (isApiOrJson) {

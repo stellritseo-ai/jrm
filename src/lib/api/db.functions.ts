@@ -641,7 +641,7 @@ export const getWebEmailsFn = createServerFn({ method: "GET" })
 
 export const addWebEmailFn = createServerFn({ method: "POST" })
   .handler(async ({ data }: { data: any }) => {
-    const { connectDB, WebEmailModel } = await import("../db.server");
+    const { connectDB, WebEmailModel, PortalSettingsModel } = await import("../db.server");
     const { sendNotificationEmail } = await import("../email.server");
     await connectDB();
     const newEmail = new WebEmailModel({
@@ -650,15 +650,23 @@ export const addWebEmailFn = createServerFn({ method: "POST" })
     });
     await newEmail.save();
 
-    // Fire-and-forget email notification (non-blocking)
-    sendNotificationEmail({
-      senderName: data.name,
-      senderEmail: data.email,
-      senderPhone: data.phone,
-      service: data.service,
-      message: data.message,
-      source: data.source || "website_form"
-    }).catch((err) => console.error("[addWebEmailFn] Email notify error:", err));
+    try {
+      const settings = await PortalSettingsModel.findOne().lean();
+      if (settings?.sendAutoEmail !== false) {
+        const extraRecipients = settings?.adminEmail ? [String(settings.adminEmail)] : [];
+        await sendNotificationEmail({
+          senderName: data.name,
+          senderEmail: data.email,
+          senderPhone: data.phone,
+          service: data.service,
+          message: data.message,
+          source: data.source || "website_form",
+          extraRecipients,
+        });
+      }
+    } catch (err) {
+      console.error("[addWebEmailFn] Email notify error:", err);
+    }
 
     return { ...newEmail.toObject(), id: newEmail._id.toString(), _id: undefined };
   });

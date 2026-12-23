@@ -31,6 +31,7 @@ import "./lib/error-capture";
 
 import { consumeLastCapturedError } from "./lib/error-capture";
 import { renderErrorPage } from "./lib/error-page";
+import { checkBotAccess, createBotBlockedResponse } from "./lib/bot-block";
 import { checkGeoAccess, createGeoBlockedResponse } from "./lib/geo-block";
 
 type ServerEntry = {
@@ -69,14 +70,6 @@ async function normalizeCatastrophicSsrResponse(response: Response): Promise<Res
 
 export default {
   async fetch(request: Request, env: unknown, ctx: unknown) {
-    const geo = checkGeoAccess(request);
-    if (!geo.allowed) {
-      return createGeoBlockedResponse(request, geo.country);
-    }
-
-    // Technical SEO request normalization:
-    // 1. Return 410 Gone for literal route-template leaks (/locations/$location) and dead legacy WordPress URLs
-    // 2. Return 301 Permanent Redirect for trailing-slash URLs (eliminates GSC 302 redirects)
     const url = new URL(request.url);
     const decodedPath = (() => {
       try {
@@ -85,6 +78,20 @@ export default {
         return url.pathname;
       }
     })();
+
+    const bot = checkBotAccess(request, decodedPath);
+    if (!bot.allowed) {
+      return createBotBlockedResponse(request);
+    }
+
+    const geo = checkGeoAccess(request);
+    if (!geo.allowed) {
+      return createGeoBlockedResponse(request, geo.country);
+    }
+
+    // Technical SEO request normalization:
+    // 1. Return 410 Gone for literal route-template leaks (/locations/$location) and dead legacy WordPress URLs
+    // 2. Return 301 Permanent Redirect for trailing-slash URLs (eliminates GSC 302 redirects)
 
     if (
       decodedPath === "/locations/$location" ||
